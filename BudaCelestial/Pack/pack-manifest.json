@@ -1,0 +1,72 @@
+{
+ "project_id": "0651ca62-3ab3-4a31-97b8-33b0c5b2ed7d",
+ "reference_asset_id": "b296faad-48a7-458d-beb0-7892e08f0d5e",
+ "reference_file": "items e armaduras buda celestial.png",
+ "sheets": {
+  "Sheet1_Armas": {
+   "asset_id": "13241a5b-7680-4a9a-b151-35faae659bd6",
+   "content": "5 armas + projeteis + impactos",
+   "sprites": 15
+  },
+  "Sheet2_Armaduras": {
+   "asset_id": "2c13ad08-0d91-4f7b-928a-fd18639bdb05",
+   "content": "6 pecas + equipadas + aura",
+   "sprites": 16
+  },
+  "Sheet3_Acessorios": {
+   "asset_id": "5cf4220b-665c-44dd-b865-bc47c067ffb2",
+   "content": "5 acessorios + ativacoes",
+   "sprites": 11
+  },
+  "Sheet4r_Materiais": {
+   "asset_id": "5a366b6d-cb9a-4a0d-addb-8093b1fc6052",
+   "content": "materiais + estados do minerio",
+   "sprites": 12
+  },
+  "Sheet5_VFX": {
+   "asset_id": "13852441-4034-48ab-a261-ec725710995c",
+   "content": "iluminacao + lotus + energia (16 VFX)",
+   "sprites": 16
+  },
+  "Sheet4_Materiais (superseded)": {
+   "asset_id": "1dcbd6b9-c142-4a78-b527-8178c9004dbe",
+   "content": "render mini demais, substituido pela 4r",
+   "sprites": 5
+  },
+  "Sheet6_BossVFX": {
+   "asset_id": "1513dd8e-c462-4eff-ba2d-01c4fff4ca6b",
+   "content": "boss VFX pt1: spawn, auras, esferas, raio, mandala, multiplicacao, onda, explosao, fases, derrota",
+   "sprites": 16
+  },
+  "Sheet7_Portal": {
+   "asset_id": "a91fffc2-5b53-4301-a169-98a2d51a2661",
+   "content": "portal 8 frames + viagem (entrada/teleporte/desaparecimento/chegada) + drops",
+   "sprites": 16,
+   "note": "frames do portal em Out/Sheet7_PortalFrames"
+  },
+  "Sheet8_ArmasEfeitos": {
+   "asset_id": "e46bb92f-6f22-45dc-b183-e940bed6ae70",
+   "content": "efeitos de ataque por arma + particulas + runa",
+   "sprites": 16
+  },
+  "Sheet7_PortalFrames": {
+   "asset_id": "a91fffc2-5b53-4301-a169-98a2d51a2661",
+   "content": "8 frames do portal (recorte limpo)",
+   "sprites": 8
+  }
+ },
+ "account2": {
+  "project_id": "ec5098c3-12d2-4da9-8d7d-8c37c5a40832",
+  "reference_asset_id": "266af513-03bd-4afb-85c5-84afef7639c6"
+ },
+ "boss_animation": {
+  "label": "Buda Celestial Fase 2 Desperto (aura pulsante, loop 8f @8fps)",
+  "source_asset_id": "1ee66507-1532-4713-a6ac-662868cdc4be",
+  "animation_asset_id": "db2fed3f-3718-42fc-89bb-3a5a0eaa30da",
+  "job_id": "12adcb1f-38c7-49c8-b53b-a845cdac474d",
+  "frames": 8,
+  "fps": 8,
+  "frame_size": 256,
+  "local": "BudaCelestial/Pack/BudaFase2_Anim/ (sheet 2048x256 + 8 frames individuais)"
+ }
+}

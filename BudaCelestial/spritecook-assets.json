@@ -1,0 +1,24 @@
+{
+  "project_id": "1bda8a57-9a2c-42ca-9341-28e6e5b77409",
+  "project_name": "Buda Celestial - Boss Terraria",
+  "generated_at": "2026-09-05",
+  "credits_spent": 40,
+  "assets": [
+    { "asset_id": "9ec967c2-99cd-4d38-9e92-67c96aad693b", "label": "Referencia visual (recorte da arte original)", "local": "_ref/buda_ref_boss.png", "sha12": "" },
+    { "asset_id": "15e3d34c-5413-47c8-acab-ae50393df057", "label": "Boss Fase 1 - Idle (CANONICO)", "local": "Boss/BudaCelestial_Fase1_Idle_Base.png" },
+    { "asset_id": "ee727da3-2ce3-41f1-92e5-af2afdc1f0de", "label": "Boss Fase 1 - fonte 256 para animacao", "local": "Boss/BudaCelestial_Fase1_Idle_Base_256.png" },
+    { "asset_id": "47011a60-a287-483f-ab27-a94725392f62", "label": "Boss Fase 2 - Desperto", "local": "Boss/BudaCelestial_Fase2_Desperto.png" },
+    { "asset_id": "95954b7f-40bc-4a6c-a889-d46963d2e4ce", "label": "Boss Fase 3 - Celestial", "local": "Boss/BudaCelestial_Fase3_Celestial.png" },
+    { "asset_id": "7df384db-b047-4d70-aed1-57de65f7f025", "label": "Boss Fase 1 - Pose de ataque (Raio da Sabedoria)", "local": "Boss/BudaCelestial_Fase1_PoseAtaque.png" },
+    { "asset_id": "61a2460f-f9b7-4197-845f-92c3f69f9a22", "label": "Copia espiritual (Multiplicacao Fase 2)", "local": "Boss/BudaCelestial_Fase1_CopiaEspiritual.png" },
+    { "asset_id": "ced5fd55-e8d7-4f73-82ab-22174d6ec1e3", "label": "Esfera da Iluminacao (projetil)", "local": "Projectiles/EsferaDaIluminacao.png" },
+    { "asset_id": "c23f00af-7d91-44b9-af01-4f6ff46d06cc", "label": "Mandala giratoria (Ataque 3)", "local": "Projectiles/MandalaGiratoria.png" },
+    { "asset_id": "c1c4af10-94b4-49a1-a823-f3f2cfb1ae0f", "label": "Feixe de luz vertical (Chuva de Luz / Circulo da Purificacao)", "local": "Projectiles/FeixeDeLuzVertical.png" },
+    { "asset_id": "5df5bef6-c9bd-445c-8d2e-6319e29ca752", "label": "Explosao divina (impacto)", "local": "Effects/ExplosaoDivina.png" },
+    { "asset_id": "cc5e9b3c-c5cb-49d5-8ec3-2ebbf12d7d20", "label": "Particulas douradas (elementos isolados)", "local": "Particles/ParticulasDouradas.png" }
+  ],
+  "animations": [
+    { "job_id": "4f9d49be-13e1-4612-9332-9df8455ee6c5", "asset_id": "922c4b82-e879-46f5-9ad8-ae36f0e37016", "source_asset_id": "ee727da3-2ce3-41f1-92e5-af2afdc1f0de", "motion": "Idle / Floating (8 frames, 8fps, 256x256)", "status": "succeeded", "output_dir": "Animation/" }
+  ],
+  "palette": ["#FFF6D8", "#FCF1A9", "#F8DD90", "#FABB39", "#E8942E", "#C87A28", "#A96020", "#7E471C", "#46280C", "#1A0E04"]
+}

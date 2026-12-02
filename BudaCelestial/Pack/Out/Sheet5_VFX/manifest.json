@@ -1,0 +1,146 @@
+[
+ {
+  "file": "Sheet5_VFX_00.png",
+  "cell": [
+   0,
+   0
+  ],
+  "w": 40,
+  "h": 39
+ },
+ {
+  "file": "Sheet5_VFX_01.png",
+  "cell": [
+   1,
+   0
+  ],
+  "w": 77,
+  "h": 71
+ },
+ {
+  "file": "Sheet5_VFX_02.png",
+  "cell": [
+   2,
+   0
+  ],
+  "w": 93,
+  "h": 77
+ },
+ {
+  "file": "Sheet5_VFX_03.png",
+  "cell": [
+   3,
+   0
+  ],
+  "w": 73,
+  "h": 84
+ },
+ {
+  "file": "Sheet5_VFX_04.png",
+  "cell": [
+   0,
+   1
+  ],
+  "w": 96,
+  "h": 77
+ },
+ {
+  "file": "Sheet5_VFX_05.png",
+  "cell": [
+   1,
+   1
+  ],
+  "w": 137,
+  "h": 71
+ },
+ {
+  "file": "Sheet5_VFX_06.png",
+  "cell": [
+   2,
+   1
+  ],
+  "w": 120,
+  "h": 84
+ },
+ {
+  "file": "Sheet5_VFX_07.png",
+  "cell": [
+   3,
+   1
+  ],
+  "w": 68,
+  "h": 78
+ },
+ {
+  "file": "Sheet5_VFX_08.png",
+  "cell": [
+   0,
+   2
+  ],
+  "w": 95,
+  "h": 81
+ },
+ {
+  "file": "Sheet5_VFX_09.png",
+  "cell": [
+   1,
+   2
+  ],
+  "w": 94,
+  "h": 67
+ },
+ {
+  "file": "Sheet5_VFX_10.png",
+  "cell": [
+   2,
+   2
+  ],
+  "w": 140,
+  "h": 71
+ },
+ {
+  "file": "Sheet5_VFX_11.png",
+  "cell": [
+   3,
+   2
+  ],
+  "w": 105,
+  "h": 77
+ },
+ {
+  "file": "Sheet5_VFX_12.png",
+  "cell": [
+   0,
+   3
+  ],
+  "w": 74,
+  "h": 68
+ },
+ {
+  "file": "Sheet5_VFX_13.png",
+  "cell": [
+   1,
+   3
+  ],
+  "w": 101,
+  "h": 82
+ },
+ {
+  "file": "Sheet5_VFX_14.png",
+  "cell": [
+   2,
+   3
+  ],
+  "w": 100,
+  "h": 81
+ },
+ {
+  "file": "Sheet5_VFX_15.png",
+  "cell": [
+   3,
+   3
+  ],
+  "w": 91,
+  "h": 83
+ }
+]
