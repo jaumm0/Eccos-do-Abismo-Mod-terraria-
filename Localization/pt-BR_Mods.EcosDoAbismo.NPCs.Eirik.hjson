@@ -1,0 +1,17 @@
+DisplayName: Eirik, o Guardião das Eras
+GivenName: Eirik Barba de Âmbar
+Bestiary: Um Aesir exilado de 837 anos. Durante séculos, guardou as passagens nas raízes de Yggdrasil. Sua capa azul é a última lembrança do juramento que fez aos Nove Reinos.
+HistoryButton: História
+JourneyButton: Jornada
+
+Dialogue: {
+	FirstMeeting: Você carrega uma força que não compreende, mortal. Já vi esse mesmo brilho nos olhos de guerreiros que desafiaram os próprios deuses. Aproxime-se, temos muito trabalho pela frente.
+	Purpose: O tempo levou meus irmãos, meus reis e meu reino. Mas ainda não levou meu propósito.
+	Night: Oito séculos observando as estrelas, e ainda me pergunto quantas delas são almas de antigos companheiros.
+	Hardmode: Você rompeu o equilíbrio deste mundo. Consigo sentir as raízes de Yggdrasil estremecendo sob nossos pés.
+	AfterFenrir: Durante séculos ouvi seus uivos em meus pesadelos. Hoje, pela primeira vez, talvez eu consiga dormir.
+	Exile: Guardei as passagens entre os Nove Reinos até o dia em que desobedeci a Odin para salvar um povo mortal. Ele tomou meus poderes e me condenou a vagar. Desta capa, jamais conseguiu me separar.
+	Journey: As raízes de Yggdrasil estão apodrecendo, e antigas criaturas já despertam. Quando encontrar o caminho para Niflvar, procure os minérios do reino. Vai precisar de bons equipamentos para sobreviver ao frio.
+	FirstSeal: Fui eu quem rompeu o primeiro selo. Odin ia sacrificar milhares de mortais para preservar os Nove Reinos. Impedi o ritual. Salvei aquelas vidas, mas foi assim que a corrupção começou.
+	AfterOdin: Passei séculos procurando alguém capaz de salvar o mundo que condenei ao tentar protegê-lo. Você fez o que eu já não podia fazer.
+}
