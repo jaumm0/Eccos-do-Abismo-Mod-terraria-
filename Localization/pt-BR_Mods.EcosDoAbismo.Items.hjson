@@ -4,18 +4,18 @@
   },
   "HidromelDoViajante": {
     "DisplayName": "Hidromel do Viajante",
-    "Tooltip": "Aumenta a regeneração de vida e mana"
+    "Tooltip": "Por 5 minutos, regenera mais 2 HP por segundo e aumenta a regeneração de mana em 10%.\n“Uma antiga receita compartilhada pelos viajantes de Midgard.”"
   },
   "LanternaDoNorte": {
     "DisplayName": "Lanterna do Norte",
-    "Tooltip": "Ilumina a área ao redor enquanto equipada"
+    "Tooltip": "Emite luz dourada enquanto segurada, inclusive debaixo d’água.\n“Nem mesmo as noites de Niflheim conseguiram apagar sua chama.”"
   },
   "PocaoDeCuraRunica": {
     "DisplayName": "Poção de Cura Rúnica"
   },
   "PedraDeRetorno": {
     "DisplayName": "Pedra de Retorno",
-    "Tooltip": "Consumível. Retorna até Eirik se ele estiver neste mundo"
+    "Tooltip": "Concentre-se por 3 segundos para voltar a um local seguro perto de Eirik.\n“Mesmo perdido entre os reinos, sempre haverá um caminho de volta.”"
   },
   "CarneDefumada": {
     "DisplayName": "Carne Defumada"
@@ -29,18 +29,20 @@
     "Tooltip": "Abra com o botão direito para receber ingredientes de poções"
   },
   "EssenciaRunica": {
-    "DisplayName": "Essência Rúnica"
+    "DisplayName": "Essência Rúnica",
+    "Tooltip": "Material de fabricação impregnado com energia ancestral.\n“Fragmentos do poder que percorre as raízes de Yggdrasil.”"
   },
   "PocaoDoVento": {
-    "DisplayName": "Poção do Vento"
+    "DisplayName": "Poção do Vento",
+    "Tooltip": "Aumenta a velocidade em 15% e a aceleração em 10% por 5 minutos.\n“Engarrafar o vento é uma arte que poucos mortais dominam.”"
   },
   "FogueiraNordica": {
     "DisplayName": "Fogueira Nórdica",
-    "Tooltip": "Pode ser colocada e regenera vida na área"
+    "Tooltip": "Pode ser colocada. Em até 25 blocos, regenera mais 2 HP por segundo e acelera a regeneração de mana em 10%.\n“Ao redor dessas chamas, até os inimigos compartilhavam histórias.”"
   },
   "MapaDoExplorador": {
     "DisplayName": "Mapa do Explorador",
-    "Tooltip": "Revela minérios e tesouros próximos por tempo limitado"
+    "Tooltip": "Consumível. Revela até 100 blocos ao redor do jogador no minimapa.\n“Nem todos os caminhos esquecidos estão verdadeiramente perdidos.”"
   },
   "RunaDaProtecao": {
     "DisplayName": "Runa da Proteção",
@@ -55,10 +57,12 @@
     "Tooltip": "Regenera vida e mana 30% mais rápido que o hidromel comum com os valores padrão"
   },
   "MachadoDoLenhador": {
-    "DisplayName": "Machado do Lenhador"
+    "DisplayName": "Machado do Lenhador",
+    "Tooltip": "Tem 15% de chance de render madeira extra ao cortar árvores.\n“Forjado para cortar as árvores que sobreviveram a mil invernos.”"
   },
   "VaraNordica": {
-    "DisplayName": "Vara Nórdica"
+    "DisplayName": "Vara Nórdica",
+    "Tooltip": "Concede mais 10 pontos de poder de pesca nas águas de Niflvar.\n“Até os antigos guerreiros precisavam alimentar suas famílias.”"
   },
   "BotasDoViajante": {
     "DisplayName": "Botas do Viajante",
@@ -69,10 +73,11 @@
   },
   "BussolaDosReinos": {
     "DisplayName": "Bússola dos Reinos",
-    "Tooltip": "Indica como chegar ao reino nórdico pelo Portal de Niflvar"
+    "Tooltip": "Segure ou equipe para acompanhar a direção do seu portal, da neve próxima ou de ruínas em Niflvar.\n“Sua agulha não segue o norte, mas a energia de Yggdrasil.”"
   },
   "PocaoDaResistencia": {
-    "DisplayName": "Poção da Resistência"
+    "DisplayName": "Poção da Resistência",
+    "Tooltip": "Concede +4 de defesa por 5 minutos.\n“Que sua pele seja tão resistente quanto as muralhas de Asgard.”"
   },
   "MedalhaoDaSorte": {
     "DisplayName": "Medalhão da Sorte",
@@ -99,7 +104,8 @@
     "DisplayName": "Arco Rúnico"
   },
   "PicaretaRunica": {
-    "DisplayName": "Picareta Rúnica"
+    "DisplayName": "Picareta Rúnica",
+    "Tooltip": "Minera 10% mais rápido em Niflvar.\n“As pedras revelam seus segredos àqueles que conhecem suas runas.”"
   },
   "GrimorioAncestral": {
     "DisplayName": "Grimório Ancestral"
@@ -108,7 +114,8 @@
     "DisplayName": "Escudo Nórdico"
   },
   "PocaoDaFuria": {
-    "DisplayName": "Poção da Fúria"
+    "DisplayName": "Poção da Fúria",
+    "Tooltip": "Aumenta o dano geral em 10% por 5 minutos. Com Ira, prevalece o maior bônus.\n“A fúria de um guerreiro pode ser mais perigosa que sua própria lâmina.”"
   },
   "PergaminhoDeIdentificacao": {
     "DisplayName": "Pergaminho de Identificação",
@@ -120,7 +127,7 @@
   },
   "AmuletoDoGuardiao": {
     "DisplayName": "Amuleto do Guardião",
-    "Tooltip": "Aumenta a vida máxima enquanto equipado"
+    "Tooltip": "Concede +20 de vida máxima. Abaixo de 25% da vida, reduz em 10% o dano recebido.\n“Enquanto houver vida em seu coração, o guardião permanecerá ao seu lado.”"
   },
   "PenaAncestral": {
     "DisplayName": "Pena Ancestral",
@@ -128,7 +135,7 @@
   },
   "EstandarteNordico": {
     "DisplayName": "Estandarte Nórdico",
-    "Tooltip": "Cria uma área temporária que aumenta o dano de aliados e jogadores próximos"
+    "Tooltip": "Pode ser colocado. Concede +5% de dano e +2 de defesa em até 35 blocos.\n“Enquanto nosso estandarte permanecer de pé, nossa história não terminará.”"
   },
   "RunaDeFenrir": {
     "DisplayName": "Runa de Fenrir",
@@ -199,5 +206,17 @@
   },
   "ReliquiaSelada": {
     "DisplayName": "Relíquia Selada"
+  },
+  "ExpandedRunicBag": {
+    "DisplayName": "Bolsa Expandida",
+    "Tooltip": "Clique com o botão direito no inventário para abrir 10 compartimentos salvos com seu personagem.\n“Seu interior desafia as leis dos mundos conhecidos.”"
+  },
+  "NordicBlueprint": {
+    "DisplayName": "Projeto Nórdico",
+    "Tooltip": "Aprenda, uma vez por personagem, receitas avançadas da Forja Rúnica.\n“O conhecimento é a única arma que o tempo não consegue destruir.”"
+  },
+  "OdinsFeather": {
+    "DisplayName": "Pena de Odin",
+    "Tooltip": "Aumenta em 15% a velocidade, melhora a altura do salto, anula dano de queda e permite um salto extra.\n“Uma pena deixada por um dos corvos que observavam os Nove Reinos.”"
   }
 }

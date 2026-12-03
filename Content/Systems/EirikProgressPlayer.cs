@@ -241,6 +241,31 @@ namespace EcosDoAbismo.Content.Systems
 				.AddIngredient(EirikWare.TypeOf("LagrimaDeYggdrasil"), 2).AddIngredient(EirikWare.TypeOf("ReliquiaDoPaiDeTodos"))
 				.AddTile<global::EcosDoAbismo.Content.Tiles.Forjas.ForjaDeOdinTile>()
 				.AddCondition(Condition.DownedMoonLord).Register();
+
+			var blueprint = new Condition(EirikProgressPlayer.TextPrefix + "BlueprintRequired",
+				() => Main.LocalPlayer.GetModPlayer<EirikEquipmentPlayer>().KnowsBlueprint);
+			int forge = ModContent.TileType<global::EcosDoAbismo.Content.Tiles.Forjas.ForjaRunicaTile>();
+			int essence = EirikWare.TypeOf("EssenciaRunica");
+			Recipe.Create(EirikWare.TypeOf("ArcoRunico"))
+				.AddIngredient<BarraDeMangnitaAzul>(8).AddIngredient(essence, 2)
+				.AddTile(forge).AddCondition(blueprint).Register();
+			Recipe.Create(EirikWare.TypeOf("MachadoRunico"))
+				.AddIngredient<BarraDeMangnitaAzul>(10).AddIngredient(essence, 2)
+				.AddTile(forge).AddCondition(blueprint).Register();
+			Recipe.Create(EirikWare.TypeOf("RunaDaProtecao"))
+				.AddIngredient<BarraDeMangnitaAzul>(3).AddIngredient(essence, 2)
+				.AddTile(forge).AddCondition(blueprint).Register();
+			Recipe.Create(EirikWare.TypeOf("EscudoNordico"))
+				.AddIngredient<BarraDeMangnitaAzul>(6).AddIngredient(ItemID.BorealWood, 12).AddIngredient(essence)
+				.AddTile(forge).AddCondition(blueprint).Register();
+			Recipe.Create(EirikWare.TypeOf("FogueiraNordica"))
+				.AddIngredient(ItemID.BorealWood, 10).AddIngredient(ItemID.StoneBlock, 8).AddIngredient(essence)
+				.AddTile(forge).AddCondition(blueprint).Register();
+			Recipe.Create(EirikWare.TypeOf("EstandarteNordico"))
+				.AddIngredient(ItemID.Silk, 6).AddIngredient(ItemID.BorealWood, 4).AddIngredient(essence, 2)
+				.AddTile(forge).AddCondition(blueprint)
+				.AddCondition(new Condition(EirikProgressPlayer.TextPrefix + "Requirement5",
+					() => Main.LocalPlayer.GetModPlayer<EirikProgressPlayer>().Tier >= 5)).Register();
 		}
 	}
 }

@@ -3,19 +3,19 @@
     "DisplayName": "Nordic Bread"
   },
   "HidromelDoViajante": {
-    "DisplayName": "Traveler's Mead",
-    "Tooltip": "Increases life and mana regeneration"
+    "DisplayName": "Traveler’s Mead",
+    "Tooltip": "For 5 minutes, restores 2 additional life per second and grants 10% faster mana regeneration.\n“An old recipe shared by the travelers of Midgard.”"
   },
   "LanternaDoNorte": {
     "DisplayName": "Northern Lantern",
-    "Tooltip": "Lights the surrounding area while equipped"
+    "Tooltip": "Emits golden light while held, even underwater.\n“Even the nights of Niflheim could not extinguish its flame.”"
   },
   "PocaoDeCuraRunica": {
     "DisplayName": "Runic Healing Potion"
   },
   "PedraDeRetorno": {
-    "DisplayName": "Return Stone",
-    "Tooltip": "Consumable. Returns you to Eirik if he is in this world"
+    "DisplayName": "Runic Return Stone",
+    "Tooltip": "Channel for 3 seconds to return to a safe spot near Eirik.\n“Even lost between realms, there is always a way back.”"
   },
   "CarneDefumada": {
     "DisplayName": "Smoked Meat"
@@ -29,18 +29,20 @@
     "Tooltip": "Right-click to open and receive potion ingredients"
   },
   "EssenciaRunica": {
-    "DisplayName": "Runic Essence"
+    "DisplayName": "Runic Essence",
+    "Tooltip": "A crafting material infused with ancient energy.\n“Fragments of the power coursing through Yggdrasil’s roots.”"
   },
   "PocaoDoVento": {
-    "DisplayName": "Wind Potion"
+    "DisplayName": "Wind Potion",
+    "Tooltip": "Increases movement speed by 15% and acceleration by 10% for 5 minutes.\n“Bottling the wind is a craft few mortals ever master.”"
   },
   "FogueiraNordica": {
     "DisplayName": "Nordic Campfire",
-    "Tooltip": "Placeable. Boosts life regeneration nearby"
+    "Tooltip": "Placeable. Within 25 tiles, restores 2 additional life per second and speeds mana regeneration by 10%.\n“Even enemies shared stories around these flames.”"
   },
   "MapaDoExplorador": {
-    "DisplayName": "Explorer's Map",
-    "Tooltip": "Highlights nearby ore and treasure for a limited time"
+    "DisplayName": "Explorer’s Map",
+    "Tooltip": "Consumable. Reveals up to 100 tiles around the player on the minimap.\n“Not every forgotten path is truly lost.”"
   },
   "RunaDaProtecao": {
     "DisplayName": "Rune of Protection",
@@ -55,10 +57,12 @@
     "Tooltip": "Boosts life and mana regeneration 30% more than regular mead at default settings"
   },
   "MachadoDoLenhador": {
-    "DisplayName": "Woodcutter's Axe"
+    "DisplayName": "Nordic Lumberjack Axe",
+    "Tooltip": "Has a 15% chance to yield extra wood when chopping trees.\n“Forged to fell trees that survived a thousand winters.”"
   },
   "VaraNordica": {
-    "DisplayName": "Nordic Fishing Rod"
+    "DisplayName": "Nordic Fishing Rod",
+    "Tooltip": "Grants 10 additional fishing power in the waters of Niflvar.\n“Even the old warriors had families to feed.”"
   },
   "BotasDoViajante": {
     "DisplayName": "Traveler's Boots",
@@ -69,10 +73,11 @@
   },
   "BussolaDosReinos": {
     "DisplayName": "Compass of the Realms",
-    "Tooltip": "Shows how to reach the Nordic realm through the Niflvar Portal"
+    "Tooltip": "Hold or equip to follow the direction of your portal, nearby snow, or ruins in Niflvar.\n“Its needle follows the energy of Yggdrasil rather than north.”"
   },
   "PocaoDaResistencia": {
-    "DisplayName": "Resistance Potion"
+    "DisplayName": "Runic Resistance Potion",
+    "Tooltip": "Grants +4 defense for 5 minutes.\n“May your skin be as strong as the walls of Asgard.”"
   },
   "MedalhaoDaSorte": {
     "DisplayName": "Medallion of Fortune",
@@ -99,7 +104,8 @@
     "DisplayName": "Runic Bow"
   },
   "PicaretaRunica": {
-    "DisplayName": "Runic Pickaxe"
+    "DisplayName": "Runic Pickaxe",
+    "Tooltip": "Mines 10% faster in Niflvar.\n“The stones reveal their secrets to those who know their runes.”"
   },
   "GrimorioAncestral": {
     "DisplayName": "Ancestral Grimoire"
@@ -108,7 +114,8 @@
     "DisplayName": "Nordic Shield"
   },
   "PocaoDaFuria": {
-    "DisplayName": "Fury Potion"
+    "DisplayName": "Nordic Fury Potion",
+    "Tooltip": "Increases all damage by 10% for 5 minutes. With Wrath, only the stronger bonus applies.\n“A warrior’s fury can be more dangerous than the blade itself.”"
   },
   "PergaminhoDeIdentificacao": {
     "DisplayName": "Scroll of Identification",
@@ -119,16 +126,16 @@
     "Tooltip": "Repairs the first worn runic shop weapon or tool in your inventory"
   },
   "AmuletoDoGuardiao": {
-    "DisplayName": "Guardian's Amulet",
-    "Tooltip": "Increases maximum life while equipped"
+    "DisplayName": "Guardian Amulet",
+    "Tooltip": "Grants +20 maximum life. Below 25% life, reduces incoming damage by 10%.\n“As long as life remains in your heart, the guardian will stand beside you.”"
   },
   "PenaAncestral": {
     "DisplayName": "Ancestral Feather",
     "Tooltip": "Improves jumping and movement speed while equipped"
   },
   "EstandarteNordico": {
-    "DisplayName": "Nordic Standard",
-    "Tooltip": "Creates a temporary area that increases damage for nearby players"
+    "DisplayName": "Nordic War Banner",
+    "Tooltip": "Placeable. Grants +5% damage and +2 defense within 35 tiles.\n“While our banner stands, our story is not over.”"
   },
   "RunaDeFenrir": {
     "DisplayName": "Fenrir's Rune",
@@ -199,5 +206,17 @@
   },
   "ReliquiaSelada": {
     "DisplayName": "Sealed Relic"
+  },
+  "ExpandedRunicBag": {
+    "DisplayName": "Expanded Runic Bag",
+    "Tooltip": "Right-click in the inventory to open 10 storage slots saved with your character.\n“Its interior defies the laws of the known worlds.”"
+  },
+  "NordicBlueprint": {
+    "DisplayName": "Nordic Blueprint",
+    "Tooltip": "Learn advanced Runic Forge recipes, once per character.\n“Knowledge is the only weapon time cannot destroy.”"
+  },
+  "OdinsFeather": {
+    "DisplayName": "Odin’s Feather",
+    "Tooltip": "Increases movement speed by 15%, improves jump height, prevents fall damage and grants an extra jump.\n“A feather left by one of the ravens that watched the Nine Realms.”"
   }
 }

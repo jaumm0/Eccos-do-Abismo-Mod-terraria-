@@ -10,8 +10,12 @@ namespace EcosDoAbismo
 		public static readonly Color VoidColor = new Color(140, 80, 210);
 
 		public override void Load() {
-			foreach (var stock in EirikCatalog.All)
-				AddContent(new EirikWare(stock));
+			foreach (var stock in EirikCatalog.All) {
+				var ware = new EirikWare(stock);
+				AddContent(ware);
+				if (stock.AlternateId != null)
+					ModTypeLookup<ModItem>.RegisterLegacyNames(ware, stock.AlternateId);
+			}
 		}
 
 		public override void HandlePacket(BinaryReader reader, int whoAmI) =>

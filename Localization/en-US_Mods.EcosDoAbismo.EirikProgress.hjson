@@ -46,5 +46,8 @@
   "ShopDialogue4": "The runes are awake again. You now have what you need to face what is coming.",
   "ShopDialogue5": "You felled a beast even the gods feared. It is time to share my most valuable treasures.",
   "ShopDialogue6": "The paths between worlds are open again. Tread carefully. Your arrival will not be welcome everywhere.",
-  "ShopDialogue7": "I have finally repaid my debt to this world. Accept my legacy, Guardian of the Nine Realms."
+  "ShopDialogue7": "I have finally repaid my debt to this world. Accept my legacy, Guardian of the Nine Realms.",
+  "BagTitle": "Expanded Runic Bag",
+  "BlueprintRequired": "Learn the Nordic Blueprint.",
+  "BlueprintLearned": "You learned the advanced Runic Forge recipes."
 }

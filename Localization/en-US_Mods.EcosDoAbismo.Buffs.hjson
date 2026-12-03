@@ -9,7 +9,7 @@
   },
   "EirikWindBuff": {
     "DisplayName": "Northern Wind",
-    "Description": "Increases movement speed"
+    "Description": "Increases movement speed and acceleration."
   },
   "EirikResistanceBuff": {
     "DisplayName": "Runic Resistance",
@@ -28,7 +28,11 @@
     "Description": "Increases defense near the Ward Stone"
   },
   "EirikBannerBuff": {
-    "DisplayName": "Nordic Standard",
-    "Description": "Increases damage near the banner"
+    "DisplayName": "Nordic War Banner",
+    "Description": "Increases damage and defense near the banner."
+  },
+  "EirikCampfireBuff": {
+    "DisplayName": "Nordic Warmth",
+    "Description": "Increases life and mana regeneration near the campfire."
   }
 }
