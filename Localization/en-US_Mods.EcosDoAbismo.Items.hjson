@@ -1,0 +1,266 @@
+{
+  "PaoNordico": {
+    "DisplayName": "Nordic Bread"
+  },
+  "HidromelDoViajante": {
+    "DisplayName": "Traveler’s Mead",
+    "Tooltip": "For 5 minutes, restores 2 additional life per second and grants 10% faster mana regeneration.\n“An old recipe shared by the travelers of Midgard.”"
+  },
+  "LanternaDoNorte": {
+    "DisplayName": "Northern Lantern",
+    "Tooltip": "Emits golden light while held, even underwater.\n“Even the nights of Niflheim could not extinguish its flame.”"
+  },
+  "PocaoDeCuraRunica": {
+    "DisplayName": "Runic Healing Potion"
+  },
+  "PedraDeRetorno": {
+    "DisplayName": "Runic Return Stone",
+    "Tooltip": "Channel for 3 seconds to return to a safe spot near Eirik.\n“Even lost between realms, there is always a way back.”"
+  },
+  "CarneDefumada": {
+    "DisplayName": "Smoked Meat"
+  },
+  "RunasDeViagem": {
+    "DisplayName": "Travel Runes",
+    "Tooltip": "Returns you to the main world's spawn point"
+  },
+  "BolsaDeErvas": {
+    "DisplayName": "Herb Pouch",
+    "Tooltip": "Right-click to open and receive potion ingredients"
+  },
+  "EssenciaRunica": {
+    "DisplayName": "Runic Essence",
+    "Tooltip": "A crafting material infused with ancient energy.\n“Fragments of the power coursing through Yggdrasil’s roots.”"
+  },
+  "PocaoDoVento": {
+    "DisplayName": "Wind Potion",
+    "Tooltip": "Increases movement speed by 15% and acceleration by 10% for 5 minutes.\n“Bottling the wind is a craft few mortals ever master.”"
+  },
+  "FogueiraNordica": {
+    "DisplayName": "Nordic Campfire",
+    "Tooltip": "Placeable. Within 25 tiles, restores 2 additional life per second and speeds mana regeneration by 10%.\n“Even enemies shared stories around these flames.”"
+  },
+  "MapaDoExplorador": {
+    "DisplayName": "Explorer’s Map",
+    "Tooltip": "Consumable. Reveals up to 100 tiles around the player on the minimap.\n“Not every forgotten path is truly lost.”"
+  },
+  "RunaDaProtecao": {
+    "DisplayName": "Rune of Protection",
+    "Tooltip": "Increases defense while equipped"
+  },
+  "PedraDeVigia": {
+    "DisplayName": "Ward Stone",
+    "Tooltip": "Creates a temporary ward where used"
+  },
+  "HidromelEnvelhecido": {
+    "DisplayName": "Aged Mead",
+    "Tooltip": "Boosts life and mana regeneration 30% more than regular mead at default settings"
+  },
+  "MachadoDoLenhador": {
+    "DisplayName": "Nordic Lumberjack Axe",
+    "Tooltip": "Has a 15% chance to yield extra wood when chopping trees.\n“Forged to fell trees that survived a thousand winters.”"
+  },
+  "VaraNordica": {
+    "DisplayName": "Nordic Fishing Rod",
+    "Tooltip": "Grants 10 additional fishing power in the waters of Niflvar.\n“Even the old warriors had families to feed.”"
+  },
+  "BotasDoViajante": {
+    "DisplayName": "Traveler's Boots",
+    "Tooltip": "Increases movement speed while equipped"
+  },
+  "CapaDoNorte": {
+    "DisplayName": "Northern Cloak"
+  },
+  "BussolaDosReinos": {
+    "DisplayName": "Compass of the Realms",
+    "Tooltip": "Hold or equip to follow the direction of your portal, nearby snow, or ruins in Niflvar.\n“Its needle follows the energy of Yggdrasil rather than north.”"
+  },
+  "PocaoDaResistencia": {
+    "DisplayName": "Runic Resistance Potion",
+    "Tooltip": "Grants +4 defense for 5 minutes.\n“May your skin be as strong as the walls of Asgard.”"
+  },
+  "MedalhaoDaSorte": {
+    "DisplayName": "Medallion of Fortune",
+    "Tooltip": "Slightly improves luck, including loot rolls that use it"
+  },
+  "PocaoDaInvisibilidade": {
+    "DisplayName": "Invisibility Potion",
+    "Tooltip": "Grants invisibility for 30 seconds at default settings"
+  },
+  "PeixeDourado": {
+    "DisplayName": "Gilded Fish",
+    "Tooltip": "A valuable rare fish that can be caught in fresh water"
+  },
+  "MachadoRunico": {
+    "DisplayName": "Runic Axe"
+  },
+  "MarteloAncestral": {
+    "DisplayName": "Ancestral Hammer"
+  },
+  "LancaDoNorte": {
+    "DisplayName": "Northern Spear"
+  },
+  "ArcoRunico": {
+    "DisplayName": "Runic Bow"
+  },
+  "PicaretaRunica": {
+    "DisplayName": "Runic Pickaxe",
+    "Tooltip": "Mines 10% faster in Niflvar.\n“The stones reveal their secrets to those who know their runes.”"
+  },
+  "GrimorioAncestral": {
+    "DisplayName": "Ancestral Grimoire"
+  },
+  "EscudoNordico": {
+    "DisplayName": "Nordic Shield"
+  },
+  "PocaoDaFuria": {
+    "DisplayName": "Nordic Fury Potion",
+    "Tooltip": "Increases all damage by 10% for 5 minutes. With Wrath, only the stronger bonus applies.\n“A warrior’s fury can be more dangerous than the blade itself.”"
+  },
+  "PergaminhoDeIdentificacao": {
+    "DisplayName": "Scroll of Identification",
+    "Tooltip": "Consumes a Sealed Relic to reveal the materials inside"
+  },
+  "KitDeReparoRunico": {
+    "DisplayName": "Runic Repair Kit",
+    "Tooltip": "Repairs the first worn runic shop weapon or tool in your inventory"
+  },
+  "AmuletoDoGuardiao": {
+    "DisplayName": "Guardian Amulet",
+    "Tooltip": "Grants +20 maximum life. Below 25% life, reduces incoming damage by 10%.\n“As long as life remains in your heart, the guardian will stand beside you.”"
+  },
+  "PenaAncestral": {
+    "DisplayName": "Ancestral Feather",
+    "Tooltip": "Improves jumping and movement speed while equipped"
+  },
+  "EstandarteNordico": {
+    "DisplayName": "Nordic War Banner",
+    "Tooltip": "Placeable. Grants +5% damage and +2 defense within 35 tiles.\n“While our banner stands, our story is not over.”"
+  },
+  "RunaDeFenrir": {
+    "DisplayName": "Fenrir's Rune",
+    "Tooltip": "Increases melee damage while equipped"
+  },
+  "ArmaduraDoGuardiao": {
+    "DisplayName": "Guardian's Armor",
+    "Tooltip": "Right-click to get the Nordic Amber helmet, chestplate and leggings"
+  },
+  "CristalAncestral": {
+    "DisplayName": "Ancestral Crystal"
+  },
+  "ChaveDosReinos": {
+    "DisplayName": "Key of the Realms",
+    "Tooltip": "Opens a passage to the Runic Arena. Use again to return"
+  },
+  "EssenciaDivina": {
+    "DisplayName": "Divine Essence"
+  },
+  "PocaoDaImortalidade": {
+    "DisplayName": "Potion of Immortality"
+  },
+  "ColarDeYggdrasil": {
+    "DisplayName": "Yggdrasil's Necklace",
+    "Tooltip": "Increases maximum life while equipped"
+  },
+  "RunaDosNoveReinos": {
+    "DisplayName": "Rune of the Nine Realms",
+    "Tooltip": "Increases all damage while equipped"
+  },
+  "BauAncestral": {
+    "DisplayName": "Ancestral Chest",
+    "Tooltip": "Right-click to receive random ancestral materials"
+  },
+  "CoroaDosNoveReinos": {
+    "DisplayName": "Crown of the Nine Realms",
+    "Tooltip": "Increases all damage while equipped"
+  },
+  "LagrimaDeYggdrasil": {
+    "DisplayName": "Yggdrasil's Tear"
+  },
+  "MedalhaoDaEternidade": {
+    "DisplayName": "Medallion of Eternity",
+    "Tooltip": "Increases maximum life while equipped"
+  },
+  "RunaDoDestino": {
+    "DisplayName": "Rune of Destiny",
+    "Tooltip": "Increases critical strike chance while equipped"
+  },
+  "CapaOriginalDeEirik": {
+    "DisplayName": "Eirik's Original Cloak"
+  },
+  "ReliquiaDoPaiDeTodos": {
+    "DisplayName": "Relic of the Allfather"
+  },
+  "FragmentoRunico": {
+    "DisplayName": "Runic Fragment"
+  },
+  "CoracaoDeFenrir": {
+    "DisplayName": "Fenrir's Heart"
+  },
+  "ChaveAncestral": {
+    "DisplayName": "Ancestral Key"
+  },
+  "AmuletoDoViajante": {
+    "DisplayName": "Traveler's Amulet",
+    "Tooltip": "Increases maximum life while equipped"
+  },
+  "ReliquiaSelada": {
+    "DisplayName": "Sealed Relic"
+  },
+  "ExpandedRunicBag": {
+    "DisplayName": "Expanded Runic Bag",
+    "Tooltip": "Right-click in the inventory to open 10 storage slots saved with your character.\n“Its interior defies the laws of the known worlds.”"
+  },
+  "NordicBlueprint": {
+    "DisplayName": "Nordic Blueprint",
+    "Tooltip": "Learn advanced Runic Forge recipes, once per character.\n“Knowledge is the only weapon time cannot destroy.”"
+  },
+  "OdinsFeather": {
+    "DisplayName": "Odin’s Feather",
+    "Tooltip": "Increases movement speed by 15%, improves jump height, prevents fall damage and grants an extra jump.\n“A feather left by one of the ravens that watched the Nine Realms.”"
+  },
+  "ChifreDeNiflheim": {
+    "DisplayName": "Horn of Niflheim",
+    "Tooltip": "Starts the Night of Fimbulwinter on the surface at night after accepting Eirik’s quest."
+  },
+  "PresasDeFenrir": {
+    "DisplayName": "Fenrir Fangs",
+    "Tooltip": "An ingredient of the Horn of Niflheim."
+  },
+  "SeloDoInverno": {
+    "DisplayName": "Winter Seal",
+    "Tooltip": "Currency for Eirik’s Artifacts of Niflheim shop."
+  },
+  "LaminaDoInverno": {
+    "DisplayName": "Winter Blade",
+    "Tooltip": "Strikes inflict frostburn."
+  },
+  "CajadoDeNiflheim": {
+    "DisplayName": "Niflheim Staff",
+    "Tooltip": "Fires an ice shard that pierces enemies."
+  },
+  "ArcoDaNevasca": {
+    "DisplayName": "Blizzard Bow",
+    "Tooltip": "Turns wooden arrows into frostburn arrows."
+  },
+  "CoracaoCongelado": {
+    "DisplayName": "Frozen Heart",
+    "Tooltip": "Slows heat loss during the invasion."
+  },
+  "ElmoDoInverno": {
+    "DisplayName": "Winter Helm",
+    "Tooltip": "Part of the Winter Armor set."
+  },
+  "PeitoralDoInverno": {
+    "DisplayName": "Winter Breastplate",
+    "Tooltip": "Part of the Winter Armor set."
+  },
+  "GrevasDoInverno": {
+    "DisplayName": "Winter Greaves",
+    "Tooltip": "Part of the Winter Armor set."
+  },
+  "FilhoteDeNiflheim": {
+    "DisplayName": "Niflheim Pup",
+    "Tooltip": "Summons a small spectral wolf pet."
+  }
+}

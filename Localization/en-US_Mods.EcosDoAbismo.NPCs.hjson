@@ -1,0 +1,26 @@
+{
+  "Draugr": {
+    "DisplayName": "Draugr"
+  },
+  "LoboDeNiflheim": {
+    "DisplayName": "Wolf of Niflheim"
+  },
+  "ArqueiroDoInverno": {
+    "DisplayName": "Forgotten Archer"
+  },
+  "FeiticeiraDoInverno": {
+    "DisplayName": "Winter Witch"
+  },
+  "BerserkerDoInverno": {
+    "DisplayName": "Corrupted Berserker"
+  },
+  "WyvernCongelada": {
+    "DisplayName": "Frozen Wyvern"
+  },
+  "JotunnAncestral": {
+    "DisplayName": "Ancient Jötunn"
+  },
+  "Hrodgar": {
+    "DisplayName": "Hróðgar, King of the Dead"
+  }
+}

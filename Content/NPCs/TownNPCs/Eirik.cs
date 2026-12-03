@@ -1,5 +1,7 @@
 using System;
 using System.Collections.Generic;
+using EcosDoAbismo.Content.Items.Eirik;
+using EcosDoAbismo.Content.Items.Fimbulwinter;
 using EcosDoAbismo.Content.Systems;
 using Terraria;
 using Terraria.GameContent.Bestiary;
@@ -18,10 +20,14 @@ namespace EcosDoAbismo.Content.NPCs.TownNPCs
 		private const int FirstWalkingFrame = 2;
 		private const int FirstGestureFrame = 5;
 		private const int GestureDuration = 36;
+		private enum ChatPage { Greeting, Journal, Catalog, Winter }
+		private const string ArtifactShop = "NiflheimArtifacts";
 
 		private int idleTicks;
 		private int gestureTicks;
 		private float walkDistance;
+		private ChatPage page;
+		private int catalogTier = 1;
 
 		public override void SetStaticDefaults() {
 			Main.npcFrameCount[Type] = 7;
@@ -84,6 +90,8 @@ namespace EcosDoAbismo.Content.NPCs.TownNPCs
 
 		public override string GetChat() {
 			gestureTicks = GestureDuration;
+			page = ChatPage.Greeting;
+			catalogTier = 1;
 			var player = Main.LocalPlayer.GetModPlayer<EirikPlayer>();
 			if (!player.HasMetEirik) {
 				player.HasMetEirik = true;
@@ -98,22 +106,136 @@ namespace EcosDoAbismo.Content.NPCs.TownNPCs
 		}
 
 		public override void SetChatButtons(ref string button, ref string button2) {
-			button = Text("HistoryButton");
-			button2 = Text("JourneyButton");
+			var progress = Main.LocalPlayer.GetModPlayer<EirikProgressPlayer>();
+			switch (page) {
+				case ChatPage.Catalog:
+					button = catalogTier > progress.Tier ? FimbulwinterSystem.Text("ArtifactShop") : EirikProgressPlayer.Text("BuyTier", catalogTier);
+					if (CatalogPages(progress) > 1)
+						button2 = EirikProgressPlayer.Text("NextTier");
+					break;
+				case ChatPage.Journal:
+					button = EirikProgressPlayer.Text("Back");
+					button2 = progress.CanDeliver ? EirikProgressPlayer.Text("Deliver") : Text("HistoryButton");
+					break;
+				case ChatPage.Winter:
+					button = EirikProgressPlayer.Text("Journal");
+					var winter = Main.LocalPlayer.GetModPlayer<FimbulwinterPlayer>();
+					if (!winter.EventQuestAccepted)
+						button2 = FimbulwinterSystem.Text("Accept");
+					break;
+				default:
+					button = EirikProgressPlayer.Text("Shop");
+					button2 = EirikProgressPlayer.Text("Journal");
+					break;
+			}
 		}
 
 		public override void OnChatButtonClicked(bool firstButton, ref string shop) {
 			gestureTicks = GestureDuration;
-			if (firstButton) {
-				Main.npcChatText = Text(DownedBossSystem.downedOdin ? "Dialogue.FirstSeal" : "Dialogue.Exile");
-				return;
+			var progress = Main.LocalPlayer.GetModPlayer<EirikProgressPlayer>();
+			switch (page) {
+				case ChatPage.Catalog:
+					if (firstButton && catalogTier <= CatalogPages(progress)) {
+						shop = catalogTier > progress.Tier ? ArtifactShop : ShopName(catalogTier);
+						break;
+					}
+					catalogTier = catalogTier % CatalogPages(progress) + 1;
+					ShowCatalog(progress);
+					break;
+				case ChatPage.Winter:
+					if (firstButton) {
+						page = ChatPage.Journal;
+						Main.npcChatText = progress.QuestText(true);
+					}
+					else {
+						Main.LocalPlayer.GetModPlayer<FimbulwinterPlayer>().AcceptQuest();
+						Main.npcChatText = WinterText();
+					}
+					break;
+				case ChatPage.Journal:
+					if (firstButton) {
+						page = ChatPage.Greeting;
+						Main.npcChatText = EirikProgressPlayer.Text("ShopDialogue" + progress.Tier);
+					}
+					else if (progress.Deliver()) {
+						Main.npcChatText = EirikProgressPlayer.Text("ShopDialogue" + progress.Tier)
+							+ "\n" + progress.QuestText(false);
+					}
+					else {
+						Main.npcChatText = Text(progress.Tier == EirikProgressPlayer.HighestTier
+							? "Dialogue.FirstSeal" : "Dialogue.Exile");
+					}
+					break;
+				default:
+					if (firstButton) {
+						page = ChatPage.Catalog;
+						catalogTier = progress.Tier;
+						ShowCatalog(progress);
+					}
+					else {
+						page = DownedBossSystem.downedFenrir ? ChatPage.Winter : ChatPage.Journal;
+						Main.npcChatText = page == ChatPage.Winter ? WinterText() : progress.QuestText(true);
+					}
+					break;
+			}
+		}
+
+		public override void AddShops() {
+			for (int tier = 1; tier <= EirikProgressPlayer.HighestTier; tier++) {
+				int stockTier = tier;
+				var unlocked = new Condition(EirikProgressPlayer.TextPrefix + "Requirement" + stockTier,
+					() => Main.LocalPlayer.GetModPlayer<EirikProgressPlayer>().Tier >= stockTier);
+				var shop = new NPCShop(Type, ShopName(stockTier));
+				foreach (var stock in EirikCatalog.All) {
+					if (stock.Tier == stockTier)
+						shop.Add(EirikWare.TypeOf(stock.Id), unlocked);
+				}
+				shop.Register();
 			}
 
-			string dialogue = DownedBossSystem.downedOdin ? "Dialogue.AfterOdin"
-				: DownedBossSystem.downedFenrir ? "Dialogue.AfterFenrir"
-				: Main.hardMode ? "Dialogue.Hardmode"
-				: "Dialogue.Journey";
-			Main.npcChatText = Text(dialogue);
+			NiflheimCurrency.Register();
+			var artifacts = new NPCShop(Type, ArtifactShop);
+			var completed = new Condition(FimbulwinterSystem.TextPrefix + "ArtifactCondition", () => FimbulwinterSystem.Completed);
+			AddArtifact<LaminaDoInverno>(artifacts, completed, 6);
+			AddArtifact<CajadoDeNiflheim>(artifacts, completed, 6);
+			AddArtifact<ArcoDaNevasca>(artifacts, completed, 6);
+			AddArtifact<CoracaoCongelado>(artifacts, completed, 5);
+			AddArtifact<ElmoDoInverno>(artifacts, completed, 4);
+			AddArtifact<PeitoralDoInverno>(artifacts, completed, 5);
+			AddArtifact<GrevasDoInverno>(artifacts, completed, 4);
+			AddArtifact<FilhoteDeNiflheim>(artifacts, completed, 11);
+			artifacts.Register();
+		}
+
+		private static void AddArtifact<T>(NPCShop shop, Condition condition, int price) where T : ModItem {
+			var item = new Item(ModContent.ItemType<T>()) {
+				shopSpecialCurrency = NiflheimCurrency.CurrencyId,
+				shopCustomPrice = price
+			};
+			shop.Add(item, condition);
+		}
+
+		public override void ModifyActiveShop(string shopName, Item[] items) {
+			foreach (var item in items) {
+				if (item?.ModItem is EirikWare ware)
+					item.shopCustomPrice = ware.Price;
+			}
+		}
+
+		private static string ShopName(int tier) => $"Stock{tier}";
+
+		private static int CatalogPages(EirikProgressPlayer progress) => progress.Tier + (FimbulwinterSystem.Completed ? 1 : 0);
+
+		private void ShowCatalog(EirikProgressPlayer progress) {
+			string dialogue = catalogTier > progress.Tier ? FimbulwinterSystem.Text("ArtifactDialogue")
+				: EirikProgressPlayer.Text("ShopDialogue" + catalogTier);
+			Main.npcChatText = dialogue + "\n" + EirikProgressPlayer.Text("CatalogPage", catalogTier, CatalogPages(progress));
+		}
+
+		private static string WinterText() {
+			var player = Main.LocalPlayer.GetModPlayer<FimbulwinterPlayer>();
+			string key = FimbulwinterSystem.Completed ? "QuestWon" : player.EventQuestAccepted ? "QuestAccepted" : "QuestOffer";
+			return FimbulwinterSystem.Text("QuestTitle") + "\n" + FimbulwinterSystem.Text(key);
 		}
 
 		private string Text(string key) => Language.GetTextValue($"Mods.{Mod.Name}.NPCs.{Name}.{key}");
