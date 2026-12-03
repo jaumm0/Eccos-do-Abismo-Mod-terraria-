@@ -142,7 +142,10 @@ namespace EcosDoAbismo.Content.Systems
 		}
 
 		public override bool CanBuyItem(NPC vendor, Item[] shopInventory, Item item) =>
-			vendor.ModNPC is not Eirik || item.ModItem is not EirikWare ware || (ware.Stock.Tier > 0 && Tier >= ware.Stock.Tier);
+			vendor.ModNPC is not Eirik ||
+				(item.shopSpecialCurrency == Items.Fimbulwinter.NiflheimCurrency.CurrencyId
+					? FimbulwinterSystem.Completed
+					: item.ModItem is not EirikWare ware || (ware.Stock.Tier > 0 && Tier >= ware.Stock.Tier));
 
 		public override void SaveData(TagCompound tag) {
 			tag["tier"] = Tier;
@@ -161,6 +164,7 @@ namespace EcosDoAbismo.Content.Systems
 			if (Main.netMode == NetmodeID.SinglePlayer)
 				return;
 			var packet = Mod.GetPacket();
+			packet.Write((byte)EcosPacket.EirikProgress);
 			packet.Write((byte)Player.whoAmI);
 			packet.Write((byte)Tier);
 			packet.Send(toWho, fromWho);

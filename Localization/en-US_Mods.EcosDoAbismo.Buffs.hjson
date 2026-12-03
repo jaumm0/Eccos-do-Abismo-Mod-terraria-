@@ -34,5 +34,13 @@
   "EirikCampfireBuff": {
     "DisplayName": "Nordic Warmth",
     "Description": "Increases life and mana regeneration near the campfire."
+  },
+  "Hipotermia": {
+    "DisplayName": "Hypothermia",
+    "Description": "The cold slows your movement."
+  },
+  "FilhoteDoInvernoBuff": {
+    "DisplayName": "Niflheim Pup",
+    "Description": "A small spectral wolf follows you."
   }
 }

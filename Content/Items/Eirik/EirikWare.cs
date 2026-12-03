@@ -233,6 +233,9 @@ namespace EcosDoAbismo.Content.Items.Eirik
 				wear = Math.Min(wear + 1, MaximumWear);
 
 			switch (Stock.Effect) {
+				case WareEffect.Mead:
+					player.GetModPlayer<FimbulwinterPlayer>().WarmUp(24f);
+					return true;
 				case WareEffect.ReturnToEirik:
 					return true;
 				case WareEffect.ReturnToCamp:

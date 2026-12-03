@@ -218,5 +218,49 @@
   "OdinsFeather": {
     "DisplayName": "Pena de Odin",
     "Tooltip": "Aumenta em 15% a velocidade, melhora a altura do salto, anula dano de queda e permite um salto extra.\n“Uma pena deixada por um dos corvos que observavam os Nove Reinos.”"
+  },
+  "ChifreDeNiflheim": {
+    "DisplayName": "Chifre de Niflheim",
+    "Tooltip": "Inicia a Noite do Fimbulwinter na superfície, durante a noite e após aceitar a missão de Eirik."
+  },
+  "PresasDeFenrir": {
+    "DisplayName": "Presas de Fenrir",
+    "Tooltip": "Um dos ingredientes do Chifre de Niflheim."
+  },
+  "SeloDoInverno": {
+    "DisplayName": "Selo do Inverno",
+    "Tooltip": "Moeda usada na categoria Artefatos de Niflheim de Eirik."
+  },
+  "LaminaDoInverno": {
+    "DisplayName": "Lâmina do Inverno",
+    "Tooltip": "Seus golpes causam queimadura de gelo."
+  },
+  "CajadoDeNiflheim": {
+    "DisplayName": "Cajado de Niflheim",
+    "Tooltip": "Dispara um estilhaço de gelo que atravessa inimigos."
+  },
+  "ArcoDaNevasca": {
+    "DisplayName": "Arco da Nevasca",
+    "Tooltip": "Transforma flechas de madeira em flechas congelantes."
+  },
+  "CoracaoCongelado": {
+    "DisplayName": "Coração Congelado",
+    "Tooltip": "Retarda a perda de temperatura durante a invasão."
+  },
+  "ElmoDoInverno": {
+    "DisplayName": "Elmo do Inverno",
+    "Tooltip": "Parte da Armadura do Inverno."
+  },
+  "PeitoralDoInverno": {
+    "DisplayName": "Peitoral do Inverno",
+    "Tooltip": "Parte da Armadura do Inverno."
+  },
+  "GrevasDoInverno": {
+    "DisplayName": "Grevas do Inverno",
+    "Tooltip": "Parte da Armadura do Inverno."
+  },
+  "FilhoteDeNiflheim": {
+    "DisplayName": "Filhote de Niflheim",
+    "Tooltip": "Invoca um pequeno lobo espectral de estimação."
   }
 }

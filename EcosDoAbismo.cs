@@ -5,6 +5,8 @@ using Terraria.ModLoader;
 
 namespace EcosDoAbismo
 {
+	internal enum EcosPacket : byte { EirikProgress, WinterQuest, WinterSummon }
+
 	public class EcosDoAbismo : Mod
 	{
 		public static readonly Color VoidColor = new Color(140, 80, 210);
@@ -18,7 +20,18 @@ namespace EcosDoAbismo
 			}
 		}
 
-		public override void HandlePacket(BinaryReader reader, int whoAmI) =>
-			Content.Systems.EirikProgressPlayer.ReceivePacket(reader, whoAmI);
+		public override void HandlePacket(BinaryReader reader, int whoAmI) {
+			switch ((EcosPacket)reader.ReadByte()) {
+				case EcosPacket.EirikProgress:
+					Content.Systems.EirikProgressPlayer.ReceivePacket(reader, whoAmI);
+					break;
+				case EcosPacket.WinterQuest:
+					Content.Systems.FimbulwinterPlayer.ReceiveQuest(reader.ReadByte(), whoAmI);
+					break;
+				case EcosPacket.WinterSummon:
+					Content.Systems.FimbulwinterSystem.ReceiveSummon(whoAmI);
+					break;
+			}
+		}
 	}
 }

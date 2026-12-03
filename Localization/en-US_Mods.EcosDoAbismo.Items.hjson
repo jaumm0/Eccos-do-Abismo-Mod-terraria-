@@ -218,5 +218,49 @@
   "OdinsFeather": {
     "DisplayName": "Odin’s Feather",
     "Tooltip": "Increases movement speed by 15%, improves jump height, prevents fall damage and grants an extra jump.\n“A feather left by one of the ravens that watched the Nine Realms.”"
+  },
+  "ChifreDeNiflheim": {
+    "DisplayName": "Horn of Niflheim",
+    "Tooltip": "Starts the Night of Fimbulwinter on the surface at night after accepting Eirik’s quest."
+  },
+  "PresasDeFenrir": {
+    "DisplayName": "Fenrir Fangs",
+    "Tooltip": "An ingredient of the Horn of Niflheim."
+  },
+  "SeloDoInverno": {
+    "DisplayName": "Winter Seal",
+    "Tooltip": "Currency for Eirik’s Artifacts of Niflheim shop."
+  },
+  "LaminaDoInverno": {
+    "DisplayName": "Winter Blade",
+    "Tooltip": "Strikes inflict frostburn."
+  },
+  "CajadoDeNiflheim": {
+    "DisplayName": "Niflheim Staff",
+    "Tooltip": "Fires an ice shard that pierces enemies."
+  },
+  "ArcoDaNevasca": {
+    "DisplayName": "Blizzard Bow",
+    "Tooltip": "Turns wooden arrows into frostburn arrows."
+  },
+  "CoracaoCongelado": {
+    "DisplayName": "Frozen Heart",
+    "Tooltip": "Slows heat loss during the invasion."
+  },
+  "ElmoDoInverno": {
+    "DisplayName": "Winter Helm",
+    "Tooltip": "Part of the Winter Armor set."
+  },
+  "PeitoralDoInverno": {
+    "DisplayName": "Winter Breastplate",
+    "Tooltip": "Part of the Winter Armor set."
+  },
+  "GrevasDoInverno": {
+    "DisplayName": "Winter Greaves",
+    "Tooltip": "Part of the Winter Armor set."
+  },
+  "FilhoteDeNiflheim": {
+    "DisplayName": "Niflheim Pup",
+    "Tooltip": "Summons a small spectral wolf pet."
   }
 }

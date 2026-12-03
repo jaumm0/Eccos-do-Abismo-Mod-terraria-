@@ -34,5 +34,13 @@
   "EirikCampfireBuff": {
     "DisplayName": "Calor Nórdico",
     "Description": "Aumenta a regeneração de vida e mana perto da fogueira."
+  },
+  "Hipotermia": {
+    "DisplayName": "Hipotermia",
+    "Description": "O frio reduz sua velocidade de movimento."
+  },
+  "FilhoteDoInvernoBuff": {
+    "DisplayName": "Filhote de Niflheim",
+    "Description": "Um pequeno lobo espectral acompanha você."
   }
 }
