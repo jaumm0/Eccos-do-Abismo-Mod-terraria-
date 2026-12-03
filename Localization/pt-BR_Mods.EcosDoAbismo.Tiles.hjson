@@ -4,5 +4,8 @@
   },
   "NordicWarBannerTile": {
     "MapEntry": "Estandarte Nórdico"
+  },
+  "TrofeuDeFenrirTile": {
+    "MapEntry": "Troféu de Fenrir"
   }
 }

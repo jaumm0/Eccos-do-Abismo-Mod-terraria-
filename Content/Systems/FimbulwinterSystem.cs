@@ -1,6 +1,8 @@
 using System;
 using System.IO;
 using EcosDoAbismo.Content.Items.Fimbulwinter;
+using EcosDoAbismo.Content.NPCs.Bosses;
+using EcosDoAbismo.Content.Projectiles.FenrirCombat;
 using EcosDoAbismo.Content.NPCs.Fimbulwinter;
 using EcosDoAbismo.Content.Projectiles.Fimbulwinter;
 using Microsoft.Xna.Framework;
@@ -21,7 +23,11 @@ namespace EcosDoAbismo.Content.Systems
 		internal const int FinalWave = 8;
 		private const int ArenaRadius = 1840;
 		private const int PortalCharge = 42;
-		private static readonly int[] Goals = { 12, 10, 9, 7, 5, 3, 1, 1 };
+		private static readonly int[] Goals = { 12, 10, 9, 7, 5, 3, 2, 1 };
+		private const byte JotunnDefeated = 1;
+		private const byte HrodgarDefeated = 2;
+		private static byte defeatedMinibosses;
+		private static bool legacyArtifactsUnlocked;
 
 		internal static bool HasStarted { get; private set; }
 		internal static bool Completed { get; private set; }
@@ -30,14 +36,26 @@ namespace EcosDoAbismo.Content.Systems
 		internal static Vector2 Anchor { get; private set; }
 		internal static bool Active => Wave > 0;
 		internal static int WaveGoal => Active ? Goals[Wave - 1] : 0;
+		internal static bool ArtifactsUnlocked => Completed || legacyArtifactsUnlocked;
+		internal static Fenrir FinalBoss {
+			get {
+				if (Wave != FinalWave)
+					return null;
+				int id = NPC.FindFirstNPC(ModContent.NPCType<Fenrir>());
+				return id >= 0 ? Main.npc[id].ModNPC as Fenrir : null;
+			}
+		}
 
 		private int spawnDelay;
 		private bool wasDay;
 		private Vector2 pendingSpawn;
+		private int pendingType;
 		private int charge;
 
 		public override void OnWorldLoad() {
 			HasStarted = Completed = false;
+			legacyArtifactsUnlocked = false;
+			defeatedMinibosses = 0;
 			Wave = Kills = 0;
 			Anchor = Vector2.Zero;
 			wasDay = Main.dayTime;
@@ -54,7 +72,8 @@ namespace EcosDoAbismo.Content.Systems
 			player.active && !player.dead && player.Center.Y <= (Main.worldSurface + 12) * 16.0;
 
 		internal static bool MaySummon(Player player) =>
-			IsSurfacePlayer(player) && DownedBossSystem.downedFenrir && !Main.dayTime &&
+			IsSurfacePlayer(player) && player.GetModPlayer<FimbulwinterPlayer>().EventQuestAccepted &&
+			FimbulwinterPlayer.HasCompletedRuneQuest(player) && !Main.dayTime &&
 			!Active && !SubworldSystem.AnyActive() && !VoidNightSystem.voidNightActive &&
 			Main.invasionType == 0 && !Main.pumpkinMoon && !Main.snowMoon && !Main.bloodMoon;
 
@@ -64,6 +83,7 @@ namespace EcosDoAbismo.Content.Systems
 			HasStarted = true;
 			Wave = 1;
 			Kills = 0;
+			defeatedMinibosses = 0;
 			Anchor = player.Center;
 			charge = 0;
 			spawnDelay = 100;
@@ -101,7 +121,8 @@ namespace EcosDoAbismo.Content.Systems
 				return;
 			}
 			if (Main.dayTime) {
-				Finish(false);
+				if (FinalBoss?.DefeatAnimationPlaying != true)
+					Finish(false);
 				return;
 			}
 			if (charge > 0) {
@@ -114,14 +135,13 @@ namespace EcosDoAbismo.Content.Systems
 				return;
 			}
 
-			int type = TypeForWave(Wave);
-			int alive = NPC.CountNPCS(type);
-			int limit = Wave >= 7 ? 1 : Wave <= 3 ? 5 : 3;
-			if (alive >= limit || Kills + alive >= WaveGoal)
+			int type = NextSpawnType();
+			if (type == 0)
 				return;
 			foreach (Player player in Main.ActivePlayers) {
 				if (!InArena(player) || !FindSpawn(player, type, out pendingSpawn))
 					continue;
+				pendingType = type;
 				charge = PortalCharge;
 				Projectile.NewProjectile(new EntitySource_WorldEvent(), pendingSpawn, Vector2.Zero,
 					ModContent.ProjectileType<FendaDeNiflheim>(), 0, 0f, Main.myPlayer);
@@ -137,7 +157,7 @@ namespace EcosDoAbismo.Content.Systems
 				int tx = origin.X + (Main.rand.NextBool() ? 1 : -1) * Main.rand.Next(30, 56);
 				if (Math.Abs(tx * 16f - Anchor.X) > ArenaRadius - 64)
 					continue;
-				if (sample.noGravity) {
+				if (sample.noGravity && sample.ModNPC is not Fenrir) {
 					int ty = origin.Y - Main.rand.Next(7, 20);
 					if (WorldGen.InWorld(tx, ty, 22)) {
 						place = new Point(tx, ty).ToWorldCoordinates();
@@ -156,6 +176,11 @@ namespace EcosDoAbismo.Content.Systems
 					if (SpaceFor(sample, place))
 						return true;
 				}
+				if (sample.ModNPC is Fenrir && WorldGen.InWorld(tx, origin.Y - 22, 22)) {
+					place = new Point(tx, origin.Y - 22).ToWorldCoordinates();
+					if (SpaceFor(sample, place))
+						return true;
+				}
 			}
 			place = default;
 			return false;
@@ -168,7 +193,9 @@ namespace EcosDoAbismo.Content.Systems
 		}
 
 		private void ReleaseSpawn() {
-			int type = TypeForWave(Wave);
+			int type = pendingType;
+			if (type == 0 || (Wave != 7 && type != TypeForWave(Wave)))
+				return;
 			NPC sample = ContentSamples.NpcsByNetId[type];
 			if (!SpaceFor(sample, pendingSpawn))
 				return;
@@ -177,8 +204,11 @@ namespace EcosDoAbismo.Content.Systems
 					continue;
 				int index = NPC.NewNPC(new EntitySource_WorldEvent(), (int)pendingSpawn.X,
 					(int)(pendingSpawn.Y + sample.height / 2f), type, Target: player.whoAmI);
-				if (index < Main.maxNPCs)
+				if (index < Main.maxNPCs) {
 					Main.npc[index].netUpdate = true;
+					if (type == ModContent.NPCType<Fenrir>())
+						Announce("FenrirAppears");
+				}
 				return;
 			}
 		}
@@ -191,12 +221,34 @@ namespace EcosDoAbismo.Content.Systems
 			5 => ModContent.NPCType<BerserkerDoInverno>(),
 			6 => ModContent.NPCType<WyvernCongelada>(),
 			7 => ModContent.NPCType<JotunnAncestral>(),
-			8 => ModContent.NPCType<Hrodgar>(),
+			8 => ModContent.NPCType<Fenrir>(),
 			_ => 0
 		};
 
+		private static int NextSpawnType() {
+			int type = TypeForWave(Wave);
+			if (Wave == 7) {
+				if ((defeatedMinibosses & JotunnDefeated) == 0 && !NPC.AnyNPCs(type))
+					return type;
+				int hrodgar = ModContent.NPCType<Hrodgar>();
+				return (defeatedMinibosses & HrodgarDefeated) == 0 && !NPC.AnyNPCs(hrodgar) ? hrodgar : 0;
+			}
+			int alive = NPC.CountNPCS(type);
+			int limit = Wave == FinalWave ? 1 : Wave <= 3 ? 5 : 3;
+			return alive < limit && Kills + alive < WaveGoal ? type : 0;
+		}
+
 		internal void ReportKill(int type) {
-			if (Main.netMode == NetmodeID.MultiplayerClient || !Active || type != TypeForWave(Wave))
+			if (Main.netMode == NetmodeID.MultiplayerClient || !Active)
+				return;
+			if (Wave == 7) {
+				byte miniboss = type == ModContent.NPCType<JotunnAncestral>() ? JotunnDefeated :
+					type == ModContent.NPCType<Hrodgar>() ? HrodgarDefeated : (byte)0;
+				if (miniboss == 0 || (defeatedMinibosses & miniboss) != 0)
+					return;
+				defeatedMinibosses |= miniboss;
+			}
+			else if (type != TypeForWave(Wave))
 				return;
 			Kills++;
 			if (Kills < WaveGoal) {
@@ -220,21 +272,21 @@ namespace EcosDoAbismo.Content.Systems
 				Completed = true;
 			Wave = Kills = 0;
 			foreach (NPC npc in Main.ActiveNPCs) {
-				if (npc.ModNPC is not FimbulwinterEnemy || npc.life <= 0)
+				if (npc.ModNPC is not (FimbulwinterEnemy or Fenrir or FenrirLoboEspiritual) || npc.life <= 0)
 					continue;
 				npc.active = false;
 				if (Main.netMode == NetmodeID.Server)
 					NetMessage.SendData(MessageID.SyncNPC, number: npc.whoAmI);
 			}
 			foreach (Projectile projectile in Main.ActiveProjectiles) {
-				if (projectile.ModProjectile is FimbulwinterHazard)
+				if (projectile.ModProjectile is FimbulwinterHazard or FenrirHostileAttack)
 					projectile.Kill();
 			}
 			Announce(won ? "Victory" : "Dawn");
 			Sync();
 		}
 
-		private static void Announce(string key, params object[] args) {
+		internal static void Announce(string key, params object[] args) {
 			Color color = new(133, 220, 249);
 			if (Main.netMode == NetmodeID.Server)
 				ChatHelper.BroadcastChatMessage(NetworkText.FromKey(TextPrefix + key, args), color);
@@ -248,38 +300,54 @@ namespace EcosDoAbismo.Content.Systems
 		}
 
 		public override void SaveWorldData(TagCompound tag) {
+			tag["fimbulVersion"] = 2;
 			tag["fimbulStarted"] = HasStarted;
 			tag["fimbulCompleted"] = Completed;
+			tag["fimbulLegacyArtifacts"] = legacyArtifactsUnlocked;
 			if (!Active)
 				return;
 			tag["fimbulWave"] = Wave;
 			tag["fimbulKills"] = Kills;
+			tag["fimbulMinibosses"] = (int)defeatedMinibosses;
 			tag["fimbulX"] = Anchor.X;
 			tag["fimbulY"] = Anchor.Y;
 		}
 		public override void LoadWorldData(TagCompound tag) {
 			HasStarted = tag.GetBool("fimbulStarted");
-			Completed = tag.GetBool("fimbulCompleted");
-			RestoreProgress(tag.GetInt("fimbulWave"), tag.GetInt("fimbulKills"),
-				new Vector2(tag.GetFloat("fimbulX"), tag.GetFloat("fimbulY")));
+			bool legacy = tag.GetInt("fimbulVersion") < 2;
+			bool savedVictory = tag.GetBool("fimbulCompleted");
+			Completed = !legacy && savedVictory;
+			legacyArtifactsUnlocked = tag.GetBool("fimbulLegacyArtifacts") || (legacy && savedVictory);
+			int wave = tag.GetInt("fimbulWave");
+			RestoreProgress(legacy && wave >= 7 ? 7 : wave, legacy && wave >= 7 ? 0 : tag.GetInt("fimbulKills"),
+				new Vector2(tag.GetFloat("fimbulX"), tag.GetFloat("fimbulY")), legacy ? 0 : tag.GetInt("fimbulMinibosses"));
 		}
 
 		public override void NetSend(BinaryWriter writer) {
 			writer.Write(HasStarted);
 			writer.Write(Completed);
+			writer.Write(legacyArtifactsUnlocked);
 			writer.Write((byte)Wave);
 			writer.Write((byte)Kills);
+			writer.Write(defeatedMinibosses);
 			writer.Write(Anchor.X);
 			writer.Write(Anchor.Y);
 		}
 		public override void NetReceive(BinaryReader reader) {
 			HasStarted = reader.ReadBoolean();
 			Completed = reader.ReadBoolean();
-			RestoreProgress(reader.ReadByte(), reader.ReadByte(), new Vector2(reader.ReadSingle(), reader.ReadSingle()));
+			legacyArtifactsUnlocked = reader.ReadBoolean();
+			int wave = reader.ReadByte();
+			int kills = reader.ReadByte();
+			int minibosses = reader.ReadByte();
+			RestoreProgress(wave, kills, new Vector2(reader.ReadSingle(), reader.ReadSingle()), minibosses);
 		}
-		private static void RestoreProgress(int wave, int kills, Vector2 anchor) {
+		private static void RestoreProgress(int wave, int kills, Vector2 anchor, int minibosses) {
 			Wave = Math.Clamp(wave, 0, FinalWave);
 			Kills = Active ? Math.Clamp(kills, 0, WaveGoal - 1) : 0;
+			defeatedMinibosses = Wave == 7 ? (byte)(minibosses & 3) : (byte)0;
+			if (Wave == 7)
+				Kills = defeatedMinibosses is JotunnDefeated or HrodgarDefeated ? 1 : 0;
 			Anchor = anchor;
 		}
 	}

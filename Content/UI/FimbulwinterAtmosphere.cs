@@ -15,8 +15,9 @@ namespace EcosDoAbismo.Content.UI
 	{
 		public override void ModifySunLightColor(ref Color tileColor, ref Color backgroundColor) {
 			if (!Main.dedServ && FimbulwinterSystem.InArena(Main.LocalPlayer)) {
-				tileColor = Color.Lerp(tileColor, new Color(85, 123, 175), .40f);
-				backgroundColor = Color.Lerp(backgroundColor, new Color(16, 38, 86), .63f);
+				bool dark = FimbulwinterSystem.FinalBoss?.Phase == 3;
+				tileColor = Color.Lerp(tileColor, dark ? new Color(41, 32, 51) : new Color(85, 123, 175), dark ? .68f : .40f);
+				backgroundColor = Color.Lerp(backgroundColor, dark ? new Color(9, 7, 20) : new Color(16, 38, 86), dark ? .91f : .63f);
 			}
 		}
 
@@ -55,6 +56,9 @@ namespace EcosDoAbismo.Content.UI
 			int wave = FimbulwinterSystem.Wave;
 			int goal = FimbulwinterSystem.WaveGoal;
 			float progress = goal > 0 ? (float)FimbulwinterSystem.Kills / goal : 0f;
+			var fenrir = FimbulwinterSystem.FinalBoss;
+			if (fenrir != null)
+				progress = fenrir.DefeatAnimationPlaying ? 1f : 1f - fenrir.NPC.life / (float)fenrir.NPC.lifeMax;
 			int width = 342;
 			int x = (int)(Main.screenWidth / Main.UIScale / 2f) - width / 2;
 			int y = 53;
@@ -62,7 +66,8 @@ namespace EcosDoAbismo.Content.UI
 			Fill(panel, new Color(13, 27, 47, 221));
 			Fill(new Rectangle(x, y, width, 2), new Color(113, 201, 249, 227));
 			DrawText(FimbulwinterSystem.Text("Title"), x + 12, y + 5, .88f);
-			DrawText(FimbulwinterSystem.Text("WaveHud", wave, FimbulwinterSystem.Text("Wave" + wave)), x + 12, y + 27, .78f);
+			DrawText(FimbulwinterSystem.Text("WaveHud", wave,
+				FimbulwinterSystem.Text(fenrir != null ? "FenrirPhase" + fenrir.Phase : "Wave" + wave)), x + 12, y + 27, .78f);
 			DrawText(FimbulwinterSystem.Text("WavePercent", Math.Round(progress * 100f)), x + 12, y + 47, .68f);
 			Bar(new Rectangle(x + 12, y + 64, width - 24, 5), progress, new Color(87, 174, 247));
 			string key = state.Temperature <= 25f ? "Cold" : "Temperature";

@@ -221,11 +221,11 @@
   },
   "ChifreDeNiflheim": {
     "DisplayName": "Horn of Niflheim",
-    "Tooltip": "Starts the Night of Fimbulwinter on the surface at night after accepting Eirik’s quest."
+    "Tooltip": "Starts the Night of Fimbulwinter on the surface at night after accepting The Eternal Winter."
   },
   "PresasDeFenrir": {
     "DisplayName": "Fenrir Fangs",
-    "Tooltip": "An ingredient of the Horn of Niflheim."
+    "Tooltip": "A material for forging the Gleipnir Chain."
   },
   "SeloDoInverno": {
     "DisplayName": "Winter Seal",
@@ -262,5 +262,41 @@
   "FilhoteDeNiflheim": {
     "DisplayName": "Niflheim Pup",
     "Tooltip": "Summons a small spectral wolf pet."
+  },
+  "PresaDoRagnarok": {
+    "DisplayName": "Fang of Ragnarök",
+    "Tooltip": "Each swing launches an ice slash."
+  },
+  "GarrasDeGleipnir": {
+    "DisplayName": "Gleipnir Claws",
+    "Tooltip": "Alternates sweeping slashes that frostburn enemies."
+  },
+  "UivoDoFimbulwinter": {
+    "DisplayName": "Fimbulwinter Howl",
+    "Tooltip": "Fires three glacial waves in a spread."
+  },
+  "ArcoDoDevorador": {
+    "DisplayName": "Devourer’s Bow",
+    "Tooltip": "Turns wooden arrows into frost arrows."
+  },
+  "CajadoDaMatilha": {
+    "DisplayName": "Pack Staff",
+    "Tooltip": "Summons a spectral wolf to fight your enemies."
+  },
+  "CorrenteDeGleipnir": {
+    "DisplayName": "Gleipnir Chain",
+    "Tooltip": "Grants immunity to Chilled and reduces incoming damage below 40% life."
+  },
+  "AlmaDaFeraPrimordial": {
+    "DisplayName": "Soul of the Primordial Beast",
+    "Tooltip": "A material for reforging Gleipnir."
+  },
+  "FilhoteDeFenrir": {
+    "DisplayName": "Fenrir Pup",
+    "Tooltip": "Summons a little Fenrir pet."
+  },
+  "TrofeuDeFenrir": {
+    "DisplayName": "Fenrir Trophy",
+    "Tooltip": "Can be hung on a wall."
   }
 }

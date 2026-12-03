@@ -4,5 +4,8 @@
   },
   "NordicWarBannerTile": {
     "MapEntry": "Nordic War Banner"
+  },
+  "TrofeuDeFenrirTile": {
+    "MapEntry": "Fenrir Trophy"
   }
 }

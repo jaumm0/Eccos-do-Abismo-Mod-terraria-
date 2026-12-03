@@ -221,11 +221,11 @@
   },
   "ChifreDeNiflheim": {
     "DisplayName": "Chifre de Niflheim",
-    "Tooltip": "Inicia a Noite do Fimbulwinter na superfície, durante a noite e após aceitar a missão de Eirik."
+    "Tooltip": "Inicia a Noite do Fimbulwinter na superfície, à noite, após aceitar O Inverno Eterno."
   },
   "PresasDeFenrir": {
     "DisplayName": "Presas de Fenrir",
-    "Tooltip": "Um dos ingredientes do Chifre de Niflheim."
+    "Tooltip": "Material para forjar a Corrente de Gleipnir."
   },
   "SeloDoInverno": {
     "DisplayName": "Selo do Inverno",
@@ -262,5 +262,41 @@
   "FilhoteDeNiflheim": {
     "DisplayName": "Filhote de Niflheim",
     "Tooltip": "Invoca um pequeno lobo espectral de estimação."
+  },
+  "PresaDoRagnarok": {
+    "DisplayName": "Presa do Ragnarök",
+    "Tooltip": "Cada golpe lança um corte de gelo."
+  },
+  "GarrasDeGleipnir": {
+    "DisplayName": "Garras de Gleipnir",
+    "Tooltip": "Alterna cortes curvos que congelam os alvos."
+  },
+  "UivoDoFimbulwinter": {
+    "DisplayName": "Uivo do Fimbulwinter",
+    "Tooltip": "Lança três ondas glaciais em leque."
+  },
+  "ArcoDoDevorador": {
+    "DisplayName": "Arco do Devorador",
+    "Tooltip": "Transforma flechas de madeira em flechas de gelo."
+  },
+  "CajadoDaMatilha": {
+    "DisplayName": "Cajado da Matilha",
+    "Tooltip": "Invoca um lobo espectral para atacar seus inimigos."
+  },
+  "CorrenteDeGleipnir": {
+    "DisplayName": "Corrente de Gleipnir",
+    "Tooltip": "Concede imunidade à lentidão por frio e reduz o dano recebido abaixo de 40% de vida."
+  },
+  "AlmaDaFeraPrimordial": {
+    "DisplayName": "Alma da Fera Primordial",
+    "Tooltip": "Material para refazer a Corrente de Gleipnir."
+  },
+  "FilhoteDeFenrir": {
+    "DisplayName": "Filhote de Fenrir",
+    "Tooltip": "Invoca um pequeno Fenrir de estimação."
+  },
+  "TrofeuDeFenrir": {
+    "DisplayName": "Troféu de Fenrir",
+    "Tooltip": "Pode ser pendurado na parede."
   }
 }

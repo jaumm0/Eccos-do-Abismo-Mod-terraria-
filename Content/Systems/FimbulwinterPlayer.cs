@@ -13,8 +13,10 @@ namespace EcosDoAbismo.Content.Systems
 		internal float Temperature { get; private set; } = 100f;
 		private bool insulated;
 
+		internal static bool HasCompletedRuneQuest(Player player) => player.GetModPlayer<EirikProgressPlayer>().Tier >= 4;
+
 		internal void AcceptQuest() {
-			if (!DownedBossSystem.downedFenrir || EventQuestAccepted)
+			if (!HasCompletedRuneQuest(Player) || EventQuestAccepted)
 				return;
 			EventQuestAccepted = true;
 			Recipe.FindRecipes();

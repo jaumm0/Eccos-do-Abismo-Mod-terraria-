@@ -42,5 +42,13 @@
   "FilhoteDoInvernoBuff": {
     "DisplayName": "Niflheim Pup",
     "Description": "A small spectral wolf follows you."
+  },
+  "MatilhaDeFenrirBuff": {
+    "DisplayName": "Fenrir’s Pack",
+    "Description": "Spectral wolves fight for you."
+  },
+  "FilhoteDeFenrirBuff": {
+    "DisplayName": "Fenrir Pup",
+    "Description": "The pup follows you."
   }
 }

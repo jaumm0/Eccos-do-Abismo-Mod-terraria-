@@ -42,5 +42,13 @@
   "FilhoteDoInvernoBuff": {
     "DisplayName": "Filhote de Niflheim",
     "Description": "Um pequeno lobo espectral acompanha você."
+  },
+  "MatilhaDeFenrirBuff": {
+    "DisplayName": "Matilha de Fenrir",
+    "Description": "Lobos espectrais lutam por você."
+  },
+  "FilhoteDeFenrirBuff": {
+    "DisplayName": "Filhote de Fenrir",
+    "Description": "O filhote acompanha você."
   }
 }
