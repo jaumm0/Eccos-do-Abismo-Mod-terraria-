@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using EcosDoAbismo.Content.Items.Eirik;
 using EcosDoAbismo.Content.Systems;
 using Terraria;
 using Terraria.GameContent.Bestiary;
@@ -18,10 +19,13 @@ namespace EcosDoAbismo.Content.NPCs.TownNPCs
 		private const int FirstWalkingFrame = 2;
 		private const int FirstGestureFrame = 5;
 		private const int GestureDuration = 36;
+		private enum ChatPage { Greeting, Journal, Catalog }
 
 		private int idleTicks;
 		private int gestureTicks;
 		private float walkDistance;
+		private ChatPage page;
+		private int catalogTier = 1;
 
 		public override void SetStaticDefaults() {
 			Main.npcFrameCount[Type] = 7;
@@ -84,6 +88,8 @@ namespace EcosDoAbismo.Content.NPCs.TownNPCs
 
 		public override string GetChat() {
 			gestureTicks = GestureDuration;
+			page = ChatPage.Greeting;
+			catalogTier = 1;
 			var player = Main.LocalPlayer.GetModPlayer<EirikPlayer>();
 			if (!player.HasMetEirik) {
 				player.HasMetEirik = true;
@@ -98,22 +104,90 @@ namespace EcosDoAbismo.Content.NPCs.TownNPCs
 		}
 
 		public override void SetChatButtons(ref string button, ref string button2) {
-			button = Text("HistoryButton");
-			button2 = Text("JourneyButton");
+			var progress = Main.LocalPlayer.GetModPlayer<EirikProgressPlayer>();
+			switch (page) {
+				case ChatPage.Catalog:
+					button = EirikProgressPlayer.Text("BuyTier", catalogTier);
+					if (progress.Tier > 1)
+						button2 = EirikProgressPlayer.Text("NextTier");
+					break;
+				case ChatPage.Journal:
+					button = EirikProgressPlayer.Text("Back");
+					button2 = progress.CanDeliver ? EirikProgressPlayer.Text("Deliver") : Text("HistoryButton");
+					break;
+				default:
+					button = EirikProgressPlayer.Text("Shop");
+					button2 = EirikProgressPlayer.Text("Journal");
+					break;
+			}
 		}
 
 		public override void OnChatButtonClicked(bool firstButton, ref string shop) {
 			gestureTicks = GestureDuration;
-			if (firstButton) {
-				Main.npcChatText = Text(DownedBossSystem.downedOdin ? "Dialogue.FirstSeal" : "Dialogue.Exile");
-				return;
+			var progress = Main.LocalPlayer.GetModPlayer<EirikProgressPlayer>();
+			switch (page) {
+				case ChatPage.Catalog:
+					if (firstButton && catalogTier <= progress.Tier) {
+						shop = ShopName(catalogTier);
+						break;
+					}
+					catalogTier = catalogTier % progress.Tier + 1;
+					ShowCatalog(progress);
+					break;
+				case ChatPage.Journal:
+					if (firstButton) {
+						page = ChatPage.Greeting;
+						Main.npcChatText = EirikProgressPlayer.Text("ShopDialogue" + progress.Tier);
+					}
+					else if (progress.Deliver()) {
+						Main.npcChatText = EirikProgressPlayer.Text("ShopDialogue" + progress.Tier)
+							+ "\n" + progress.QuestText(false);
+					}
+					else {
+						Main.npcChatText = Text(progress.Tier == EirikProgressPlayer.HighestTier
+							? "Dialogue.FirstSeal" : "Dialogue.Exile");
+					}
+					break;
+				default:
+					if (firstButton) {
+						page = ChatPage.Catalog;
+						catalogTier = progress.Tier;
+						ShowCatalog(progress);
+					}
+					else {
+						page = ChatPage.Journal;
+						Main.npcChatText = progress.QuestText(true);
+					}
+					break;
 			}
+		}
 
-			string dialogue = DownedBossSystem.downedOdin ? "Dialogue.AfterOdin"
-				: DownedBossSystem.downedFenrir ? "Dialogue.AfterFenrir"
-				: Main.hardMode ? "Dialogue.Hardmode"
-				: "Dialogue.Journey";
-			Main.npcChatText = Text(dialogue);
+		public override void AddShops() {
+			for (int tier = 1; tier <= EirikProgressPlayer.HighestTier; tier++) {
+				int stockTier = tier;
+				var unlocked = new Condition(EirikProgressPlayer.TextPrefix + "Requirement" + stockTier,
+					() => Main.LocalPlayer.GetModPlayer<EirikProgressPlayer>().Tier >= stockTier);
+				var shop = new NPCShop(Type, ShopName(stockTier));
+				foreach (var stock in EirikCatalog.All) {
+					if (stock.Tier == stockTier)
+						shop.Add(EirikWare.TypeOf(stock.Id), unlocked);
+				}
+				shop.Register();
+			}
+		}
+
+		public override void ModifyActiveShop(string shopName, Item[] items) {
+			foreach (var item in items) {
+				if (item?.ModItem is EirikWare ware)
+					item.shopCustomPrice = ware.Price;
+			}
+		}
+
+		private static string ShopName(int tier) => $"Stock{tier}";
+
+		private void ShowCatalog(EirikProgressPlayer progress) {
+			Main.npcChatText = EirikProgressPlayer.Text("ShopDialogue" + catalogTier)
+				+ "\n" + EirikProgressPlayer.Text("CatalogPage", catalogTier, progress.Tier);
 		}
 
 		private string Text(string key) => Language.GetTextValue($"Mods.{Mod.Name}.NPCs.{Name}.{key}");

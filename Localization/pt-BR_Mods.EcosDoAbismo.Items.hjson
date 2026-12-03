@@ -1,0 +1,203 @@
+{
+  "PaoNordico": {
+    "DisplayName": "Pão Nórdico"
+  },
+  "HidromelDoViajante": {
+    "DisplayName": "Hidromel do Viajante",
+    "Tooltip": "Aumenta a regeneração de vida e mana"
+  },
+  "LanternaDoNorte": {
+    "DisplayName": "Lanterna do Norte",
+    "Tooltip": "Ilumina a área ao redor enquanto equipada"
+  },
+  "PocaoDeCuraRunica": {
+    "DisplayName": "Poção de Cura Rúnica"
+  },
+  "PedraDeRetorno": {
+    "DisplayName": "Pedra de Retorno",
+    "Tooltip": "Consumível. Retorna até Eirik se ele estiver neste mundo"
+  },
+  "CarneDefumada": {
+    "DisplayName": "Carne Defumada"
+  },
+  "RunasDeViagem": {
+    "DisplayName": "Runas de Viagem",
+    "Tooltip": "Retorna ao ponto de surgimento do mundo principal"
+  },
+  "BolsaDeErvas": {
+    "DisplayName": "Bolsa de Ervas",
+    "Tooltip": "Abra com o botão direito para receber ingredientes de poções"
+  },
+  "EssenciaRunica": {
+    "DisplayName": "Essência Rúnica"
+  },
+  "PocaoDoVento": {
+    "DisplayName": "Poção do Vento"
+  },
+  "FogueiraNordica": {
+    "DisplayName": "Fogueira Nórdica",
+    "Tooltip": "Pode ser colocada e regenera vida na área"
+  },
+  "MapaDoExplorador": {
+    "DisplayName": "Mapa do Explorador",
+    "Tooltip": "Revela minérios e tesouros próximos por tempo limitado"
+  },
+  "RunaDaProtecao": {
+    "DisplayName": "Runa da Proteção",
+    "Tooltip": "Aumenta a defesa enquanto equipada"
+  },
+  "PedraDeVigia": {
+    "DisplayName": "Pedra de Vigia",
+    "Tooltip": "Cria um círculo temporário de proteção no local em que for usada"
+  },
+  "HidromelEnvelhecido": {
+    "DisplayName": "Hidromel Envelhecido",
+    "Tooltip": "Regenera vida e mana 30% mais rápido que o hidromel comum com os valores padrão"
+  },
+  "MachadoDoLenhador": {
+    "DisplayName": "Machado do Lenhador"
+  },
+  "VaraNordica": {
+    "DisplayName": "Vara Nórdica"
+  },
+  "BotasDoViajante": {
+    "DisplayName": "Botas do Viajante",
+    "Tooltip": "Aumenta a velocidade de movimento enquanto equipada"
+  },
+  "CapaDoNorte": {
+    "DisplayName": "Capa do Norte"
+  },
+  "BussolaDosReinos": {
+    "DisplayName": "Bússola dos Reinos",
+    "Tooltip": "Indica como chegar ao reino nórdico pelo Portal de Niflvar"
+  },
+  "PocaoDaResistencia": {
+    "DisplayName": "Poção da Resistência"
+  },
+  "MedalhaoDaSorte": {
+    "DisplayName": "Medalhão da Sorte",
+    "Tooltip": "Melhora ligeiramente a sorte, inclusive nas rolagens de saque que a consideram"
+  },
+  "PocaoDaInvisibilidade": {
+    "DisplayName": "Poção da Invisibilidade",
+    "Tooltip": "Concede invisibilidade por 30 segundos com os valores padrão"
+  },
+  "PeixeDourado": {
+    "DisplayName": "Peixe Dourado",
+    "Tooltip": "Um peixe raro e valioso. Pode ser pescado em água doce"
+  },
+  "MachadoRunico": {
+    "DisplayName": "Machado Rúnico"
+  },
+  "MarteloAncestral": {
+    "DisplayName": "Martelo Ancestral"
+  },
+  "LancaDoNorte": {
+    "DisplayName": "Lança do Norte"
+  },
+  "ArcoRunico": {
+    "DisplayName": "Arco Rúnico"
+  },
+  "PicaretaRunica": {
+    "DisplayName": "Picareta Rúnica"
+  },
+  "GrimorioAncestral": {
+    "DisplayName": "Grimório Ancestral"
+  },
+  "EscudoNordico": {
+    "DisplayName": "Escudo Nórdico"
+  },
+  "PocaoDaFuria": {
+    "DisplayName": "Poção da Fúria"
+  },
+  "PergaminhoDeIdentificacao": {
+    "DisplayName": "Pergaminho de Identificação",
+    "Tooltip": "Consome uma Relíquia Selada e revela os materiais guardados nela"
+  },
+  "KitDeReparoRunico": {
+    "DisplayName": "Kit de Reparo Rúnico",
+    "Tooltip": "Repara o primeiro equipamento rúnico desgastado da loja encontrado no inventário"
+  },
+  "AmuletoDoGuardiao": {
+    "DisplayName": "Amuleto do Guardião",
+    "Tooltip": "Aumenta a vida máxima enquanto equipado"
+  },
+  "PenaAncestral": {
+    "DisplayName": "Pena Ancestral",
+    "Tooltip": "Melhora o salto e a velocidade de movimento enquanto equipada"
+  },
+  "EstandarteNordico": {
+    "DisplayName": "Estandarte Nórdico",
+    "Tooltip": "Cria uma área temporária que aumenta o dano de aliados e jogadores próximos"
+  },
+  "RunaDeFenrir": {
+    "DisplayName": "Runa de Fenrir",
+    "Tooltip": "Aumenta o dano corpo a corpo enquanto equipada"
+  },
+  "ArmaduraDoGuardiao": {
+    "DisplayName": "Armadura do Guardião",
+    "Tooltip": "Abra com o botão direito para obter capacete, peitoral e calças de Âmbar Nórdico"
+  },
+  "CristalAncestral": {
+    "DisplayName": "Cristal Ancestral"
+  },
+  "ChaveDosReinos": {
+    "DisplayName": "Chave dos Reinos",
+    "Tooltip": "Abre uma passagem para a Arena Rúnica. Use de novo para retornar"
+  },
+  "EssenciaDivina": {
+    "DisplayName": "Essência Divina"
+  },
+  "PocaoDaImortalidade": {
+    "DisplayName": "Poção da Imortalidade"
+  },
+  "ColarDeYggdrasil": {
+    "DisplayName": "Colar de Yggdrasil",
+    "Tooltip": "Aumenta a vida máxima enquanto equipado"
+  },
+  "RunaDosNoveReinos": {
+    "DisplayName": "Runa dos Nove Reinos",
+    "Tooltip": "Aumenta todo o dano enquanto equipada"
+  },
+  "BauAncestral": {
+    "DisplayName": "Baú Ancestral",
+    "Tooltip": "Abra com o botão direito para receber materiais ancestrais aleatórios"
+  },
+  "CoroaDosNoveReinos": {
+    "DisplayName": "Coroa dos Nove Reinos",
+    "Tooltip": "Aumenta todo o dano enquanto equipada"
+  },
+  "LagrimaDeYggdrasil": {
+    "DisplayName": "Lágrima de Yggdrasil"
+  },
+  "MedalhaoDaEternidade": {
+    "DisplayName": "Medalhão da Eternidade",
+    "Tooltip": "Aumenta a vida máxima enquanto equipado"
+  },
+  "RunaDoDestino": {
+    "DisplayName": "Runa do Destino",
+    "Tooltip": "Aumenta a chance de acerto crítico enquanto equipada"
+  },
+  "CapaOriginalDeEirik": {
+    "DisplayName": "Capa Original de Eirik"
+  },
+  "ReliquiaDoPaiDeTodos": {
+    "DisplayName": "Relíquia do Pai de Todos"
+  },
+  "FragmentoRunico": {
+    "DisplayName": "Fragmento Rúnico"
+  },
+  "CoracaoDeFenrir": {
+    "DisplayName": "Coração de Fenrir"
+  },
+  "ChaveAncestral": {
+    "DisplayName": "Chave Ancestral"
+  },
+  "AmuletoDoViajante": {
+    "DisplayName": "Amuleto do Viajante",
+    "Tooltip": "Aumenta a vida máxima enquanto equipado"
+  },
+  "ReliquiaSelada": {
+    "DisplayName": "Relíquia Selada"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "TravelerMeadBuff": {
+    "DisplayName": "Traveler’s Mead",
+    "Description": "Increases life and mana regeneration"
+  },
+  "AgedMeadBuff": {
+    "DisplayName": "Aged Mead",
+    "Description": "Increases life and mana regeneration"
+  },
+  "EirikWindBuff": {
+    "DisplayName": "Northern Wind",
+    "Description": "Increases movement speed"
+  },
+  "EirikResistanceBuff": {
+    "DisplayName": "Runic Resistance",
+    "Description": "Increases defense"
+  },
+  "EirikFuryBuff": {
+    "DisplayName": "Runic Fury",
+    "Description": "Increases damage"
+  },
+  "EirikEnduranceBuff": {
+    "DisplayName": "Protection of Immortality",
+    "Description": "Reduces damage taken"
+  },
+  "EirikWardBuff": {
+    "DisplayName": "Ward Protection",
+    "Description": "Increases defense near the Ward Stone"
+  },
+  "EirikBannerBuff": {
+    "DisplayName": "Nordic Standard",
+    "Description": "Increases damage near the banner"
+  }
+}

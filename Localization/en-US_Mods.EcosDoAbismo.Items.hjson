@@ -1,0 +1,203 @@
+{
+  "PaoNordico": {
+    "DisplayName": "Nordic Bread"
+  },
+  "HidromelDoViajante": {
+    "DisplayName": "Traveler's Mead",
+    "Tooltip": "Increases life and mana regeneration"
+  },
+  "LanternaDoNorte": {
+    "DisplayName": "Northern Lantern",
+    "Tooltip": "Lights the surrounding area while equipped"
+  },
+  "PocaoDeCuraRunica": {
+    "DisplayName": "Runic Healing Potion"
+  },
+  "PedraDeRetorno": {
+    "DisplayName": "Return Stone",
+    "Tooltip": "Consumable. Returns you to Eirik if he is in this world"
+  },
+  "CarneDefumada": {
+    "DisplayName": "Smoked Meat"
+  },
+  "RunasDeViagem": {
+    "DisplayName": "Travel Runes",
+    "Tooltip": "Returns you to the main world's spawn point"
+  },
+  "BolsaDeErvas": {
+    "DisplayName": "Herb Pouch",
+    "Tooltip": "Right-click to open and receive potion ingredients"
+  },
+  "EssenciaRunica": {
+    "DisplayName": "Runic Essence"
+  },
+  "PocaoDoVento": {
+    "DisplayName": "Wind Potion"
+  },
+  "FogueiraNordica": {
+    "DisplayName": "Nordic Campfire",
+    "Tooltip": "Placeable. Boosts life regeneration nearby"
+  },
+  "MapaDoExplorador": {
+    "DisplayName": "Explorer's Map",
+    "Tooltip": "Highlights nearby ore and treasure for a limited time"
+  },
+  "RunaDaProtecao": {
+    "DisplayName": "Rune of Protection",
+    "Tooltip": "Increases defense while equipped"
+  },
+  "PedraDeVigia": {
+    "DisplayName": "Ward Stone",
+    "Tooltip": "Creates a temporary ward where used"
+  },
+  "HidromelEnvelhecido": {
+    "DisplayName": "Aged Mead",
+    "Tooltip": "Boosts life and mana regeneration 30% more than regular mead at default settings"
+  },
+  "MachadoDoLenhador": {
+    "DisplayName": "Woodcutter's Axe"
+  },
+  "VaraNordica": {
+    "DisplayName": "Nordic Fishing Rod"
+  },
+  "BotasDoViajante": {
+    "DisplayName": "Traveler's Boots",
+    "Tooltip": "Increases movement speed while equipped"
+  },
+  "CapaDoNorte": {
+    "DisplayName": "Northern Cloak"
+  },
+  "BussolaDosReinos": {
+    "DisplayName": "Compass of the Realms",
+    "Tooltip": "Shows how to reach the Nordic realm through the Niflvar Portal"
+  },
+  "PocaoDaResistencia": {
+    "DisplayName": "Resistance Potion"
+  },
+  "MedalhaoDaSorte": {
+    "DisplayName": "Medallion of Fortune",
+    "Tooltip": "Slightly improves luck, including loot rolls that use it"
+  },
+  "PocaoDaInvisibilidade": {
+    "DisplayName": "Invisibility Potion",
+    "Tooltip": "Grants invisibility for 30 seconds at default settings"
+  },
+  "PeixeDourado": {
+    "DisplayName": "Gilded Fish",
+    "Tooltip": "A valuable rare fish that can be caught in fresh water"
+  },
+  "MachadoRunico": {
+    "DisplayName": "Runic Axe"
+  },
+  "MarteloAncestral": {
+    "DisplayName": "Ancestral Hammer"
+  },
+  "LancaDoNorte": {
+    "DisplayName": "Northern Spear"
+  },
+  "ArcoRunico": {
+    "DisplayName": "Runic Bow"
+  },
+  "PicaretaRunica": {
+    "DisplayName": "Runic Pickaxe"
+  },
+  "GrimorioAncestral": {
+    "DisplayName": "Ancestral Grimoire"
+  },
+  "EscudoNordico": {
+    "DisplayName": "Nordic Shield"
+  },
+  "PocaoDaFuria": {
+    "DisplayName": "Fury Potion"
+  },
+  "PergaminhoDeIdentificacao": {
+    "DisplayName": "Scroll of Identification",
+    "Tooltip": "Consumes a Sealed Relic to reveal the materials inside"
+  },
+  "KitDeReparoRunico": {
+    "DisplayName": "Runic Repair Kit",
+    "Tooltip": "Repairs the first worn runic shop weapon or tool in your inventory"
+  },
+  "AmuletoDoGuardiao": {
+    "DisplayName": "Guardian's Amulet",
+    "Tooltip": "Increases maximum life while equipped"
+  },
+  "PenaAncestral": {
+    "DisplayName": "Ancestral Feather",
+    "Tooltip": "Improves jumping and movement speed while equipped"
+  },
+  "EstandarteNordico": {
+    "DisplayName": "Nordic Standard",
+    "Tooltip": "Creates a temporary area that increases damage for nearby players"
+  },
+  "RunaDeFenrir": {
+    "DisplayName": "Fenrir's Rune",
+    "Tooltip": "Increases melee damage while equipped"
+  },
+  "ArmaduraDoGuardiao": {
+    "DisplayName": "Guardian's Armor",
+    "Tooltip": "Right-click to get the Nordic Amber helmet, chestplate and leggings"
+  },
+  "CristalAncestral": {
+    "DisplayName": "Ancestral Crystal"
+  },
+  "ChaveDosReinos": {
+    "DisplayName": "Key of the Realms",
+    "Tooltip": "Opens a passage to the Runic Arena. Use again to return"
+  },
+  "EssenciaDivina": {
+    "DisplayName": "Divine Essence"
+  },
+  "PocaoDaImortalidade": {
+    "DisplayName": "Potion of Immortality"
+  },
+  "ColarDeYggdrasil": {
+    "DisplayName": "Yggdrasil's Necklace",
+    "Tooltip": "Increases maximum life while equipped"
+  },
+  "RunaDosNoveReinos": {
+    "DisplayName": "Rune of the Nine Realms",
+    "Tooltip": "Increases all damage while equipped"
+  },
+  "BauAncestral": {
+    "DisplayName": "Ancestral Chest",
+    "Tooltip": "Right-click to receive random ancestral materials"
+  },
+  "CoroaDosNoveReinos": {
+    "DisplayName": "Crown of the Nine Realms",
+    "Tooltip": "Increases all damage while equipped"
+  },
+  "LagrimaDeYggdrasil": {
+    "DisplayName": "Yggdrasil's Tear"
+  },
+  "MedalhaoDaEternidade": {
+    "DisplayName": "Medallion of Eternity",
+    "Tooltip": "Increases maximum life while equipped"
+  },
+  "RunaDoDestino": {
+    "DisplayName": "Rune of Destiny",
+    "Tooltip": "Increases critical strike chance while equipped"
+  },
+  "CapaOriginalDeEirik": {
+    "DisplayName": "Eirik's Original Cloak"
+  },
+  "ReliquiaDoPaiDeTodos": {
+    "DisplayName": "Relic of the Allfather"
+  },
+  "FragmentoRunico": {
+    "DisplayName": "Runic Fragment"
+  },
+  "CoracaoDeFenrir": {
+    "DisplayName": "Fenrir's Heart"
+  },
+  "ChaveAncestral": {
+    "DisplayName": "Ancestral Key"
+  },
+  "AmuletoDoViajante": {
+    "DisplayName": "Traveler's Amulet",
+    "Tooltip": "Increases maximum life while equipped"
+  },
+  "ReliquiaSelada": {
+    "DisplayName": "Sealed Relic"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "TravelerMeadBuff": {
+    "DisplayName": "Hidromel do Viajante",
+    "Description": "Aumenta a regeneração de vida e mana"
+  },
+  "AgedMeadBuff": {
+    "DisplayName": "Hidromel Envelhecido",
+    "Description": "Aumenta a regeneração de vida e mana"
+  },
+  "EirikWindBuff": {
+    "DisplayName": "Vento do Norte",
+    "Description": "Aumenta sua velocidade de movimento"
+  },
+  "EirikResistanceBuff": {
+    "DisplayName": "Resistência Rúnica",
+    "Description": "Aumenta sua defesa"
+  },
+  "EirikFuryBuff": {
+    "DisplayName": "Fúria Rúnica",
+    "Description": "Aumenta seu dano"
+  },
+  "EirikEnduranceBuff": {
+    "DisplayName": "Proteção da Imortalidade",
+    "Description": "Reduz o dano recebido"
+  },
+  "EirikWardBuff": {
+    "DisplayName": "Proteção da Vigia",
+    "Description": "Aumenta a defesa perto da Pedra de Vigia"
+  },
+  "EirikBannerBuff": {
+    "DisplayName": "Estandarte Nórdico",
+    "Description": "Aumenta o dano perto do estandarte"
+  }
+}
