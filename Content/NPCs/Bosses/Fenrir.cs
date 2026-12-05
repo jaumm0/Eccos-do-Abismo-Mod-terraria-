@@ -27,6 +27,7 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 		private const int FrameWidth = 448, FrameHeight = 320, FeetY = 294;
 		private const int SunWarning = 80;
 		private const int BreathFirstShot = 40, BreathShotInterval = 12, BreathLastShot = 76;
+		private const int DashStart = 33, DashBrake = 58, DashRecovery = 75, DashEnd = 81;
 		private const int SunDistance = 1600;
 		private const int BaseDamage = 95;
 		private static readonly Attack[] ChainedAttacks = { Attack.Bite, Attack.Leap, Attack.Breath, Attack.Claws, Attack.Dash };
@@ -163,12 +164,11 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 						Shoot<GarraGlacial>(Muzzle, Aim.RotatedBy(Tick == 30 ? -.18 : .12) * 12f, 43);
 					break;
 				case Attack.Dash:
-					if (Tick < 33)
-						Brake();
-					else if (Tick < 58)
+					if (Tick >= DashStart && Tick < DashBrake)
 						NPC.velocity.X = NPC.direction * (Phase == 3 ? 22f : 18f);
 					else
 						Brake();
+					DashDust();
 					break;
 				case Attack.Leap:
 					if (Tick == 27)
@@ -216,7 +216,7 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 			}
 
 			int duration = State switch {
-				Attack.Bite => 52, Attack.Claws => 70, Attack.Dash => 81, Attack.Leap => 105, Attack.Breath => 101,
+				Attack.Bite => 52, Attack.Claws => 70, Attack.Dash => DashEnd, Attack.Leap => 105, Attack.Breath => 101,
 				Attack.BreakChains => 75, Attack.Storm => 98, Attack.Pack => 92, Attack.AncientWave => 87, Attack.Sun => 120, _ => 85
 			};
 			if (Authority && Tick >= duration)
@@ -224,6 +224,21 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 		}
 
 		private void Brake() => NPC.velocity.X *= .82f;
+
+		private void DashDust() {
+			if (Main.dedServ || !NPC.collideY || NPC.collideX || Tick < DashStart || Tick >= DashBrake + 9 || Tick % 3 != 0)
+				return;
+
+			bool braking = Tick >= DashBrake;
+			float paw = braking ? 92f : -72f;
+			Vector2 contact = NPC.Bottom + new Vector2(NPC.direction * paw, -3f);
+			for (int i = 0; i < (braking ? 4 : 2); i++) {
+				Vector2 velocity = new(-NPC.direction * Main.rand.NextFloat(2f, 6f), -Main.rand.NextFloat(.6f, 2.8f));
+				Dust dust = Dust.NewDustPerfect(contact + Main.rand.NextVector2Circular(12f, 2f),
+					i % 2 == 0 ? DustID.Snow : DustID.IceTorch, velocity, Scale: braking ? 1.25f : .95f);
+				dust.noGravity = true;
+			}
+		}
 
 		private void Begin(Attack attack, Player target) {
 			NPC.direction = target.Center.X >= NPC.Center.X ? 1 : -1;
@@ -319,10 +334,15 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 				FenrirEffects.DrawSunWarning(spriteBatch, Muzzle - screenPos, Aim, SunDistance, Tick / (float)SunWarning);
 			if (Phase >= 2 && State != Attack.Death)
 				FenrirEffects.DrawAura(spriteBatch, NPC.Center - screenPos, Phase == 3);
-			if (State == Attack.Dash && Tick is > 32 and < 58) {
-				for (int i = 4; i > 0; i--)
-					spriteBatch.Draw(sprite, foot - new Vector2(NPC.velocity.X * i * 1.6f, 0), source,
-						new Color(98, 167, 240, 0) * (0.12f / i), 0f, pivot, 1f, flip, 0f);
+			if (State == Attack.Dash && Tick >= DashStart && Tick < DashBrake && !NPC.collideX) {
+				for (int i = 3; i > 0; i--) {
+					int priorTick = Tick - i * 2;
+					if (priorTick < DashStart)
+						continue;
+					Rectangle trailingSource = new(0, DashFrame(priorTick) * FrameHeight, FrameWidth, FrameHeight);
+					spriteBatch.Draw(sprite, foot - new Vector2(NPC.velocity.X * i * 1.65f, 0), trailingSource,
+						new Color(98, 167, 240, 0) * (.14f / i), 0f, pivot, 1f, flip, 0f);
+				}
 			}
 			spriteBatch.Draw(sprite, foot, source, Color.Lerp(drawColor, Color.White, .38f), 0f, pivot, 1f, flip, 0f);
 			return false;
@@ -332,7 +352,8 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 			Attack.Death => ("Death", 8, Tick / 12),
 			Attack.Bite => ("Bite", 6, Tick / 7),
 			Attack.Claws => ("Claw", 4, Tick / 12),
-			Attack.Dash => ("Dash", 8, Tick / 8),
+			Attack.Dash when Tick >= DashRecovery => ("Idle", 6, 0),
+			Attack.Dash => ("DashV2", 6, DashFrame(Tick)),
 			Attack.Leap => ("Jump", 8, Tick / 12),
 			Attack.Breath or Attack.Sun => DrawBreathPose(),
 			Attack.BreakChains or Attack.Storm or Attack.Pack or Attack.AncientWave =>
@@ -344,6 +365,18 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 			_ when Phase > 1 => ("Enraged", 6, (int)(Main.GameUpdateCount / 9 % 6)),
 			_ => ("Idle", 6, (int)(Main.GameUpdateCount / 12 % 6))
 		};
+
+		private static int DashFrame(int tick) {
+			if (tick < DashStart - 5)
+				return 0;
+			if (tick < DashStart + 3)
+				return 1;
+			if (tick >= DashBrake)
+				return 5;
+
+			int stride = (tick - DashStart - 3) % 10;
+			return stride < 3 ? 2 : stride < 6 ? 3 : 4;
+		}
 
 		private (string, int, int) DrawBreathPose() {
 			int firstShot = State == Attack.Sun ? SunWarning : BreathFirstShot;
