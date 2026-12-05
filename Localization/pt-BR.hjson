@@ -1,0 +1,1929 @@
+Mods: {
+	EcosDoAbismo: {
+		Bestiary: {
+			OdinPaiDeTodos: O Pai de Todos. Deu um olho no poço de Mímir pela sabedoria e pendurou-se na árvore do mundo por nove noites para aprender as runas. Hugin e Munin voam por ele sobre os nove mundos; Gungnir nunca erra. Na ponte sob a aurora, ele espera quem ousar oferecer o olho de Mímir.
+			GiganteNordico: O Guardião do Gelo Eterno. Dormia sob a geleira desde antes dos primeiros reis do norte; seu machado foi forjado no coração de um inverno que nunca terminou. Quando o chifre ecoa na neve, ele desperta para cobrar o preço do frio.
+			DragaoRubro: Irmão gêmeo do Dragão de Jade, nascido do fogo que o outro apaga. Onde o irmão desce, ele sobe; onde o irmão gira, ele volta. Só caem juntos.
+			Jormund: Um antigo guerreiro nórdico, congelado pelo tempo. Quando sua fúria desperta, o inverno chama por sangue.
+			GuardiaoCelestial: Um sentinela de seis braços que vigia o firmamento. Quando sua armadura se rompe, a luz de sua forma celestial toma o campo de batalha.
+			Hrodvitnir: Um carcereiro espectral selado sob a neve de Niflvar. Seu machado guarda os nomes dos que tentaram fugir do inverno.
+			LichArcano: Um rei-feiticeiro que trocou a carne por uma chama azul que não se apaga. A coroa ainda pesa sobre um crânio que se recusa a esquecer o próprio nome.
+			DragaoDeJade: Um dragão-serpente que nada pelo céu como um rio de jade. Dizem que cada escama guarda uma tempestade, e que a pérola que ele persegue é a única coisa que o faz descer.
+		}
+
+		CelestialUI: {
+			Phase1: Fase 1 · Forma Original
+			Phase2: Fase 2 · Forma Celestial
+		}
+
+		ArmorSetBonuses: {
+			Rubi:
+				'''
+				Fúria de Brasa: golpes corpo a corpo incendeiam os inimigos
+				Com menos de metade da vida: +15% de dano e +10% de velocidade corpo a corpo
+				'''
+			Glacial:
+				'''
+				Coração Glacial: 15% menos custo de mana
+				Ataques mágicos congelam os inimigos com geada
+				'''
+			Esmeralda:
+				'''
+				Espíritos da Floresta: +1 lacaio e +1 sentinela
+				Lacaios, sentinelas e chicotes envenenam os inimigos
+				'''
+			Runico:
+				'''
+				Eco Rúnico: +15% de dano rúnico
+				Cada explosão rúnica deixa um eco menor que explode de novo
+				'''
+			NevoaRubra: Ao sofrer dano, recebe Névoa Protetora por 4 segundos: +10% de redução de dano e +20% de velocidade. Intervalo: 20 segundos.
+			Frostbite: +2 de defesa e, na neve, +10% de velocidade de movimento.
+			AmbarNordico: O calor do âmbar guarda o portador: +3 de defesa, imunidade a resfriado e, na neve, +15% de velocidade de movimento.
+		}
+
+		DamageClasses.DanoRunico.DisplayName: dano rúnico
+
+		Items: {
+			RunaDeBifrost: {
+				DisplayName: Runa de Bifröst
+				Tooltip:
+					'''
+					Abre a ponte para a Arena Rúnica, onde Odin espera
+					Use de novo na arena para voltar
+					Não é consumida
+					'''
+			}
+
+			OlhoDeMimir: {
+				DisplayName: Olho de Mímir
+				Tooltip:
+					'''
+					Oferecido na Arena Rúnica, chama Odin, o Pai de Todos
+					Só depois de derrotar o Golem
+					'''
+			}
+
+			Gungnir: {
+				DisplayName: Gungnir
+				Tooltip:
+					'''
+					A lança de Odin: nunca erra o alvo
+					Arremessada, atravessa os inimigos e faz cair estilhaços de gelo sobre eles
+					'''
+			}
+
+			CajadoDosCorvos: {
+				DisplayName: Cajado dos Corvos
+				Tooltip:
+					'''
+					Chama Hugin e Munin, os corvos de Odin
+					Eles mergulham nos inimigos por você
+					'''
+			}
+
+			ChifreDoGigante: {
+				DisplayName: Chifre do Gigante
+				Tooltip:
+					'''
+					Toque-o para chamar o Gigante Nórdico
+					Não é consumido
+					'''
+			}
+
+			MachadoDoGeloEterno: {
+				DisplayName: Machado do Gelo Eterno
+				Tooltip:
+					'''
+					Cada golpe solta uma meia-lua de gelo que atravessa os inimigos
+					Congela com geada
+					'''
+			}
+
+			CoracaoGlacial: {
+				DisplayName: Coração Glacial
+				Tooltip:
+					'''
+					Imune a resfriado, congelamento e geada
+					Ao ser atingido, solta estilhaços de gelo em volta
+					'''
+			}
+
+			EspadaFlamejante: {
+				DisplayName: Espada Flamejante
+				Tooltip:
+					'''
+					Dispara um corte de fogo em meia-lua
+					Incendeia os inimigos
+					'''
+			}
+
+			EspadaCongelante: {
+				DisplayName: Espada Congelante
+				Tooltip:
+					'''
+					Dispara um corte de gelo em meia-lua
+					Congela os inimigos com geada
+					'''
+			}
+
+			EspadaSilvestre: {
+				DisplayName: Espada Silvestre
+				Tooltip:
+					'''
+					Dispara um corte de folhas em meia-lua
+					Envenena os inimigos
+					'''
+			}
+
+			ArcoFlamejante: {
+				DisplayName: Arco Flamejante
+				Tooltip: Toda flecha vira uma flecha de fogo
+			}
+
+			ArcoCongelante: {
+				DisplayName: Arco Congelante
+				Tooltip: Toda flecha vira uma flecha de gelo
+			}
+
+			ArcoSilvestre: {
+				DisplayName: Arco Silvestre
+				Tooltip: Toda flecha vira uma flecha de natureza que persegue
+			}
+
+			CajadoFlamejante: {
+				DisplayName: Cajado Flamejante
+				Tooltip: Lança uma bola de fogo em espiral que explode
+			}
+
+			CajadoCongelante: {
+				DisplayName: Cajado Congelante
+				Tooltip: Lança uma lança de gelo que atravessa inimigos
+			}
+
+			CajadoSilvestre: {
+				DisplayName: Cajado Silvestre
+				Tooltip: Lança um orbe de vinhas que persegue
+			}
+
+			EscudoFlamejante: {
+				DisplayName: Escudo Flamejante
+				Tooltip:
+					'''
+					Imune a queimaduras e a recuo
+					Devolve parte do dano a quem te acerta
+					Ao ser atingido, solta uma explosão de chamas
+					'''
+			}
+
+			EscudoCongelante: {
+				DisplayName: Escudo Congelante
+				Tooltip:
+					'''
+					Imune a lentidão, congelamento e recuo
+					5% menos dano recebido
+					Ao ser atingido, ergue um cristal de gelo que explode
+					'''
+			}
+
+			EscudoSilvestre: {
+				DisplayName: Escudo Silvestre
+				Tooltip:
+					'''
+					Imune a veneno e a recuo
+					Regeneração de vida maior
+					Ao ser atingido, ergue um cristal de folhas que explode
+					'''
+			}
+
+			AnelFlamejante: {
+				DisplayName: Anel Flamejante
+				Tooltip:
+					'''
+					8% de dano corpo a corpo
+					5% de velocidade corpo a corpo
+					'''
+			}
+
+			AnelCongelante: {
+				DisplayName: Anel Congelante
+				Tooltip:
+					'''
+					8% de dano mágico
+					+20 de mana máxima
+					'''
+			}
+
+			AnelSilvestre: {
+				DisplayName: Anel Silvestre
+				Tooltip:
+					'''
+					+1 lacaio máximo
+					5% de dano de invocação
+					'''
+			}
+
+			ColarFlamejante: {
+				DisplayName: Colar Flamejante
+				Tooltip:
+					'''
+					5% de chance de crítico
+					6% de dano à distância
+					'''
+			}
+
+			ColarCongelante: {
+				DisplayName: Colar Congelante
+				Tooltip:
+					'''
+					Regeneração de mana maior
+					6% menos custo de mana
+					'''
+			}
+
+			ColarSilvestre: {
+				DisplayName: Colar Silvestre
+				Tooltip:
+					'''
+					8% de dano de invocação
+					+1 sentinela máxima
+					'''
+			}
+
+			BotasFlamejantes: {
+				DisplayName: Botas Flamejantes
+				Tooltip:
+					'''
+					Corrida rápida
+					Anda sobre blocos quentes e resiste à lava por mais tempo
+					'''
+			}
+
+			BotasCongelantes: {
+				DisplayName: Botas Congelantes
+				Tooltip:
+					'''
+					Corrida rápida
+					Anda no gelo sem escorregar e imune a lentidão
+					'''
+			}
+
+			BotasSilvestres: {
+				DisplayName: Botas Silvestres
+				Tooltip:
+					'''
+					Corrida rápida
+					Pulo mais alto e sem dano de queda
+					'''
+			}
+
+			PocaoFlamejante: {
+				DisplayName: Poção Flamejante
+				Tooltip: 10% de dano e velocidade corpo a corpo
+			}
+
+			PocaoCongelante: {
+				DisplayName: Poção Congelante
+				Tooltip: 10% de dano mágico e 10% menos custo de mana
+			}
+
+			PocaoSilvestre: {
+				DisplayName: Poção Silvestre
+				Tooltip: +1 lacaio e regeneração de vida
+			}
+
+			PrataGlacial: {
+				DisplayName: Prata Glacial
+				Tooltip:
+					'''
+					Minério de nível 5 · cavernas da neve e Niflvar
+					Só aparece e pode ser minerado depois de derrotar o Lich Arcano
+					Um metal frio que nunca esquenta
+					'''
+			}
+
+			RubiDeBrasa: {
+				DisplayName: Rubi de Brasa
+				Tooltip:
+					'''
+					Minério de nível 5 · logo acima do Submundo e em Niflvar
+					Só aparece e pode ser minerado depois de derrotar o Lich Arcano
+					Ainda quente, mesmo no gelo do Niflvar
+					'''
+			}
+
+			AmetistaRunica: {
+				DisplayName: Ametista Rúnica
+				Tooltip:
+					'''
+					Minério de nível 5 · cavernas fundas e Niflvar
+					Só aparece e pode ser minerado depois de derrotar o Lich Arcano
+					Runas antigas pulsam dentro do cristal
+					'''
+			}
+
+			BarraDeEstanhoNordico: {
+				DisplayName: Barra de Estanho Nórdico
+				Tooltip: Barra de nível 1 · derretida na Forja Nórdica
+			}
+
+			BarraDeMagnetita: {
+				DisplayName: Barra de Magnetita
+				Tooltip: Barra de nível 1 · derretida na Forja Nórdica
+			}
+
+			BarraDeAmbarNordico: {
+				DisplayName: Barra de Âmbar Nórdico
+				Tooltip: Barra de nível 2 · derretida na Forja Nórdica
+			}
+
+			BarraDeFrostbite: {
+				DisplayName: Barra de Frostbite
+				Tooltip: Barra de nível 2 · derretida na Forja Nórdica
+			}
+
+			BarraDeMangnitaAzul: {
+				DisplayName: Barra de Mangnita Azul
+				Tooltip: Barra de nível 3 · derretida na Forja Rúnica
+			}
+
+			BarraAzulBrilhante: {
+				DisplayName: Barra Azul Brilhante
+				Tooltip: Barra de nível 4 · derretida na Forja Rúnica
+			}
+
+			BarraRosaFluorescente: {
+				DisplayName: Barra Rosa Fluorescente
+				Tooltip: Barra de nível 6 · derretida na Forja de Odin
+			}
+
+			ForjaNordica: {
+				DisplayName: Forja Nórdica
+				Tooltip:
+					'''
+					Derrete os minérios nórdicos de nível 1 e 2
+					A fornalha comum não serve para eles
+					'''
+			}
+
+			ForjaRunica: {
+				DisplayName: Forja Rúnica
+				Tooltip:
+					'''
+					Derrete os minérios nórdicos até o nível 4
+					Também serve como Forja Nórdica
+					'''
+			}
+
+			ForjaGlacial: {
+				DisplayName: Forja Glacial
+				Tooltip:
+					'''
+					Derrete os minérios nórdicos até o nível 5
+					Também serve como as forjas anteriores
+					'''
+			}
+
+			ForjaDeOdin: {
+				DisplayName: Forja de Odin
+				Tooltip:
+					'''
+					A forja do Pai de Todos: derrete todos os minérios nórdicos
+					Também serve como as forjas anteriores
+					'''
+			}
+
+			BarraDePrataGlacial: {
+				DisplayName: Barra de Prata Glacial
+				Tooltip: Barra de nível 5 · derretida na Forja Glacial
+			}
+
+			BarraDeRubiDeBrasa: {
+				DisplayName: Barra de Rubi de Brasa
+				Tooltip: Barra de nível 5 · derretida na Forja Glacial
+			}
+
+			BarraDeAmetistaRunica: {
+				DisplayName: Barra de Ametista Rúnica
+				Tooltip: Barra de nível 5 · derretida na Forja Glacial
+			}
+
+			BarraDeEsmeraldaNordica: {
+				DisplayName: Barra de Esmeralda Nórdica
+				Tooltip: Barra de nível 5 · derretida na Forja Glacial
+			}
+
+			ElmoDeRubi: {
+				DisplayName: Elmo de Rubi
+				Tooltip: 8% de dano corpo a corpo
+			}
+
+			PeitoralDeRubi: {
+				DisplayName: Peitoral de Rubi
+				Tooltip:
+					'''
+					8% de velocidade corpo a corpo
+					4% menos dano recebido
+					'''
+			}
+
+			GrevasDeRubi: {
+				DisplayName: Grevas de Rubi
+				Tooltip:
+					'''
+					6% de chance de crítico corpo a corpo
+					6% de velocidade de movimento
+					'''
+			}
+
+			DiademaGlacial: {
+				DisplayName: Diadema Glacial
+				Tooltip:
+					'''
+					10% de dano mágico
+					+60 de mana máxima
+					'''
+			}
+
+			VesteGlacial: {
+				DisplayName: Veste Glacial
+				Tooltip:
+					'''
+					8% de chance de crítico mágico
+					Regeneração de mana maior
+					'''
+			}
+
+			BotasGlaciais: {
+				DisplayName: Botas Glaciais
+				Tooltip:
+					'''
+					8% de dano mágico
+					8% de velocidade de movimento
+					'''
+			}
+
+			ElmoDeEsmeralda: {
+				DisplayName: Elmo de Esmeralda
+				Tooltip:
+					'''
+					+1 lacaio máximo
+					8% de dano de invocação
+					'''
+			}
+
+			CouracaDeEsmeralda: {
+				DisplayName: Couraça de Esmeralda
+				Tooltip:
+					'''
+					+1 lacaio máximo
+					8% de dano de invocação
+					'''
+			}
+
+			PerneirasDeEsmeralda: {
+				DisplayName: Perneiras de Esmeralda
+				Tooltip:
+					'''
+					12% de velocidade do chicote
+					8% de velocidade de movimento
+					'''
+			}
+
+			ElmoRunico: {
+				DisplayName: Elmo Rúnico
+				Tooltip: 10% de dano rúnico
+			}
+
+			PeitoralRunico: {
+				DisplayName: Peitoral Rúnico
+				Tooltip:
+					'''
+					8% de chance de crítico rúnico
+					6% de velocidade rúnica
+					'''
+			}
+
+			GrevasRunicas: {
+				DisplayName: Grevas Rúnicas
+				Tooltip:
+					'''
+					8% de dano rúnico
+					6% de velocidade de movimento
+					'''
+			}
+
+			RunaRiscada: {
+				DisplayName: Runa Riscada
+				Tooltip: Arremessa uma pedra rúnica que explode
+			}
+
+			TomoDeAmetista: {
+				DisplayName: Tomo de Ametista
+				Tooltip:
+					'''
+					Grava um círculo rúnico no cursor
+					O círculo explode depois de um instante
+					'''
+			}
+
+			CapuzDoLich: {
+				DisplayName: Capuz do Lich
+				Tooltip:
+					'''
+					8% de dano mágico
+					+40 de mana máxima
+					'''
+				SetBonus:
+					'''
+					Filactério: uma vez a cada 2 minutos, um golpe fatal não te mata
+					Você volta com 30% da vida e toda a mana
+					'''
+			}
+
+			MantoDoLich: {
+				DisplayName: Manto do Lich
+				Tooltip:
+					'''
+					8% de chance de crítico mágico
+					10% menos custo de mana
+					'''
+			}
+
+			CalcasDoLich: {
+				DisplayName: Calças do Lich
+				Tooltip:
+					'''
+					6% de dano mágico
+					8% de velocidade de movimento
+					'''
+			}
+
+			CapaceteFrostbite: {
+				DisplayName: Capacete Frostbite
+				Tooltip: Forjado com o gelo eterno do Bioma Nórdico
+			}
+
+			PeitoralFrostbite: {
+				DisplayName: Peitoral Frostbite
+				Tooltip: Proteção gélida que resiste ao inverno de Niflvar
+			}
+
+			CalcaFrostbite: {
+				DisplayName: Calça Frostbite
+				Tooltip: Leve como neve fresca
+			}
+
+			CapaceteAmbarNordico: {
+				DisplayName: Capacete de Âmbar Nórdico
+				Tooltip: Coroa-helmo forjada com a resina do sol guardado
+			}
+
+			PeitoralAmbarNordico: {
+				DisplayName: Peitoral de Âmbar Nórdico
+				Tooltip: Couraça dourada que guarda o calor do sol nórdico
+			}
+
+			CalcaAmbarNordico: {
+				DisplayName: Calça de Âmbar Nórdico
+				Tooltip: Perneiras cingidas pelo V de ouro
+			}
+
+			BotasAmbarNordico: {
+				DisplayName: Botas de Âmbar Nórdico
+				Tooltip:
+					'''
+					Os passos ficam firmes mesmo no inverno
+					+1 de defesa e +5% de velocidade de movimento
+					'''
+			}
+
+			PicaretaFrostbite: {
+				DisplayName: Picareta Frostbite
+				Tooltip: Mina até o gelo eterno
+			}
+
+			SeloDoJormund: {
+				DisplayName: Selo de Jörmund
+				Tooltip:
+					'''
+					Invoca Jörmund, o Gigante do Norte
+					Não é consumido
+					'''
+			}
+
+			MachadoDoNorte: {
+				DisplayName: Machado do Norte
+				Tooltip: O frio ainda vive na lâmina
+			}
+
+			SacoDoJormund: {
+				DisplayName: Sacola do Tesouro (Jörmund)
+				Tooltip: Clique com o botão direito para abrir
+			}
+
+			SeloDoGuardiaoCelestial: {
+				DisplayName: Selo do Guardião Celestial
+				Tooltip:
+					'''
+					Invoca o Guardião Celestial
+					Pode ser usado em qualquer bioma e horário
+					Não é consumido
+					'''
+			}
+
+			NucleoCelestial: {
+				DisplayName: Núcleo Celestial
+				Tooltip: Aumenta a defesa em 4, o dano em 8% e a velocidade de movimento em 8%
+			}
+
+			TesouroCelestial: {
+				DisplayName: Sacola do Tesouro (Guardião Celestial)
+				Tooltip: Clique com o botão direito para abrir
+			}
+
+			SeloDoCarcereiro: {
+				DisplayName: Selo do Carcereiro
+				Tooltip:
+					'''
+					Invoca Hróðvitnir, o Carcereiro da Geada
+					Use na neve ou em Niflvar; pode ser enfrentado antes do Hardmode
+					Não é consumido
+					'''
+			}
+
+			QuebraGeada: {
+				DisplayName: Quebra-Geada
+				Tooltip: Dispara uma lasca rúnica que perfura dois inimigos e causa Queimadura de Gelo
+			}
+
+			CoracaoDaGeada: {
+				DisplayName: Coração da Geada
+				Tooltip: Concede imunidade a Frio, Congelamento e Queimadura de Gelo
+			}
+
+			SacoDoCarcereiro: {
+				DisplayName: Sacola do Tesouro (Hróðvitnir)
+				Tooltip: Clique com o botão direito para abrir
+			}
+
+			FilacterioArcano: {
+				DisplayName: Filactério Arcano
+				Tooltip:
+					'''
+					Invoca o Lich Arcano
+					Não é consumido
+					'''
+			}
+
+			PerolaDoDragao: {
+				DisplayName: Pérola do Dragão
+				Tooltip:
+					'''
+					Invoca o Dragão de Jade
+					Não é consumida
+					'''
+			}
+
+			ElmoDaNevoaRubra: {
+				DisplayName: Elmo da Névoa Rubra
+				Tooltip:
+					'''
+					Aumenta a mana máxima em 40
+					Aumenta a chance de crítico mágico em 6%
+					'''
+			}
+
+			PeitoralDaNevoaRubra: {
+				DisplayName: Peitoral da Névoa Rubra
+				Tooltip:
+					'''
+					Aumenta o dano mágico em 12%
+					Reduz o custo de mana em 8%
+					'''
+			}
+
+			GrevasDaNevoaRubra: {
+				DisplayName: Grevas da Névoa Rubra
+				Tooltip: Aumenta a velocidade de movimento em 10%
+			}
+
+			LampiaoDaSaude: {
+				DisplayName: Lampião da Saúde
+				Tooltip:
+					'''
+					Erga para soltar uma aura de luz curativa à sua volta
+					Aliados dentro da aura recuperam 5 de vida por segundo durante 10 segundos
+					'''
+			}
+
+			LanternaDoTormento: {
+				DisplayName: Lanterna do Tormento
+				Tooltip:
+					'''
+					Segure para abrir um portal e liberar uma onda espectral de frequência crescente
+					A onda incendeia os inimigos com chamas azuis do tormento
+					Consome mana continuamente enquanto canaliza
+					'''
+			}
+
+			FragmentoDoVazio: {
+				DisplayName: Fragmento do Vazio
+				Tooltip: Pulsa com uma energia que não deveria existir.
+			}
+
+			FragmentoDaOrigem: {
+				DisplayName: Fragmento da Origem
+				Tooltip: Ele ainda está vivo.
+			}
+
+			PedraAbissal: {
+				DisplayName: Pedra Abissal
+				// Tooltip: ""
+			}
+
+			VidroVivo: {
+				DisplayName: Vidro Vivo
+				// Tooltip: ""
+			}
+
+			PunhalDeVidro: {
+				DisplayName: Punhal de Vidro
+				Tooltip: Libera um estilhaço de vidro vivo a cada golpe
+			}
+
+			EspadaDoVazio: {
+				DisplayName: Espada do Vazio
+				Tooltip: Dispara uma onda de energia do Vazio a cada golpe
+			}
+
+			MachadoAbissal: {
+				DisplayName: Machado Abissal
+				Tooltip: "{{KEYINFO}} : arremessa o machado como um bumerangue"
+			}
+
+			RifleDoVazio: {
+				DisplayName: Rifle do Vazio
+				Tooltip: Condensa balas comuns em Vazio puro
+			}
+
+			GrimorioDoVazio: {
+				DisplayName: Grimório do Vazio
+				Tooltip: Dispara orbes instáveis de Vazio que perfuram inimigos
+			}
+
+			CajadoDoGuardiao: {
+				DisplayName: Cajado do Guardião
+				Tooltip:
+					'''
+					Invoca um Guardião Esquecido em miniatura para lutar por você
+					{{KEYINFO}} : alterna entre modo Guarda e Agressivo
+					'''
+			}
+
+			CajadoDosEsquecidos: {
+				DisplayName: Cajado dos Esquecidos
+				Tooltip:
+					'''
+					Ergue os mortos que o abismo esqueceu
+					Custa 10 de vida por invocação · no máximo 2 de pé
+					Botão direito alterna: Morto ▸ Espectro ▸ Campeão
+					'''
+				SemVida: Vida de menos para pagar o preço
+				Limite: Os dois que já andam bastam
+			}
+
+			ArcoDoEclipse: {
+				DisplayName: Arco do Eclipse
+				Tooltip: Flechas que se rasgam em estilhaços ao cravar
+			}
+
+			CajadoDoColapso: {
+				DisplayName: Cajado do Colapso
+				Tooltip:
+					'''
+					Dispara uma runa que colapsa em uma explosão de Vazio
+					A explosão é antecipada por um anel de energia
+					'''
+			}
+
+			SacoDoGuardiao: {
+				DisplayName: Saco do Guardião
+				Tooltip: "{{EXPERT}} • Sempre solta itens"
+			}
+
+			SacoDoCorrompido: {
+				DisplayName: Saco do Corrompido
+				Tooltip: "{{EXPERT}} • Sempre solta itens"
+			}
+
+			SacoDaBencao: {
+				DisplayName: Saco da Benção
+				Tooltip: "{{EXPERT}} • Sempre solta itens"
+			}
+
+			CoracaoDoVazio: {
+				DisplayName: Coração do Vazio
+				Tooltip:
+					'''
+					10% de aumento na velocidade de movimento
+					Regeneração de vida levemente aumentada
+					'''
+			}
+
+			OlhoAbissal: {
+				DisplayName: Olho Abissal
+				Tooltip:
+					'''
+					Concede visão através das paredes
+					Revela inimigos e tesouros
+					'''
+			}
+
+			NucleoInstavel: {
+				DisplayName: Núcleo Instável
+				Tooltip:
+					'''
+					15% de aumento em todo o dano
+					10 pontos a menos de defesa
+					'''
+			}
+
+			SeloDoGuardiao: {
+				DisplayName: Selo do Guardião
+				Tooltip:
+					'''
+					Invoca o Guardião Esquecido
+					Os sentinelas ainda respondem ao antigo chamado
+					'''
+			}
+
+			SininhoDoSilencio: {
+				DisplayName: Sininho do Silêncio
+				Tooltip:
+					'''
+					Rasga a noite — convoca uma Noite do Vazio
+					Somente à noite • Uma vez por sino
+					'''
+			}
+
+			SedaDoVazio: {
+				DisplayName: Seda do Vazio
+				Tooltip: Tecida por um corpo que nunca tocou o chão.
+			}
+
+			ChamadoDaRainha: {
+				DisplayName: Chamado da Rainha
+				Tooltip:
+					'''
+					Convoca a Rainha do Vazio
+					As larvas chamam a mãe
+					'''
+			}
+
+			NucleoFundido: {
+				DisplayName: Núcleo Fundido
+				Tooltip:
+					'''
+					Desperta o Colosso Abissal
+					Algo colossal ouve o seu pulso
+					'''
+			}
+
+			SacoDaRainha: {
+				DisplayName: Saco da Rainha
+				Tooltip: "{{EXPERT}} • Sempre solta itens"
+			}
+
+			SacoDoColosso: {
+				DisplayName: Saco do Colosso
+				Tooltip: "{{EXPERT}} • Sempre solta itens"
+			}
+
+			PoDaChegada: {
+				DisplayName: Pó Da Chegada
+				Tooltip: Vive. Sente. Vai encapsular o mundo — se der tempo.
+			}
+
+			PedraDaChegada: {
+				DisplayName: Pedra Da Chegada
+				Tooltip: A rocha respira muito devagar.
+			}
+
+			FuzilDaChegada: {
+				DisplayName: Fuzil Da Chegada
+				Tooltip: A bala só acende o pó — o pó é que mata
+			}
+
+			FoiceDaChegada: {
+				DisplayName: Foice Da Chegada
+				Tooltip: Cada golpe libera uma onda de pó vivo
+			}
+
+			SeloDaOrigem: {
+				DisplayName: Selo Da Origem
+				Tooltip:
+					'''
+					Convoca A Origem — o fim de todas as vozes
+					Os três sentinelas precisam cair primeiro
+					'''
+			}
+
+			FragmentoPsiquico: {
+				DisplayName: Fragmento Psíquico
+				Tooltip:
+					'''
+					Convoca Zhyros, o Dragão Psiônico
+					O Vazio ouve — e responde com um nome
+					'''
+			}
+
+			OferendaCelestial: {
+				DisplayName: Oferenda Celestial
+				Tooltip:
+					'''
+					Convoca o Buda Celestial
+					A serenidade julga o mérito da sua fé
+					'''
+			}
+
+			FragmentoDaIluminacao: {
+				DisplayName: Fragmento da Iluminação
+				Tooltip: Um estilhaço da luz que julga com serenidade.
+			}
+
+			AlmaDoBudaCelestial: {
+				DisplayName: Alma do Buda Celestial
+				Tooltip: A chama da serenidade não apagou com a queda.
+			}
+
+			AmuletoDaCompaixao: {
+				DisplayName: Amuleto da Compaixão
+				Tooltip:
+					'''
+					+2 de regeneração de vida
+					8% de redução de dano • +5% de dano
+					'''
+			}
+
+			SacoDoBuda: {
+				DisplayName: Saco do Buda
+				Tooltip: "{{EXPERT}} • Sempre solta itens"
+			}
+
+			PedraCelestial: {
+				DisplayName: Pedra Celestial
+				Tooltip: Um fragmento do santuário que flutua acima do mundo.
+			}
+
+			MinerioCelestial: {
+				DisplayName: Minério Celestial
+				Tooltip: Ouro cristalizado pela serenidade do Buda.
+			}
+
+			BlocoDaIluminacao: {
+				DisplayName: Bloco da Iluminação
+				Tooltip: A mandala do despertar, entalhada em ouro vivo.
+			}
+
+			PortalCelestial: {
+				DisplayName: Portal Celestial
+				Tooltip:
+					'''
+					Use para viajar até o Jardim Celestial
+					Após o primeiro uso, um portal fixo nasce junto ao spawn
+					'''
+			}
+
+			FendaDeRessonancia: {
+				DisplayName: Fenda de Ressonância
+				Tooltip:
+					'''
+					Coloca uma Fenda sobre chão sólido
+					{{RIGHTCLICK}} na Fenda atravessa para o Interlúnio
+					'''
+			}
+
+			SacoDaOrigem: {
+				DisplayName: Saco Da Origem
+				Tooltip: "{{EXPERT}} • Sempre solta itens"
+			}
+
+			EcoCapuz: {
+				DisplayName: Eco Capuz
+				Tooltip: Silêncio com formato de cabeça.
+			}
+
+			EcoPeitoral: {
+				DisplayName: Eco Peitoral
+				Tooltip: Aqui dentro, os golpes ecoam.
+			}
+
+			EcoPernas: {
+				DisplayName: Eco Pernas
+				Tooltip: Os passos ficam no ar um instante a mais.
+			}
+
+			CoracaoDaOrigem: {
+				DisplayName: Coração Da Origem
+				Tooltip:
+					'''
+					+12% de dano em tudo
+					+40 vida máxima • +2 regeneração
+					'''
+			}
+
+			EssenciaDeLuz: {
+				DisplayName: Essência da Luz
+				Tooltip: A luz destilada até caber numa mão.
+			}
+
+			LotoEterno: {
+				DisplayName: Lótus Eterno
+				Tooltip: Floresceu na luz do Buda — e nunca mais murchou.
+			}
+
+			CristalCelestial: {
+				DisplayName: Cristal Celestial
+				Tooltip: Ouro celestial lapidado até virar osso de arma.
+			}
+
+			EstilhacoSolar: {
+				DisplayName: Estilhaço Solar
+				Tooltip: Uma farpa do sol que o Buda carregava.
+			}
+
+			ChamaDaIluminacao: {
+				DisplayName: Chama da Iluminação
+				Tooltip: Um fogo que queima sem consumir.
+			}
+
+			SeloDoLoto: {
+				DisplayName: Selo do Lótus
+				Tooltip: A marca espiritual que o Buda deixa em quem toca.
+			}
+
+			LaminaDaIluminacao: {
+				DisplayName: Lâmina da Iluminação
+				Tooltip: Dispara uma crescente solar que perfura a cada golpe
+			}
+
+			ArcoDosMilSois: {
+				DisplayName: Arco dos Mil Sóis
+				Tooltip: Flechas com rastro solar que incendeiam o que cravam
+			}
+
+			TridenteDoEquilibrio: {
+				DisplayName: Tridente do Equilíbrio
+				Tooltip: Arremessado como bumerangue — vai, perfura e volta
+			}
+
+			CajadoDoLotoCelestial: {
+				DisplayName: Cajado do Lótus Celestial
+				Tooltip: Dispara orbes de lótus teleguiados que desabrocham em pétalas
+			}
+
+			OrbeDaCompaxao: {
+				DisplayName: Orbe da Compaixão
+				Tooltip: Invoca um Guardião da Compaixão para lutar por você
+			}
+
+			CoroaCelestial: {
+				DisplayName: Coroa Celestial
+				Tooltip: A coroa que o Buda deixou para trás ao despertar.
+			}
+
+			MantoDaCompaxao: {
+				DisplayName: Manto da Compaixão
+				Tooltip: A compaixão dele não era fraqueza.
+			}
+
+			GrevasCelestiais: {
+				DisplayName: Grevas Celestiais
+				Tooltip: Passos que não tocam o chão.
+			}
+
+			NucleoDaIluminacao: {
+				DisplayName: Núcleo da Iluminação
+				Tooltip:
+					'''
+					+8% de dano • +8% de chance de crítico
+					Ilumina ao redor de você
+					'''
+			}
+
+			SementeDoLoto: {
+				DisplayName: Semente do Lótus
+				Tooltip:
+					'''
+					+4 de regeneração de vida
+					+10 de vida máxima
+					'''
+			}
+
+			OlhoCelestial: {
+				DisplayName: Olho Celestial
+				Tooltip:
+					'''
+					+10% de chance de crítico
+					-10% de custo de mana
+					'''
+			}
+
+			CoracaoDoBuda: {
+				DisplayName: Coração do Buda
+				Tooltip:
+					'''
+					+10% de dano • +10% de redução de dano
+					+3 de regeneração de vida • regeneração de mana acelerada
+					'''
+			}
+
+			CorrenteDeGleipnir: {
+				DisplayName: Corrente de Gleipnir
+				Tooltip: Concede imunidade à lentidão por frio e reduz o dano recebido abaixo de 40% de vida.
+			}
+
+			AlmaDoFenrir: {
+				DisplayName: Alma do Fenrir
+				Tooltip: A fúria do lobo condensada em gelem que não derrete.
+			}
+
+			SacoDoFenrir: {
+				DisplayName: Saco do Fenrir
+				Tooltip: "{{EXPERT}} • Sempre solta itens"
+			}
+
+			PresaDeFenrir: {
+				DisplayName: Presa de Fenrir
+				Tooltip: O toque da presa queima de frio
+			}
+
+			PedraNordica: {
+				DisplayName: Pedra Nórdica
+				// Tooltip: ""
+			}
+
+			GeloNordico: {
+				DisplayName: Gelo Nórdico
+				// Tooltip: ""
+			}
+
+			NeveNordica: {
+				DisplayName: Neve Nórdica
+				// Tooltip: ""
+			}
+
+			MadeiraNordica: {
+				DisplayName: Madeira Nórdica
+				// Tooltip: ""
+			}
+
+			BlocoMadeiraNordica: {
+				DisplayName: Bloco de Madeira Nórdica
+				// Tooltip: ""
+			}
+
+			TabuaMadeiraNordica: {
+				DisplayName: Tábua de Madeira Nórdica
+				// Tooltip: ""
+			}
+
+			PlacaMadeiraNordica: {
+				DisplayName: Placa de Madeira Nórdica
+				// Tooltip: ""
+			}
+
+			MadeiraYggdrasil: {
+				DisplayName: Madeira Yggdrasil
+				// Tooltip: ""
+			}
+
+			TroncoYggdrasil: {
+				DisplayName: Bloco de Tronco Yggdrasil
+				// Tooltip: ""
+			}
+
+			PedraNordicaComNeve: {
+				DisplayName: Pedra Nórdica com Neve
+				// Tooltip: ""
+			}
+
+			PedraNordicaEscura: {
+				DisplayName: Pedra Nórdica Escura
+				// Tooltip: ""
+			}
+
+			PedraRunicaGeloLuminescente: {
+				DisplayName: Pedra Rúnica de Gelo Luminescente
+				// Tooltip: ""
+			}
+
+			RunaPedraAzulLuminosa: {
+				DisplayName: Runa de Pedra Azul Luminosa
+				// Tooltip: ""
+			}
+
+			RunaAncestralPedra: {
+				DisplayName: Runa Ancestral em Pedra
+				// Tooltip: ""
+			}
+
+			BlocoRunicoAncestral: {
+				DisplayName: Bloco Rúnico de Pedra Ancestral
+				// Tooltip: ""
+			}
+
+			TijolosNordicos: {
+				DisplayName: Tijolos Nórdicos
+				// Tooltip: ""
+			}
+
+			MadeiraViking: {
+				DisplayName: Madeira Viking
+				// Tooltip: ""
+			}
+
+			TabuasMadeira: {
+				DisplayName: Tábuas de Madeira
+				// Tooltip: ""
+			}
+
+			PilarNordicoPedraGelida: {
+				DisplayName: Pilar Nórdico de Pedra Gélida
+				// Tooltip: ""
+			}
+
+			PilarNordicoGelo: {
+				DisplayName: Pilar Nórdico de Gelo
+				// Tooltip: ""
+			}
+
+			PilarNordicoGeloAlto: {
+				DisplayName: Pilar Nórdico de Gelo Alto
+				// Tooltip: ""
+			}
+
+			PilarNordicoGeloGrande: {
+				DisplayName: Pilar Nórdico de Gelo Grande
+				// Tooltip: ""
+			}
+
+			PilarNordicoGeloRobusto: {
+				DisplayName: Pilar Nórdico de Gelo Robusto
+				// Tooltip: ""
+			}
+
+			ParedePedraGelida: {
+				DisplayName: Parede de Pedra Gélida
+				// Tooltip: ""
+			}
+
+			MinerioAzulBrilhante: {
+				DisplayName: Bloco de Minério Azul Brilhante
+				Tooltip:
+					'''
+					Minério de nível 4 · cavernas fundas
+					Só aparece e pode ser minerado depois de derrotar o Hrodvitnir
+					'''
+			}
+
+			MinerioRosaFluorescente: {
+				DisplayName: Bloco de Minério Rosa Fluorescente
+				Tooltip:
+					'''
+					Minério de nível 6 · profundezas
+					Só aparece e pode ser minerado depois de derrotar Odin, o Pai de Todos
+					'''
+			}
+
+			MinerioCriptonita: {
+				DisplayName: Minério Esmeralda Nórdica
+				Tooltip:
+					'''
+					Minério de nível 5 · lama das cavernas da selva e Niflvar
+					Só aparece e pode ser minerado depois de derrotar o Lich Arcano
+					'''
+			}
+
+			EstanhoNordico: {
+				DisplayName: Minério Estanho Nórdico
+				Tooltip: Minério de nível 1 · neve, perto da superfície
+			}
+
+			AmbarNordico: {
+				DisplayName: Minério Âmbar Nórdico
+				Tooltip: Minério de nível 2 · cavernas da neve
+			}
+
+			Frostbite: {
+				DisplayName: Minério Frostbite
+				Tooltip: Minério de nível 2 · gelo das cavernas
+			}
+
+			MangnitaAzul: {
+				DisplayName: Minério Mangnita Azul
+				Tooltip:
+					'''
+					Minério de nível 3 · cavernas do mundo todo
+					Um cristal que canta em azul quando a luz toca.
+					'''
+			}
+
+			Magnetita: {
+				DisplayName: Magnetita
+				Tooltip:
+					'''
+					Minério de nível 1 · subterrâneo raso, no mundo todo
+					Uma pedra ferro-magnética escura que puxa o metal.
+					'''
+			}
+
+			PortalDeNiflvar: {
+				DisplayName: Portal de Niflvar
+				Tooltip:
+					'''
+					{{ITEMUSE}} : abre um portal vermelho no chão, abaixo do cursor
+					{{ALTUSE}} : atravessa o portal ativo para Niflvar
+					'''
+			}
+
+			CapaceteTesteStrip: {
+				DisplayName: Capacete de Teste (OFICIAL)
+				Tooltip: Item de teste: Head em strip vertical 40x1120 — 20 frames de 40x56 (formato oficial 1.4.4).
+			}
+
+			PeitoralTeste: {
+				DisplayName: Peitoral Teste
+				Tooltip: Item de teste: Body composite 360x224, 36 frames de 40x56 (formato oficial 1.4.4).
+			}
+
+			PeitoralAzul: {
+				// DisplayName: Peitoral Azul
+				// Tooltip: ""
+			}
+
+			PeitoralCrepuscular: {
+				// DisplayName: Peitoral Crepuscular
+				// Tooltip: ""
+			}
+		}
+
+		NPCs: {
+			OdinPaiDeTodos.DisplayName: Odin, o Pai de Todos
+			GiganteNordico.DisplayName: Gigante Nórdico
+			DragaoRubro.DisplayName: Dragão Rubro
+			DragaoRubroCorpo.DisplayName: Dragão Rubro
+			DragaoRubroPatas.DisplayName: Dragão Rubro
+			DragaoRubroCauda.DisplayName: Dragão Rubro
+			Jormund.DisplayName: Jörmund, o Gigante do Norte
+			EspiritoNordico.DisplayName: Espírito Nórdico
+			GuardiaoCelestial.DisplayName: Guardião Celestial
+			ServoCelestial.DisplayName: Guardião da Luz
+			Hrodvitnir.DisplayName: Hróðvitnir, o Carcereiro da Geada
+			LichArcano.DisplayName: Lich Arcano
+			CaveiraArcana.DisplayName: Caveira Arcana
+			DragaoDeJade.DisplayName: Dragão de Jade
+			DragaoDeJadeCorpo.DisplayName: Dragão de Jade
+			DragaoDeJadePatas.DisplayName: Dragão de Jade
+			DragaoDeJadeCauda.DisplayName: Dragão de Jade
+			SoldadoEsquecido.DisplayName: Soldado Esquecido
+			AranhaAbissal.DisplayName: Aranha Abissal
+			ParasitaNegro.DisplayName: Parasita Negro
+			GuardiaoEsquecido.DisplayName: O Guardião Esquecido
+			GuardiaoEsquecidoMao.DisplayName: Mão do Guardião
+			GuardiaoEsquecidoPilar.DisplayName: Pilar do Guardião
+			SeloVazio.DisplayName: Selo do Vazio
+			BrotoOco.DisplayName: Broto Oco
+			MariposaDeVidro.DisplayName: Mariposa de Vidro
+			RainhaDoVazio.DisplayName: Rainha do Vazio
+			ColossoAbissal.DisplayName: Colosso Abissal
+			PoVivo.DisplayName: Pó Vivo
+			SentinelaDoCerco.DisplayName: Sentinela do Cerco
+			AOrigem.DisplayName: A Origem
+			ArautoFendido.DisplayName: Arauto Fendido
+			GuardiaoCorrompido.DisplayName: O Guardião Corrompido
+			BencaoQueCaiu.DisplayName: A Benção que Caiu
+
+			Recordadora: {
+				DisplayName: A Recordadora
+				NoRace: O seu corpo ainda não respondeu ao Rito... venha quando a Voz o reconhecer.
+				OfferQuest: Ainda lembro os passos dessa civilização. Quer escutar?
+				Idle: As memórias acumulam poeira como qualquer coisa viva.
+				QuestActive: As memórias te aguardam lá fora. Cumpra a sua parte.
+				TurnInReady: Você carrega o fim de uma memória. Deixe-me prendê-la no vidro.
+				AllDone: Você ouviu tudo o que eu tenho. Talvez agora seja a sua vez de sussurrar ecos a outros.
+				ButtonAccept: Receber memória
+				ButtonTurnIn: Gravar memória
+				ButtonStatus: Memória em curso
+				ButtonNone: Nada restou
+				QuestAccepted: Memória aceita:
+				QuestDone: Memória gravada:
+
+				TownNPCMood: {
+					// Content: Estou contente.
+					// NoHome: Odeio não ter uma casa.
+					// FarFromHome: Estou muito longe de casa.
+					// LoveSpace: Eu adoro este lugar, tem tanto espaço.
+					// DislikeCrowded: Não gosto deste lugar, está muito cheio.
+					// HateCrowded: Odeio este lugar, está muito cheio.
+					// LikeNPC_Princess: Eu gosto de {NPCName}.
+					// Princess_LovesNPC: Eu gosto de {NPCName}.
+				}
+			}
+
+			Arqueologo: {
+				DisplayName: Arqueólogo
+				ShopButton: Loja
+
+				Dialogue: {
+					PreHardmode: As antigas escrituras falam de algo dormindo sob o mundo... mas ainda não é a hora. Volte quando o véu for rasgado.
+					Hardmode1: Você viu? Aquela rachadura no céu! Eu sabia que esse dia chegaria.
+					Hardmode2: Durante anos estudei ruínas que ninguém mais levava a sério. Os textos antigos mencionam três energias: Luz, Corrupção... e o Vazio.
+					Hardmode3: Alguma coisa está se agitando nas cavernas mais profundas. As pedras lá embaixo zumbem, como um batimento.
+					PostGuardiao1: Você derrotou o Guardião Esquecido?! Em milhares de anos, ninguém sequer o arranhou. Você devia ter orgulho.
+					PostGuardiao2: Os textos dizem que o Guardião era um sentinela da civilização que tentou controlar o Vazio. Os fragmentos dele retêm esse poder.
+					PostGuardiao3: Se o Guardião era o primeiro sentinela... então algo muito maior ainda espera lá embaixo.
+					Generic1: O Vazio não é maldoso, criança. Ele só é... paciente.
+					Generic2: Manuseie esses fragmentos com cuidado. Eles escutam.
+				}
+
+				TownNPCMood: {
+					// Content: I am content.
+					// NoHome: I hate not having a home.
+					// FarFromHome: I am very far from home.
+					// LoveSpace: I love this place, so much room.
+					// DislikeCrowded: I do not like this place, it is too crowded.
+					// HateCrowded: I hate this place, it is far too crowded.
+					// LikeNPC_Princess: I like {NPCName}.
+					// Princess_LovesNPC: I like {NPCName}.
+				}
+			}
+
+			// Zhyros.DisplayName: Zhyros
+			BudaCelestial.DisplayName: Buda Celestial
+			Fenrir.DisplayName: Fenrir, o Devorador dos Deuses
+			FenrirLoboEspiritual.DisplayName: Lobo Espiritual
+		}
+
+		Quests: {
+			JardimSonha: {
+				Name: O Jardim Sonha
+				Goal: Abata 8 Broto Oco no Jardim Adormecido
+			}
+
+			EcosNoVidro: {
+				Name: Ecos no Vidro
+				Goal: Colete 20 pedaços de Vidro Vivo
+			}
+
+			SombraFunduras: {
+				Name: Sombra das Funduras
+				Goal: Abata 5 Soldados Esquecidos no Abismo
+			}
+
+			VozAcordada: {
+				Name: A Voz Acordada
+				Goal: Atravesse uma Fenda até o Interlúnio
+			}
+
+			SentinelaSilenciosa: {
+				Name: Sentinela Silenciosa
+				Goal: Derrote o Guardião Esquecido
+			}
+		}
+
+		Journal: {
+			Title: Diário do Viajante
+			Ready: pronto para entregar
+			Hint: Aceite e entregue quests falando com a Recordadora (só vem após o Rito).
+		}
+
+		Biomes: {
+			AbyssBiome: {
+				DisplayName: O Abismo
+				// TownNPCDialogueName: the Abyss Biome
+			}
+
+			GardenBiome: {
+				DisplayName: O Jardim Adormecido
+				// TownNPCDialogueName: the Sleeping Garden
+			}
+
+			InterlunioBiome: {
+				DisplayName: O Interlúnio
+				// TownNPCDialogueName: the Intra-Moon
+			}
+
+			ChegadaBiome: {
+				DisplayName: A Chegada
+				// TownNPCDialogueName: the Arrival
+			}
+
+			BudaBiome: {
+				DisplayName: Jardim Celestial
+				// TownNPCDialogueName: the Celestial Garden
+			}
+		}
+
+		Subworlds.InterlunioSubworld.DisplayName: O Interlúnio
+
+		Tiles: {
+			ForjaNordicaTile.MapEntry: Forja Nórdica
+			ForjaRunicaTile.MapEntry: Forja Rúnica
+			ForjaGlacialTile.MapEntry: Forja Glacial
+			ForjaDeOdinTile.MapEntry: Forja de Odin
+			PrataGlacialTile.MapEntry: Prata Glacial
+			RubiDeBrasaTile.MapEntry: Rubi de Brasa
+			AmetistaRunicaTile.MapEntry: Ametista Rúnica
+			FendaDeRessonancia: Fenda de Ressonância
+			PedraNordica: Pedra Nórdica
+			GeloNordico: Gelo Nórdico
+			NeveNordica: Neve Nórdica
+			MadeiraNordica: Madeira Nórdica
+			BlocoMadeiraNordica: Bloco de Madeira Nórdica
+			TabuaMadeiraNordica: Tábua de Madeira Nórdica
+			PlacaMadeiraNordica: Placa de Madeira Nórdica
+			MadeiraYggdrasil: Madeira Yggdrasil
+			TroncoYggdrasil: Bloco de Tronco Yggdrasil
+			PedraNordicaComNeve: Pedra Nórdica com Neve
+			PedraNordicaEscura: Pedra Nórdica Escura
+			PedraRunicaGeloLuminescente: Pedra Rúnica de Gelo Luminescente
+			RunaPedraAzulLuminosa: Runa de Pedra Azul Luminosa
+			RunaAncestralPedra: Runa Ancestral em Pedra
+			BlocoRunicoAncestral: Bloco Rúnico de Pedra Ancestral
+			TijolosNordicos: Tijolos Nórdicos
+			MadeiraViking: Madeira Viking
+			TabuasMadeira: Tábuas de Madeira
+			PilarNordicoPedraGelida: Pilar Nórdico de Pedra Gélida
+			PilarNordicoGelo: Pilar Nórdico de Gelo
+			PilarNordicoGeloAlto: Pilar Nórdico de Gelo Alto
+			PilarNordicoGeloGrande: Pilar Nórdico de Gelo Grande
+			PilarNordicoGeloRobusto: Pilar Nórdico de Gelo Robusto
+			ParedePedraGelida: Parede de Pedra Gélida
+			MinerioAzulBrilhante: Bloco de Minério Azul Brilhante
+			MinerioRosaFluorescente: Bloco de Minério Rosa Fluorescente
+			MinerioCriptonita: Minério Esmeralda Nórdica
+			EstanhoNordico: Minério Estanho Nórdico
+			AmbarNordico: Minério Âmbar Nórdico
+			Frostbite: Minério Frostbite
+			PortalDeNiflvar: Portal de Niflvar
+			MangnitaAzul: Minério Mangnita Azul
+			Magnetita: Magnetita
+			PedraCelestial: Pedra Celestial
+			MinerioCelestial: Minério Celestial
+			BlocoDaIluminacao: Bloco da Iluminação
+			CristalCelestial: Cristal Celestial
+			FlorDeLotos: Flor de Lótus
+			PortalCelestial: Portal Celestial
+		}
+
+		Buffs: {
+			CorvosDeOdinBuff: {
+				DisplayName: Corvos de Odin
+				Description: Hugin e Munin lutam por você
+			}
+
+			BencaoDoLampiao: {
+				DisplayName: Bênção do Lampião
+				Description: Recuperando 5 de vida por segundo
+			}
+
+			FuriaDeBrasa: {
+				DisplayName: Fúria de Brasa
+				Description: 10% de dano e velocidade corpo a corpo
+			}
+
+			MenteGlacial: {
+				DisplayName: Mente Glacial
+				Description: 10% de dano mágico e 10% menos custo de mana
+			}
+
+			SeivaViva: {
+				DisplayName: Seiva Viva
+				Description: +1 lacaio e regeneração de vida
+			}
+
+			NevoaProtetora: {
+				DisplayName: Névoa Protetora
+				Description: +10% de redução de dano e +20% de velocidade com a armadura completa
+			}
+
+			GuardiaoMinionBuff: {
+				DisplayName: Guardião
+				Description: Um Guardião Esquecido em miniatura luta por você
+			}
+
+			GuardiaoCompaxaoBuff: {
+				DisplayName: Guardião da Compaixão
+				Description: Um lótus guardião luta por você
+			}
+
+			ChamasAzuisDoTormento: {
+				DisplayName: Chamas Azuis do Tormento
+				Description: Queimando lentamente com fogo espectral
+			}
+		}
+
+		Conditions: {
+			DownedGuardiao: Derrote o Guardião Esquecido
+			LichDerrotado: Depois de derrotar o Lich Arcano
+		}
+
+		Races: {
+			None.Name: (sem raça)
+
+			Resonante: {
+				Name: Resonante
+				Desc: Aquele que escuta o Eco entre os vivos.\n+20 de mana máxima • +2 de regeneração de mana
+			}
+
+			Aurora: {
+				Name: Aurora
+				Desc: Luz que aprendeu a andar.\n+10% de velocidade de movimento • +1 de regeneração de vida
+			}
+
+			Profunda: {
+				Name: Profunda
+				Desc: Corpo moldado pelas funduras.\n+100 de ar • +4 de regeneração de vida na água
+			}
+
+			Cindida: {
+				Name: Cindida
+				Desc: Um vaso que a fenda rachou — e que canta mais alto por isso.\n+10% de dano • -10% de vida máxima
+			}
+
+			Engrenada: {
+				Name: Engrenada
+				Desc: Carne fria de máquina paciente.\n+3 de defesa • +15% de velocidade de mineração
+			}
+		}
+
+		Ritual: {
+			Title: Rito da Primeira Voz
+			Close: Fechar
+			AlreadyBound: A Voz já reconhece seu corpo. O rito acontece uma única vez.
+			Bound: A Voz atravessa você. Sua raça:
+		}
+
+		EvolucaoUI: {
+			PontoDisponivel: Ponto de evolução disponível!
+			ExperienciaTooltip: Experiência: {0}/{1} — derrote inimigos para ganhar mais
+			Titulo: Evolução
+			ExperienciaLinha: Experiência: {0}/{1}
+			PontosLinha: Pontos disponíveis: {0}
+			BotaoEvoluir: Evoluir
+			BotaoAbrir: Evoluir x{0}
+			LabelVida: Vida
+			LabelMana: Mana
+			LabelDefesa: Defesa
+			VidaCompara: De {0} para {1}  (+{2})
+			ManaCompara: De {0} para {1}  (+{2})
+			DefesaCompara: De {0} para {1}  (+{2})
+		}
+
+		Misc: {
+			ArenaRunicaVai: A Bifröst brilha... você atravessa para a ponte sob a aurora.
+			ArenaRunicaVolta: A ponte de arco-íris leva você de volta.
+			OdinSoNaArena: O Olho de Mímir só desperta Odin na Arena Rúnica.
+			OdinAindaNao: O Pai de Todos ainda não te considera digno... (derrote o Golem)
+			Minerios4: Veios de Minério Azul Brilhante cintilam nas cavernas fundas!
+			Minerios5: O frio do Lich desperta os minérios nórdicos: Prata Glacial, Rubi de Brasa, Ametista Rúnica e Esmeralda Nórdica!
+			Minerios6: Com a queda do Pai de Todos, cristais rosados rompem as profundezas... o Minério Rosa Fluorescente surgiu!
+			GiganteFase2: O Gigante Nórdico ruge! O gelo cresce em seus ombros.
+			GiganteFase3: O Gigante Nórdico queima com o frio eterno!
+			GiganteCataclismo: As runas despertam... Cataclismo Glacial!
+			FilacterioUsado: O filactério se parte!
+			FilacterioPronto: Filactério pronto
+			DragaoRubroChega: O Dragão Rubro responde ao chamado do irmão!
+			UltimoGemeo: Quando os dois dragões gêmeos caírem
+			VoidNightStart: O céu se rompe... A Noite do Vazio começou!
+			KatanaRasgo.Tooltip:
+				'''
+				Cada corte dispara o golpe da Lâmina da Terra, negro: o arco do giro e a crescente que atravessa tudo
+				A lâmina fumega escuro enquanto está na mão
+				Botão direito: investida cortante, 200 px na direção do cursor
+				'''
+			VoidNightEnd: O Vazio recua de volta para as profundezas.
+			GuardiaoDowned: O Guardião Esquecido caiu. Seus fragmentos ainda zumbem com poder...
+			GuardiaoSealsStart: Selos do Vazio fincam no chão — o Guardião está protegido!
+			GuardiaoSealsLeft: Selos restantes: {0}
+			GuardiaoShieldBreak: O escudo de selos se rompe! O Guardião está vulnerável!
+			StatueWhisper: Você abriu uma porta que deveria permanecer fechada.
+			StatueIcon: Examinar
+			FendaTravel: A Fenda responde ao seu toque... o Interlúnio se aproxima.
+			FendaReturn: A Fenda te devolve onde o mundo ainda faz sentido.
+			NiflvarTravel: A névoa se fecha sobre você... Niflvar reconhece sua presença.
+			NiflvarReturn: A névoa se abre — o mundo dos vivos o recebe de volta.
+			NiflvarPortalNeedsGround: O portal precisa de chão sólido e espaço livre acima dele.
+			NiflvarNoPortal: Não há um portal de Niflvar ativo.
+			VoidNightMilestone15: O Vazio range... muitos ecos já caíram.
+			VoidNightMilestone30: O silêncio quase volta — sustente a madrugada!
+			RainhaDowned: A Rainha do Vazio caiu. A colmeia fica em silêncio... por ora.
+			ColossoDowned: O Colosso Abissal tombou, arrastando funduras inteiras. Algo mais fundo ainda observa...
+			ChegadaStart: As funduras florescem — A Chegada tomou o subterrâneo.
+			OrigemDowned: A Origem se desfez em silêncio. O Vazio, pela primeira vez, respira — e não espera nada.
+			ZhyrosDowned: Zhyros, o Dragão Psiônico, caiu. A mente que sobrava do Abismo... calou-se.
+			BudaDowned: O Buda Celestial se desfez em pétalas de luz. A serenidade agora vive em você.
+			FenrirDowned: Fenrir, o Lobo do Ragnarok, caiu. O inverno eterno que ele carregava... agora corre em você.
+			OferendaHardmode: A oferenda não acende — o véu precisa ser rasgado primeiro (entre no Hardmode).
+			OferendaJaAtivo: A serenidade já está presente. Não há nada para despertar.
+			BudaTravel: O Portal Celestial te carrega... o Jardim Celestial abre-se no alto do céu.
+			BudaReturn: O Portal devolve você ao mundo que ainda faz sentido.
+			GuardiaoCorrompidoDowned: O Guardião Corrompido se desfez em pedra fria. Algo no Núcleo finalmente silencia.
+			BencaoCaindo: O céu da Chegada se rasga — algo cai.
+			BencaoDowned: A Benção que Caiu terminou de arder. A luz que ela carregava não se apagou: só mudou de dono.
+		}
+
+		Armor: {
+			EcoSet.SetBonus: 20% de chance: golpes ecoam como fantasmas com 45% do dano
+			IluminacaoSet.SetBonus: +15% de dano • regeneração de vida forte • não recua — a luz do Buda envolve você
+		}
+
+		Projectiles: {
+			OdinLancaArremessada.DisplayName: Gungnir
+			OdinErupcaoGelo.DisplayName: Espinhos de Gelo
+			OdinCorvoHostil.DisplayName: Corvo de Odin
+			OdinEstilhacoQueda.DisplayName: Estilhaço de Gelo
+			OdinMeiaLuaOnda.DisplayName: Meia-Lua de Gelo
+			OdinRelampagoQueda.DisplayName: Relâmpago
+			OdinSeloRunico.DisplayName: Selo Rúnico
+			OdinOrbeRunico.DisplayName: Orbe Rúnico
+			OdinFeixeGungnir.DisplayName: Gungnir Desperta
+			OdinImpactoVisual.DisplayName: Estouro de Gelo
+			GungnirAmiga.DisplayName: Gungnir
+			EstilhacoDeGungnir.DisplayName: Estilhaço de Gungnir
+			CorvoDeOdinMinion.DisplayName: Corvo de Odin
+			AuraDaSaude.DisplayName: Aura do Lampião
+			LancaDoDragao.DisplayName: Lança do Dragão
+			OrbeDoDragao.DisplayName: Orbe da Espiral
+			TufaoDoDragao.DisplayName: Tufão do Dragão
+			AlmaNecrotica.DisplayName: Alma Necrótica
+			Corte.DisplayName: Golpe Horizontal
+			Espinho.DisplayName: Espinho de Gelo
+			EspinhoGrande.DisplayName: Espinho Glacial
+			Estilhaco.DisplayName: Estilhaço de Gelo
+			EstilhacoOrbital.DisplayName: Estilhaço da Tempestade
+			Onda.DisplayName: Onda Congelante
+			Aviso.DisplayName: Runa de Gelo
+			Cristais.DisplayName: Invocação de Gelo
+			Impacto.DisplayName: Salto Devastador
+			Grito.DisplayName: Grito do Gigante
+			FlocoDoGigante.DisplayName: Floco da Nevasca
+			GeloNoMachado.DisplayName: Gelo no Machado
+			Tempestade.DisplayName: Tempestade Glacial
+			Runa.DisplayName: Círculo Rúnico
+			CorteDoMachado.DisplayName: Corte do Gelo Eterno
+			EstilhacoAmigo.DisplayName: Estilhaço Glacial
+			CorteElemental.DisplayName: Corte Elemental
+			FlechaElemental.DisplayName: Flecha Elemental
+			OrbeElemental.DisplayName: Orbe Elemental
+			EscudoExplosao.DisplayName: Explosão do Escudo
+			AnelAura.DisplayName: Aura do Anel
+			PocaoAura.DisplayName: Aura da Poção
+			PedraRunicaLancada.DisplayName: Pedra Rúnica
+			CirculoRunico.DisplayName: Círculo Rúnico
+			ExplosaoRunicaVioleta.DisplayName: Explosão Rúnica
+			Bolha.DisplayName: Bolha
+			Respingo.DisplayName: Respingo
+			LaminaDeVento.DisplayName: Lâmina de Vento
+			GotaPesada.DisplayName: Gota Pesada
+			OndaGigante.DisplayName: Onda Gigante
+			ExplosaoDagua.DisplayName: Explosão d'Água
+			GeiserDoDragao.DisplayName: Gêiser do Dragão
+			BolaDeFogo.DisplayName: Bola de Fogo
+			ExplosaoDeFogo.DisplayName: Explosão de Fogo
+			LaminaDeBrasa.DisplayName: Lâmina de Brasa
+			PilarDeFogo.DisplayName: Pilar de Fogo
+			JatoDagua.DisplayName: Jato d'Água
+			JatoDeFogo.DisplayName: Jato de Fogo
+			MachadoJormund.DisplayName: Machado de Jörmund
+			LancaDeGelo.DisplayName: Lança de Gelo
+			PilarDeGeloJormund.DisplayName: Pilar de Gelo
+			TempestadeDeNeve.DisplayName: Tempestade de Neve
+			OrbeCelestial.DisplayName: Orbe Celestial
+			CorteCelestial.DisplayName: Golpe de Energia
+			RaioCelestial.DisplayName: Raio Celestial
+			CirculoCelestial.DisplayName: Área de Impacto
+			MachadoDoCarcereiro.DisplayName: Machado do Carcereiro
+			SeloDeGeada.DisplayName: Pilar de Geada
+			MisselArcano.DisplayName: Míssil Arcano
+			EstrelaArcana.DisplayName: Estrela Arcana
+			ImpactoArcano.DisplayName: Impacto Arcano
+			MaosSombrias.DisplayName: Mãos Sombrias
+			RaioArcano.DisplayName: Raio Arcano
+			PortalArcano.DisplayName: Portal Arcano
+			ExplosaoRunica.DisplayName: Explosão Rúnica
+			MorteDoLich.DisplayName: Morte do Lich
+			LascaRunica.DisplayName: Lasca Rúnica
+			EcoGolpe.DisplayName: Eco Golpe
+			LagrimaDaOrigem.DisplayName: Lágrima Da Origem
+			RasgoDaOrigem.DisplayName: Rasgo Da Origem
+			PoFagulha.DisplayName: Fagulha de Pó
+			OndaDePo.DisplayName: Onda de Pó
+			EsporoDoVazio.DisplayName: Esporo do Vazio
+			PedraLancada.DisplayName: Pedra Lançada
+			FeixeDoColosso.DisplayName: Feixe do Colosso
+			LaminaSolar.DisplayName: Crescente Solar
+			FlechaSolar.DisplayName: Flecha Solar
+			TridenteCelestial.DisplayName: Tridente do Equilíbrio
+			OrbeLoto.DisplayName: Orbe do Lótus
+			EstilhacoDeGelo.DisplayName: Estilhaço de Gelo
+			OndaDeGelo.DisplayName: Onda de Gelo
+			NovaDeGelo.DisplayName: Nova de Gelo
+			FeixeDeRuna.DisplayName: Feixe de Runa
+			OrbeRagnarok.DisplayName: Orbe do Ragnarok
+			GuardiaoDaCompaxao.DisplayName: Guardião da Compaixão
+			GotaDeGel.DisplayName: Gota de Gel
+			BolhaDeGel.DisplayName: Bolha de Gel
+			OndaDeGel.DisplayName: Onda de Gel
+			// BalaDoVazio.DisplayName: Bala Do Vazio
+			// BolaDeVazio.DisplayName: Bola De Vazio
+			// FagulhaGuardiao.DisplayName: Fagulha Guardiao
+			// GuardiaoMinion.DisplayName: Guardiao Minion
+			// LaminaDoVazio.DisplayName: Lamina Do Vazio
+			// OndaDeChoque.DisplayName: Onda De Choque
+			// OrbeDoGrimorio.DisplayName: Orbe Do Grimorio
+			// ColapsoRune.DisplayName: Colapso Rune
+			// EstilhacoDeVidro.DisplayName: Estilhaco De Vidro
+			// EstilhaEclipse.DisplayName: Estilha Eclipse
+			// FlechaEclipse.DisplayName: Flecha Eclipse
+			// PedraOrbital.DisplayName: Pedra Orbital
+			// MachadoVoador.DisplayName: Machado Voador
+			// MicroFenda.DisplayName: Micro Fenda
+			// MeteoroDoVazio.DisplayName: Meteoro Do Vazio
+			// OrbePerseguidor.DisplayName: Orbe Perseguidor
+			// RasgoDimensional.DisplayName: Rasgo Dimensional
+			// ImpactoDoVazio.DisplayName: Impacto Do Vazio
+			// PilarDeVazio.DisplayName: Pilar De Vazio
+			// EspinhoDoVazio.DisplayName: Espinho Do Vazio
+			// CampoDistorsao.DisplayName: Campo Distorsao
+			// CometaVazio.DisplayName: Cometa Vazio
+			// ExplosaoTelepatica.DisplayName: Explosao Telepatica
+			// OlhoAbismo.DisplayName: Olho Abismo
+			// OrbeMente.DisplayName: Orbe Mente
+			// PortalVazio.DisplayName: Portal Vazio
+			// RaioPsionico.DisplayName: Raio Psionico
+			// CopiaEspiritual.DisplayName: Copia Espiritual
+			// EsferaDaIluminacao.DisplayName: Esfera Da Iluminacao
+			// ExplosaoDivina.DisplayName: Explosao Divina
+			// FeixeDeLuz.DisplayName: Feixe De Luz
+			// MandalaGiratoria.DisplayName: Mandala Giratoria
+			// MaoDaIluminacao.DisplayName: Mao Da Iluminacao
+			// RaioDaSabedoria.DisplayName: Raio Da Sabedoria
+			// PortalDoTormento.DisplayName: Portal Do Tormento
+			// ArcoDeNiflvar.DisplayName: Arco De Niflvar
+			// PortalDeNiflvarAtivo.DisplayName: Portal De Niflvar Ativo
+			LancaDeGeloJormund.DisplayName: Lança de Gelo
+			CopiaOcular.DisplayName: Cópia Ocular
+			RaioOcular.DisplayName: Raio Ocular
+			CorrenteFlamejante.DisplayName: Corrente Flamejante
+			MortoEsquecido.DisplayName: Morto Esquecido
+			EspectroEsquecido.DisplayName: Espectro Esquecido
+			CampeaoEsquecido.DisplayName: Campeão Esquecido
+			DardoEspectral.DisplayName: Dardo Espectral
+			RasgoNegro.DisplayName: Rasgo Negro
+			// ArcoDoRasgo.DisplayName: Arco Do Rasgo
+			// EstilhacoRessonante.DisplayName: Estilhaco Ressonante
+			// EirikAura.DisplayName: Eirik Aura
+			// CristalDaNevasca.DisplayName: Cristal Da Nevasca
+			// EstilhacoDeNiflheim.DisplayName: Estilhaco De Niflheim
+			// FendaDeNiflheim.DisplayName: Fenda De Niflheim
+			// FilhoteDoInverno.DisplayName: Filhote Do Inverno
+			// FlechaDaNevasca.DisplayName: Flecha Da Nevasca
+			// PilarDaNevasca.DisplayName: Pilar Da Nevasca
+			// CorteDaPresa.DisplayName: Corte Da Presa
+			// FenrirFilhote.DisplayName: Fenrir Filhote
+			// FlechaDoDevorador.DisplayName: Flecha Do Devorador
+			// GarraEncadeada.DisplayName: Garra Encadeada
+			// GarraGlacial.DisplayName: Garra Glacial
+			// LoboDaMatilha.DisplayName: Lobo Da Matilha
+			// OndaDoSol.DisplayName: Onda Do Sol
+			// SoproDeFenrir.DisplayName: Sopro De Fenrir
+			// UivoPrimordial.DisplayName: Uivo Primordial
+		}
+
+		// Keybinds.Journal.DisplayName: Journal
+
+		Configs: {
+			EirikBalance: {
+				// DisplayName: Eirik Balance
+
+				PricesInCopper: {
+					// Label: Prices In Copper
+					// Tooltip: ""
+				}
+
+				Powers: {
+					// Label: Powers
+					// Tooltip: ""
+				}
+
+				DurationsInSeconds: {
+					// Label: Durations In Seconds
+					// Tooltip: ""
+				}
+			}
+		}
+	}
+}

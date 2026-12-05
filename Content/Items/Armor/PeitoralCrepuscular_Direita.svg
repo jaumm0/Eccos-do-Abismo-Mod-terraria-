@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <g>
+    <polygon fill="#29366f" points="7,7 14,4 20,7 24,11 27,17 25,23 23,27 19,30 12,29 9,25 10,20 7,15"/>
+    <polygon fill="#41477f" points="8,9 11,5 16,5 20,8 22,13 19,17 13,17 9,14"/>
+    <polygon fill="#4c5894" points="10,8 13,5 17,6 20,9 18,12 13,12"/>
+    <polyline fill="none" stroke="#89501c" stroke-width="2" points="9,10 12,7 16,7 19,9 21,13 18,16 13,15 10,13"/>
+    <polyline fill="none" stroke="#ffdd91" stroke-width="1" points="10,9 13,7 16,8 18,10"/>
+    <polygon fill="#0d42af" points="10,12 15,10 19,12 17,16 12,16"/>
+    <polygon fill="#1a8bf7" points="12,12 15,11 18,13 16,15 13,15"/>
+    <rect fill="#6be8ff" x="13" y="12" width="2" height="2"/>
+    <rect fill="#e2faff" x="13" y="12" width="1" height="1"/>
+    <polygon fill="#4c5894" points="14,16 22,14 25,18 23,23 19,26 14,23"/>
+    <polygon fill="#41477f" points="15,17 21,16 23,19 20,21 16,21"/>
+    <polygon fill="#39457f" points="16,21 22,20 23,23 20,27 16,25"/>
+    <polyline fill="none" stroke="#d38e36" stroke-width="1" points="14,17 17,20 21,19 24,17"/>
+    <polyline fill="none" stroke="#ffdd91" stroke-width="1" points="16,21 19,23 22,22"/>
+    <polyline fill="none" stroke="#89501c" stroke-width="1" points="16,25 20,28 23,24"/>
+    <polygon fill="#0d42af" points="21,17 25,19 23,22 20,20"/>
+    <polygon fill="#1a8bf7" points="22,18 24,19 23,21 21,20"/>
+    <rect fill="#6be8ff" x="22" y="18" width="1" height="1"/>
+    <polyline fill="none" stroke="#ffdd91" stroke-width="1" points="15,25 19,29 22,26"/>
+  </g>
+</svg>

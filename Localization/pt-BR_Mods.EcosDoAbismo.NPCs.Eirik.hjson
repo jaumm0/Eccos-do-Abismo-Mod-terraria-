@@ -15,3 +15,14 @@ Dialogue: {
 	FirstSeal: Fui eu quem rompeu o primeiro selo. Odin ia sacrificar milhares de mortais para preservar os Nove Reinos. Impedi o ritual. Salvei aquelas vidas, mas foi assim que a corrupção começou.
 	AfterOdin: Passei séculos procurando alguém capaz de salvar o mundo que condenei ao tentar protegê-lo. Você fez o que eu já não podia fazer.
 }
+
+TownNPCMood: {
+	// Content: Estou contente.
+	// NoHome: Odeio não ter uma casa.
+	// FarFromHome: Estou muito longe de casa.
+	// LoveSpace: Eu adoro este lugar, tem tanto espaço.
+	// DislikeCrowded: Não gosto deste lugar, está muito cheio.
+	// HateCrowded: Odeio este lugar, está muito cheio.
+	// LikeNPC_Princess: Eu gosto de {NPCName}.
+	// Princess_LovesNPC: Eu gosto de {NPCName}.
+}

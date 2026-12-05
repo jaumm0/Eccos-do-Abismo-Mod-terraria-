@@ -1,29 +1,11 @@
-{
-  "Draugr": {
-    "DisplayName": "Draugr"
-  },
-  "LoboDeNiflheim": {
-    "DisplayName": "Lobo de Niflheim"
-  },
-  "ArqueiroDoInverno": {
-    "DisplayName": "Arqueiro Esquecido"
-  },
-  "FeiticeiraDoInverno": {
-    "DisplayName": "Feiticeira do Inverno"
-  },
-  "BerserkerDoInverno": {
-    "DisplayName": "Berserker Corrompido"
-  },
-  "WyvernCongelada": {
-    "DisplayName": "Wyvern Congelada"
-  },
-  "JotunnAncestral": {
-    "DisplayName": "Jötunn Ancestral"
-  },
-  "Hrodgar": {
-    "DisplayName": "Hróðgar, Rei dos Mortos"
-  },
-  "Fenrir": {
-    "DisplayName": "Fenrir, o Devorador dos Deuses"
-  }
+Draugr.DisplayName: Draugr
+LoboDeNiflheim.DisplayName: Lobo de Niflheim
+ArqueiroDoInverno.DisplayName: Arqueiro Esquecido
+FeiticeiraDoInverno.DisplayName: Feiticeira do Inverno
+BerserkerDoInverno.DisplayName: Berserker Corrompido
+WyvernCongelada.DisplayName: Wyvern Congelada
+JotunnAncestral.DisplayName: Jötunn Ancestral
+Hrodgar.DisplayName: Hróðgar, Rei dos Mortos
+
+Fenrir: {
 }

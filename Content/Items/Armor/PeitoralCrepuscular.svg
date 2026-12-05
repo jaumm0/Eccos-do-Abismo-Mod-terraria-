@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- Original astral cuirass: SVG master source for the inventory sprite. -->
+  <g stroke-linejoin="miter">
+    <!-- Outer silhouette and pauldrons -->
+    <polygon fill="#29366f" points="3,12 6,8 11,7 13,9 19,9 21,7 26,8 29,12 27,18 24,20 23,26 20,29 12,29 9,26 8,20 5,18"/>
+    <polygon fill="#41477f" points="4,12 7,9 11,9 13,13 10,18 5,17"/>
+    <polygon fill="#41477f" points="28,12 25,9 21,9 19,13 22,18 27,17"/>
+    <!-- Gold pauldron bands -->
+    <polyline fill="none" stroke="#3f6fae" stroke-width="2" points="5,12 8,10 11,11 12,14 9,17"/>
+    <polyline fill="none" stroke="#3f6fae" stroke-width="2" points="27,12 24,10 21,11 20,14 23,17"/>
+    <polyline fill="none" stroke="#9bc8ee" stroke-width="1" points="6,11 8,10 10,10"/>
+    <polyline fill="none" stroke="#9bc8ee" stroke-width="1" points="26,11 24,10 22,10"/>
+    <!-- Side crystals -->
+    <rect fill="#0d42af" x="7" y="13" width="3" height="3"/>
+    <rect fill="#1a8bf7" x="8" y="13" width="2" height="2"/>
+    <rect fill="#6be8ff" x="8" y="13" width="1" height="1"/>
+    <rect fill="#0d42af" x="22" y="13" width="3" height="3"/>
+    <rect fill="#1a8bf7" x="22" y="13" width="2" height="2"/>
+    <rect fill="#6be8ff" x="22" y="13" width="1" height="1"/>
+    <!-- Neck guard and chest plates -->
+    <polygon fill="#6f9dce" points="11,9 14,11 18,11 21,9 20,13 17,15 14,15 11,13"/>
+    <polygon fill="#4c5894" points="10,15 16,14 22,15 22,24 19,28 13,28 10,24"/>
+    <polygon fill="#41477f" points="11,16 15,16 15,24 12,24 11,21"/>
+    <polygon fill="#39457f" points="17,16 21,16 21,24 19,26 17,24"/>
+    <!-- Ceremonial V trim and lower hem -->
+    <polyline fill="none" stroke="#4e80bd" stroke-width="1" points="10,16 13,19 16,23 20,18 22,16"/>
+    <polyline fill="none" stroke="#2a4c86" stroke-width="1" points="12,25 16,28 20,25"/>
+    <!-- Central prism -->
+    <polygon fill="#0d42af" points="16,16 19,19 16,23 13,19"/>
+    <polygon fill="#1a8bf7" points="16,17 18,19 16,22 14,19"/>
+    <rect fill="#6be8ff" x="15" y="18" width="2" height="2"/>
+    <rect fill="#e2faff" x="15" y="18" width="1" height="1"/>
+  </g>
+</svg>

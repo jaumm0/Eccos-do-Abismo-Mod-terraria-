@@ -1,11 +1,3 @@
-{
-  "NordicCampfireTile": {
-    "MapEntry": "Fogueira Nórdica"
-  },
-  "NordicWarBannerTile": {
-    "MapEntry": "Estandarte Nórdico"
-  },
-  "TrofeuDeFenrirTile": {
-    "MapEntry": "Troféu de Fenrir"
-  }
-}
+NordicCampfireTile.MapEntry: Fogueira Nórdica
+NordicWarBannerTile.MapEntry: Estandarte Nórdico
+TrofeuDeFenrirTile.MapEntry: Troféu de Fenrir
