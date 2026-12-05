@@ -335,13 +335,11 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 			if (Phase >= 2 && State != Attack.Death)
 				FenrirEffects.DrawAura(spriteBatch, NPC.Center - screenPos, Phase == 3);
 			if (State == Attack.Dash && Tick >= DashStart && Tick < DashBrake && !NPC.collideX) {
-				for (int i = 3; i > 0; i--) {
-					int priorTick = Tick - i * 2;
-					if (priorTick < DashStart)
-						continue;
+				int priorTick = Tick - 3;
+				if (priorTick >= DashStart) {
 					Rectangle trailingSource = new(0, DashFrame(priorTick) * FrameHeight, FrameWidth, FrameHeight);
-					spriteBatch.Draw(sprite, foot - new Vector2(NPC.velocity.X * i * 1.65f, 0), trailingSource,
-						new Color(98, 167, 240, 0) * (.14f / i), 0f, pivot, 1f, flip, 0f);
+					spriteBatch.Draw(sprite, foot - new Vector2(NPC.velocity.X * 3f, 0), trailingSource,
+						new Color(98, 167, 240, 0) * .09f, 0f, pivot, 1f, flip, 0f);
 				}
 			}
 			spriteBatch.Draw(sprite, foot, source, Color.Lerp(drawColor, Color.White, .38f), 0f, pivot, 1f, flip, 0f);
@@ -353,7 +351,7 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 			Attack.Bite => ("Bite", 6, Tick / 7),
 			Attack.Claws => ("Claw", 4, Tick / 12),
 			Attack.Dash when Tick >= DashRecovery => ("Idle", 6, 0),
-			Attack.Dash => ("DashV2", 6, DashFrame(Tick)),
+			Attack.Dash => ("DashV2", 7, DashFrame(Tick)),
 			Attack.Leap => ("Jump", 8, Tick / 12),
 			Attack.Breath or Attack.Sun => DrawBreathPose(),
 			Attack.BreakChains or Attack.Storm or Attack.Pack or Attack.AncientWave =>
@@ -369,13 +367,12 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 		private static int DashFrame(int tick) {
 			if (tick < DashStart - 5)
 				return 0;
-			if (tick < DashStart + 3)
+			if (tick < DashStart)
 				return 1;
 			if (tick >= DashBrake)
-				return 5;
+				return 6;
 
-			int stride = (tick - DashStart - 3) % 10;
-			return stride < 3 ? 2 : stride < 6 ? 3 : 4;
+			return 2 + (tick - DashStart) / 3 % 4;
 		}
 
 		private (string, int, int) DrawBreathPose() {
