@@ -12,13 +12,15 @@ namespace EcosDoAbismo.Content.Projectiles.FenrirCombat
 	{
 		internal const int WarningTicks = 58;
 		internal const int Lifetime = WarningTicks + 48;
+		internal const int Damage = 125;
 		private const float StartRadius = 130f, EndRadius = 800f;
-		private const float HalfOpening = .58f, HalfThickness = 18f;
+		private const float HalfOpening = .58f, HalfThickness = 34f;
 		private const int ArcSegments = 72;
-		private const int CrystalCount = 32;
+		private const int CrystalCount = 42;
 		private static readonly Color OpeningColor = new(255, 213, 119, 0);
 		private static readonly Color CoreColor = new(220, 247, 255, 0);
 		private static readonly Color DeepIce = new(46, 92, 241, 0);
+		private static readonly Color Rupture = new(180, 62, 255, 0);
 		private int Age => Lifetime - Projectile.timeLeft;
 		private float OpeningAngle => Projectile.velocity.ToRotation();
 
@@ -94,6 +96,9 @@ namespace EcosDoAbismo.Content.Projectiles.FenrirCombat
 				float pulse = .58f + .24f * MathF.Sin(windup * 21f);
 				DrawArc(batch, center, StartRadius, 17, FenrirEffects.Heat * (.15f + windup * .19f));
 				DrawArc(batch, center, StartRadius, 3, FenrirEffects.Heat * (.53f + windup * .32f));
+				float contraction = MathHelper.SmoothStep(1f, 0f, windup);
+				DrawArc(batch, center, StartRadius + 166f * contraction, 4f + windup * 10f,
+					Rupture * (.15f + windup * .38f));
 				DrawArc(batch, center, EndRadius, 2, FenrirEffects.Heat * .27f);
 				DrawOpening(batch, center, EndRadius, pulse);
 			} else {
@@ -142,6 +147,12 @@ namespace EcosDoAbismo.Content.Projectiles.FenrirCombat
 
 		private void DrawIceWave(SpriteBatch batch, Vector2 center, float radius) {
 			float travel = Age - WarningTicks;
+			float flash = 1f - MathHelper.Clamp(travel / 11f, 0f, 1f);
+			if (flash > 0) {
+				DrawArc(batch, center, radius - 15f, 54f * flash + 6f, Rupture * (.64f * flash));
+				DrawArc(batch, center, radius + 8f, 20f * flash + 3f, CoreColor * (.82f * flash));
+			}
+
 			float growth = MathHelper.Lerp(.65f, 1f, MathHelper.Clamp(travel / 8f, 0, 1));
 			float start = OpeningAngle + HalfOpening;
 			Vector2 previous = start.ToRotationVector2();
@@ -150,14 +161,17 @@ namespace EcosDoAbismo.Content.Projectiles.FenrirCombat
 				Vector2 direction = (start + DangerousArc * step / ArcSegments).ToRotationVector2();
 				float offset = CrestOffset(step, travel) * growth;
 				float ripple = .65f + .35f * MathF.Sin(step * .79f - travel * .48f);
+				float flare = .45f + .55f * ripple;
 				FenrirEffects.Line(batch, center + previous * (radius - 39 + previousOffset),
-					center + direction * (radius - 39 + offset), 6f + ripple * 6f, DeepIce * (.23f + ripple * .28f));
+					center + direction * (radius - 39 + offset), 8f + ripple * 11f, Rupture * (.24f + ripple * .35f));
 				FenrirEffects.Line(batch, center + previous * (radius + previousOffset),
-					center + direction * (radius + offset), HalfThickness * 2f, DeepIce * (.63f + .22f * ripple));
+					center + direction * (radius + offset), HalfThickness * 2f, DeepIce * (.57f + .29f * ripple));
+				FenrirEffects.Line(batch, center + previous * (radius + previousOffset - 12),
+					center + direction * (radius + offset - 12), 16f + 8f * ripple, Rupture * (.46f * flare));
 				FenrirEffects.Line(batch, center + previous * (radius + previousOffset + 2),
-					center + direction * (radius + offset + 2), 9f + 6f * ripple, FenrirEffects.Ice * (.62f + .25f * ripple));
+					center + direction * (radius + offset + 2), 16f + 9f * ripple, FenrirEffects.Ice * (.61f + .29f * ripple));
 				FenrirEffects.Line(batch, center + previous * (radius + previousOffset + 5),
-					center + direction * (radius + offset + 5), 2f + 2.5f * ripple, CoreColor * (.72f + .24f * ripple));
+					center + direction * (radius + offset + 5), 3f + 4f * ripple, CoreColor * (.72f + .24f * ripple));
 				previous = direction;
 				previousOffset = offset;
 			}
@@ -169,10 +183,11 @@ namespace EcosDoAbismo.Content.Projectiles.FenrirCombat
 				Vector2 tangent = new(-direction.Y, direction.X);
 				float phase = (travel * .0625f + i * .37f) % 1f;
 				float brightness = MathF.Sin(phase * MathHelper.Pi);
-				float drift = 13f + 72f * phase;
+				float drift = 18f + 73f * phase;
 				Vector2 root = center + direction * (radius - drift);
-				Vector2 tip = root + direction * (16f + 31f * brightness) + tangent * (i % 2 == 0 ? 15f : -15f);
-				FenrirEffects.Line(batch, root, tip, 6.5f, FenrirEffects.Ice * (brightness * .77f));
+				Vector2 tip = root + direction * (17f + 46f * brightness) + tangent * (i % 2 == 0 ? 16f : -16f);
+				Color shard = i % 3 == 0 ? Rupture : FenrirEffects.Ice;
+				FenrirEffects.Line(batch, root, tip, 7.5f, shard * (brightness * .77f));
 				FenrirEffects.Line(batch, Vector2.Lerp(root, tip, .54f), tip, 2.5f, CoreColor * (brightness * .9f));
 			}
 		}

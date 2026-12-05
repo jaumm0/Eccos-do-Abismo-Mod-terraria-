@@ -219,7 +219,7 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 					if (Authority && Tick == 1) {
 						Vector2 opening = new Vector2(NPC.direction, -.72f).SafeNormalize(Vector2.UnitX);
 						Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, opening,
-							ModContent.ProjectileType<AnelDeGleipnir>(), 52, 1f, Main.myPlayer, NPC.whoAmI + 1);
+							ModContent.ProjectileType<AnelDeGleipnir>(), AnelDeGleipnir.Damage, 1f, Main.myPlayer, NPC.whoAmI + 1);
 					}
 					break;
 			}
