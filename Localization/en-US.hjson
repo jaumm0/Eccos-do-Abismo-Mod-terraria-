@@ -1745,6 +1745,7 @@ Mods: {
 		}
 
 		Projectiles: {
+			AnelDeGleipnir.DisplayName: Gleipnir's Ring
 			OdinLancaArremessada.DisplayName: Gungnir
 			OdinErupcaoGelo.DisplayName: Ice Spikes
 			OdinCorvoHostil.DisplayName: Odin's Raven

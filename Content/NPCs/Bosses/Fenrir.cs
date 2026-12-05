@@ -23,7 +23,7 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 	[AutoloadBossHead]
 	public class Fenrir : ModNPC
 	{
-		private enum Attack { Hunt, Bite, Claws, Dash, Leap, Breath, BreakChains, Storm, Pack, AncientWave, Sun, Death }
+		private enum Attack { Hunt, Bite, Claws, Dash, Leap, Breath, BreakChains, Storm, Pack, AncientWave, Sun, Death, GleipnirRing }
 		private const int FrameWidth = 448, FrameHeight = 320, FeetY = 294;
 		private const int SunWarning = 80;
 		private const int BreathFirstShot = 40, BreathShotInterval = 12, BreathLastShot = 76;
@@ -32,11 +32,12 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 		private const int BaseDamage = 95;
 		private static readonly Attack[] ChainedAttacks = { Attack.Bite, Attack.Leap, Attack.Breath, Attack.Claws, Attack.Dash };
 		private static readonly Attack[] UnboundAttacks = { Attack.Storm, Attack.Dash, Attack.Pack, Attack.AncientWave, Attack.Claws };
-		private static readonly Attack[] FinalAttacks = { Attack.Sun, Attack.Dash, Attack.AncientWave, Attack.Leap };
+		private static readonly Attack[] FinalAttacks = { Attack.Sun, Attack.Dash, Attack.GleipnirRing, Attack.AncientWave, Attack.Leap };
 		private Attack State => (Attack)(int)NPC.ai[0];
 		private int Tick => (int)NPC.ai[1];
 		internal int Phase => Math.Max(1, (int)NPC.ai[3]);
 		internal bool DefeatAnimationPlaying => State == Attack.Death;
+		internal bool CastingGleipnirRing => State == Attack.GleipnirRing;
 		private Vector2 Aim => NPC.ai[2].ToRotationVector2();
 		private Vector2 Muzzle => NPC.Center + new Vector2(Aim.X >= 0 ? 124f : -124f, -10f);
 		private bool Authority => Main.netMode != NetmodeID.MultiplayerClient;
@@ -213,11 +214,20 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 						Shoot<OndaDoSol>(Muzzle, Aim * 19f, 62);
 					}
 					break;
+				case Attack.GleipnirRing:
+					NPC.velocity.X = 0f;
+					if (Authority && Tick == 1) {
+						Vector2 opening = new Vector2(NPC.direction, -.72f).SafeNormalize(Vector2.UnitX);
+						Projectile.NewProjectile(NPC.GetSource_FromAI(), NPC.Center, opening,
+							ModContent.ProjectileType<AnelDeGleipnir>(), 52, 1f, Main.myPlayer, NPC.whoAmI + 1);
+					}
+					break;
 			}
 
 			int duration = State switch {
 				Attack.Bite => 52, Attack.Claws => 70, Attack.Dash => DashEnd, Attack.Leap => 105, Attack.Breath => 101,
-				Attack.BreakChains => 75, Attack.Storm => 98, Attack.Pack => 92, Attack.AncientWave => 87, Attack.Sun => 120, _ => 85
+				Attack.BreakChains => 75, Attack.Storm => 98, Attack.Pack => 92, Attack.AncientWave => 87,
+				Attack.Sun => 120, Attack.GleipnirRing => AnelDeGleipnir.Lifetime + 12, _ => 85
 			};
 			if (Authority && Tick >= duration)
 				Begin(Attack.Hunt, target);
@@ -354,6 +364,7 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 			Attack.Dash => ("DashV2", 7, DashFrame(Tick)),
 			Attack.Leap => ("Jump", 8, Tick / 12),
 			Attack.Breath or Attack.Sun => DrawBreathPose(),
+			Attack.GleipnirRing => ("Howl", 8, Tick / 9),
 			Attack.BreakChains or Attack.Storm or Attack.Pack or Attack.AncientWave =>
 				Phase >= 2 ? ("Enraged", 6, Tick / 12) : ("Howl", 8, Tick / 10),
 			_ when hurtFrames > 0 => ("Hurt", 4, (12 - hurtFrames) / 3),
