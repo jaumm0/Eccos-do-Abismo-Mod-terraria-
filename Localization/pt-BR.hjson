@@ -1741,6 +1741,7 @@ Mods: {
 		}
 
 		Projectiles: {
+			AnelDeGleipnir.DisplayName: Anel de Gleipnir
 			OdinLancaArremessada.DisplayName: Gungnir
 			OdinErupcaoGelo.DisplayName: Espinhos de Gelo
 			OdinCorvoHostil.DisplayName: Corvo de Odin
