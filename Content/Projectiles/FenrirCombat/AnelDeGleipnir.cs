@@ -15,8 +15,10 @@ namespace EcosDoAbismo.Content.Projectiles.FenrirCombat
 		private const float StartRadius = 130f, EndRadius = 800f;
 		private const float HalfOpening = .58f, HalfThickness = 18f;
 		private const int ArcSegments = 72;
+		private const int CrystalCount = 32;
 		private static readonly Color OpeningColor = new(255, 213, 119, 0);
 		private static readonly Color CoreColor = new(220, 247, 255, 0);
+		private static readonly Color DeepIce = new(46, 92, 241, 0);
 		private int Age => Lifetime - Projectile.timeLeft;
 		private float OpeningAngle => Projectile.velocity.ToRotation();
 
@@ -96,10 +98,7 @@ namespace EcosDoAbismo.Content.Projectiles.FenrirCombat
 				DrawOpening(batch, center, EndRadius, pulse);
 			} else {
 				float radius = RadiusAt(Age);
-				DrawArc(batch, center, radius - 24, 4, FenrirEffects.Ice * .44f);
-				DrawArc(batch, center, radius, HalfThickness * 2, FenrirEffects.Ice * .30f);
-				DrawArc(batch, center, radius, 9, FenrirEffects.Ice * .82f);
-				DrawArc(batch, center, radius + 2, 2, CoreColor * .92f);
+				DrawIceWave(batch, center, radius);
 				DrawOpening(batch, center, Math.Min(EndRadius, radius + 82), .38f);
 			}
 			return false;
@@ -140,5 +139,46 @@ namespace EcosDoAbismo.Content.Projectiles.FenrirCombat
 				previous = point;
 			}
 		}
+
+		private void DrawIceWave(SpriteBatch batch, Vector2 center, float radius) {
+			float travel = Age - WarningTicks;
+			float growth = MathHelper.Lerp(.65f, 1f, MathHelper.Clamp(travel / 8f, 0, 1));
+			float start = OpeningAngle + HalfOpening;
+			Vector2 previous = start.ToRotationVector2();
+			float previousOffset = CrestOffset(0, travel) * growth;
+			for (int step = 1; step <= ArcSegments; step++) {
+				Vector2 direction = (start + DangerousArc * step / ArcSegments).ToRotationVector2();
+				float offset = CrestOffset(step, travel) * growth;
+				float ripple = .65f + .35f * MathF.Sin(step * .79f - travel * .48f);
+				FenrirEffects.Line(batch, center + previous * (radius - 39 + previousOffset),
+					center + direction * (radius - 39 + offset), 6f + ripple * 6f, DeepIce * (.23f + ripple * .28f));
+				FenrirEffects.Line(batch, center + previous * (radius + previousOffset),
+					center + direction * (radius + offset), HalfThickness * 2f, DeepIce * (.63f + .22f * ripple));
+				FenrirEffects.Line(batch, center + previous * (radius + previousOffset + 2),
+					center + direction * (radius + offset + 2), 9f + 6f * ripple, FenrirEffects.Ice * (.62f + .25f * ripple));
+				FenrirEffects.Line(batch, center + previous * (radius + previousOffset + 5),
+					center + direction * (radius + offset + 5), 2f + 2.5f * ripple, CoreColor * (.72f + .24f * ripple));
+				previous = direction;
+				previousOffset = offset;
+			}
+
+			for (int i = 0; i < CrystalCount; i++) {
+				float arcPosition = (i + .5f) / CrystalCount;
+				float angle = start + .24f + (DangerousArc - .48f) * arcPosition;
+				Vector2 direction = angle.ToRotationVector2();
+				Vector2 tangent = new(-direction.Y, direction.X);
+				float phase = (travel * .0625f + i * .37f) % 1f;
+				float brightness = MathF.Sin(phase * MathHelper.Pi);
+				float drift = 13f + 72f * phase;
+				Vector2 root = center + direction * (radius - drift);
+				Vector2 tip = root + direction * (16f + 31f * brightness) + tangent * (i % 2 == 0 ? 15f : -15f);
+				FenrirEffects.Line(batch, root, tip, 6.5f, FenrirEffects.Ice * (brightness * .77f));
+				FenrirEffects.Line(batch, Vector2.Lerp(root, tip, .54f), tip, 2.5f, CoreColor * (brightness * .9f));
+			}
+		}
+
+		private static float CrestOffset(float segment, float travel) =>
+			7f * MathF.Sin(segment * .52f - travel * .40f) +
+			5f * MathF.Sin(segment * 1.69f + travel * .63f);
 	}
 }
