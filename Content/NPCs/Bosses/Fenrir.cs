@@ -26,6 +26,7 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 		private enum Attack { Hunt, Bite, Claws, Dash, Leap, Breath, BreakChains, Storm, Pack, AncientWave, Sun, Death }
 		private const int FrameWidth = 448, FrameHeight = 320, FeetY = 294;
 		private const int SunWarning = 80;
+		private const int BreathFirstShot = 40, BreathShotInterval = 12, BreathLastShot = 76;
 		private const int SunDistance = 1600;
 		private const int BaseDamage = 95;
 		private static readonly Attack[] ChainedAttacks = { Attack.Bite, Attack.Leap, Attack.Breath, Attack.Claws, Attack.Dash };
@@ -182,7 +183,7 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 					break;
 				case Attack.Breath:
 					Brake();
-					if (Tick >= 40 && Tick <= 80 && Tick % 12 == 4)
+					if (Tick >= BreathFirstShot && Tick <= BreathLastShot && (Tick - BreathFirstShot) % BreathShotInterval == 0)
 						Fan<SoproDeFenrir>(Muzzle, Aim, 3, .18f, 11f, 39);
 					break;
 				case Attack.BreakChains:
@@ -333,7 +334,7 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 			Attack.Claws => ("Claw", 4, Tick / 12),
 			Attack.Dash => ("Dash", 8, Tick / 8),
 			Attack.Leap => ("Jump", 8, Tick / 12),
-			Attack.Breath or Attack.Sun => ("Breath", 8, Tick / 12),
+			Attack.Breath or Attack.Sun => DrawBreathPose(),
 			Attack.BreakChains or Attack.Storm or Attack.Pack or Attack.AncientWave =>
 				Phase >= 2 ? ("Enraged", 6, Tick / 12) : ("Howl", 8, Tick / 10),
 			_ when hurtFrames > 0 => ("Hurt", 4, (12 - hurtFrames) / 3),
@@ -343,6 +344,23 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 			_ when Phase > 1 => ("Enraged", 6, (int)(Main.GameUpdateCount / 9 % 6)),
 			_ => ("Idle", 6, (int)(Main.GameUpdateCount / 12 % 6))
 		};
+
+		private (string, int, int) DrawBreathPose() {
+			int firstShot = State == Attack.Sun ? SunWarning : BreathFirstShot;
+			int lastShot = State == Attack.Sun ? SunWarning : BreathLastShot;
+			int recovery = State == Attack.Sun ? 27 : 17;
+			if (Tick < 10 || Tick >= lastShot + recovery)
+				return ("Idle", 6, 0);
+
+			if (Tick < firstShot)
+				return ("BreathV2", 3, 0);
+
+			int shotTick = Tick >= lastShot
+				? lastShot
+				: firstShot + (Tick - firstShot) / BreathShotInterval * BreathShotInterval;
+			int hold = State == Attack.Sun ? 10 : 7;
+			return ("BreathV2", 3, Tick - shotTick < hold ? 1 : 2);
+		}
 
 		public override void ModifyNPCLoot(NPCLoot loot) {
 			loot.Add(new DropPerPlayerOnThePlayer(EirikWare.TypeOf("CoracaoDeFenrir"), 1, 1, 1, null));
