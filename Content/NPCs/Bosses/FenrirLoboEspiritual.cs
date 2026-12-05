@@ -16,8 +16,8 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 	/// </summary>
 	public class FenrirLoboEspiritual : ModNPC
 	{
-		public const int SheetFrames = 8;
-		public const int FrameW = 60; // FenrirLoboEspiritual_Sheet.png: 60x52 x8
+		private const int DashWarning = 136;
+		public const int FrameW = 60;
 		public const int FrameH = 52;
 
 		private static Asset<Texture2D> _texSheet;
@@ -29,7 +29,7 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 		public override void SetStaticDefaults() {
 			Main.npcFrameCount[Type] = 1; // desenho próprio: sheet cortada no PreDraw
 			_texSheet = ModContent.Request<Texture2D>(
-				"EcosDoAbismo/Content/NPCs/Bosses/FenrirLoboEspiritual_Sheet", AssetRequestMode.ImmediateLoad);
+				"EcosDoAbismo/Content/NPCs/Fimbulwinter/Animation/FenrirLoboEspiritual", AssetRequestMode.ImmediateLoad);
 
 			NPCID.Sets.NPCBestiaryDrawModifiers drawModifiers = new NPCID.Sets.NPCBestiaryDrawModifiers() {
 				Hide = true // espírito da caçada: não entra no bestiário por conta própria
@@ -133,8 +133,9 @@ namespace EcosDoAbismo.Content.NPCs.Bosses
 		}
 
 		public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor) {
-			int frame = (int)(Main.GameUpdateCount / 5f) % SheetFrames;
-			Rectangle src = new Rectangle(frame * FrameW, 0, FrameW, FrameH);
+			int frame = Mode == 1f ? Timer < 8f ? 6 : Timer < 19f ? 7 : 8
+				: Timer >= DashWarning ? 5 : 1 + (int)(Main.GameUpdateCount / 6 % 4);
+			Rectangle src = new Rectangle(0, frame * FrameH, FrameW, FrameH);
 
 			// A arte olha para a DIREITA (mesma convenção do Fenrir).
 			SpriteEffects effects = NPC.spriteDirection == -1
