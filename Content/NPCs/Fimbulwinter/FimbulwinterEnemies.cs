@@ -294,12 +294,11 @@ namespace EcosDoAbismo.Content.NPCs.Fimbulwinter
 		public override void ModifyNPCLoot(NPCLoot loot) => loot.Add(ItemDropRule.Common(ModContent.ItemType<SeloDoInverno>(), 1, 2, 3));
 	}
 
-	[AutoloadBossHead]
 	public class Hrodgar : FimbulwinterEnemy
 	{
-		protected override int MaxLife => 18000;
-		protected override int Damage => 90;
-		protected override int Defense => 35;
+		protected override int MaxLife => 8000;
+		protected override int Damage => 75;
+		protected override int Defense => 30;
 		protected override int HitboxWidth => 93;
 		protected override int HitboxHeight => 108;
 		protected override bool Airborne => true;
@@ -307,10 +306,8 @@ namespace EcosDoAbismo.Content.NPCs.Fimbulwinter
 
 		public override void SetDefaults() {
 			base.SetDefaults();
-			NPC.boss = true;
 			NPC.npcSlots = 12f;
-			NPC.value = Item.buyPrice(gold: 12);
-			Music = MusicLoader.GetMusicSlot(Mod, "Content/Music/Fimbulwinter");
+			NPC.value = Item.buyPrice(gold: 5);
 		}
 
 		protected override void Fight(Player player) {
@@ -326,11 +323,7 @@ namespace EcosDoAbismo.Content.NPCs.Fimbulwinter
 		}
 
 		public override void ModifyNPCLoot(NPCLoot loot) {
-			loot.Add(ItemDropRule.Common(ModContent.ItemType<SeloDoInverno>(), 1, 8, 12));
-			loot.Add(ItemDropRule.OneFromOptions(1, ModContent.ItemType<LaminaDoInverno>(),
-				ModContent.ItemType<ArcoDaNevasca>(), ModContent.ItemType<CajadoDeNiflheim>()));
-			loot.Add(ItemDropRule.Common(ModContent.ItemType<CoracaoCongelado>(), 3));
-			loot.Add(ItemDropRule.Common(ModContent.ItemType<FilhoteDeNiflheim>(), 8));
+			loot.Add(ItemDropRule.Common(ModContent.ItemType<SeloDoInverno>(), 1, 3, 5));
 		}
 	}
 }

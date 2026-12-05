@@ -1,266 +1,469 @@
-{
-  "PaoNordico": {
-    "DisplayName": "Pão Nórdico"
-  },
-  "HidromelDoViajante": {
-    "DisplayName": "Hidromel do Viajante",
-    "Tooltip": "Por 5 minutos, regenera mais 2 HP por segundo e aumenta a regeneração de mana em 10%.\n“Uma antiga receita compartilhada pelos viajantes de Midgard.”"
-  },
-  "LanternaDoNorte": {
-    "DisplayName": "Lanterna do Norte",
-    "Tooltip": "Emite luz dourada enquanto segurada, inclusive debaixo d’água.\n“Nem mesmo as noites de Niflheim conseguiram apagar sua chama.”"
-  },
-  "PocaoDeCuraRunica": {
-    "DisplayName": "Poção de Cura Rúnica"
-  },
-  "PedraDeRetorno": {
-    "DisplayName": "Pedra de Retorno",
-    "Tooltip": "Concentre-se por 3 segundos para voltar a um local seguro perto de Eirik.\n“Mesmo perdido entre os reinos, sempre haverá um caminho de volta.”"
-  },
-  "CarneDefumada": {
-    "DisplayName": "Carne Defumada"
-  },
-  "RunasDeViagem": {
-    "DisplayName": "Runas de Viagem",
-    "Tooltip": "Retorna ao ponto de surgimento do mundo principal"
-  },
-  "BolsaDeErvas": {
-    "DisplayName": "Bolsa de Ervas",
-    "Tooltip": "Abra com o botão direito para receber ingredientes de poções"
-  },
-  "EssenciaRunica": {
-    "DisplayName": "Essência Rúnica",
-    "Tooltip": "Material de fabricação impregnado com energia ancestral.\n“Fragmentos do poder que percorre as raízes de Yggdrasil.”"
-  },
-  "PocaoDoVento": {
-    "DisplayName": "Poção do Vento",
-    "Tooltip": "Aumenta a velocidade em 15% e a aceleração em 10% por 5 minutos.\n“Engarrafar o vento é uma arte que poucos mortais dominam.”"
-  },
-  "FogueiraNordica": {
-    "DisplayName": "Fogueira Nórdica",
-    "Tooltip": "Pode ser colocada. Em até 25 blocos, regenera mais 2 HP por segundo e acelera a regeneração de mana em 10%.\n“Ao redor dessas chamas, até os inimigos compartilhavam histórias.”"
-  },
-  "MapaDoExplorador": {
-    "DisplayName": "Mapa do Explorador",
-    "Tooltip": "Consumível. Revela até 100 blocos ao redor do jogador no minimapa.\n“Nem todos os caminhos esquecidos estão verdadeiramente perdidos.”"
-  },
-  "RunaDaProtecao": {
-    "DisplayName": "Runa da Proteção",
-    "Tooltip": "Aumenta a defesa enquanto equipada"
-  },
-  "PedraDeVigia": {
-    "DisplayName": "Pedra de Vigia",
-    "Tooltip": "Cria um círculo temporário de proteção no local em que for usada"
-  },
-  "HidromelEnvelhecido": {
-    "DisplayName": "Hidromel Envelhecido",
-    "Tooltip": "Regenera vida e mana 30% mais rápido que o hidromel comum com os valores padrão"
-  },
-  "MachadoDoLenhador": {
-    "DisplayName": "Machado do Lenhador",
-    "Tooltip": "Tem 15% de chance de render madeira extra ao cortar árvores.\n“Forjado para cortar as árvores que sobreviveram a mil invernos.”"
-  },
-  "VaraNordica": {
-    "DisplayName": "Vara Nórdica",
-    "Tooltip": "Concede mais 10 pontos de poder de pesca nas águas de Niflvar.\n“Até os antigos guerreiros precisavam alimentar suas famílias.”"
-  },
-  "BotasDoViajante": {
-    "DisplayName": "Botas do Viajante",
-    "Tooltip": "Aumenta a velocidade de movimento enquanto equipada"
-  },
-  "CapaDoNorte": {
-    "DisplayName": "Capa do Norte"
-  },
-  "BussolaDosReinos": {
-    "DisplayName": "Bússola dos Reinos",
-    "Tooltip": "Segure ou equipe para acompanhar a direção do seu portal, da neve próxima ou de ruínas em Niflvar.\n“Sua agulha não segue o norte, mas a energia de Yggdrasil.”"
-  },
-  "PocaoDaResistencia": {
-    "DisplayName": "Poção da Resistência",
-    "Tooltip": "Concede +4 de defesa por 5 minutos.\n“Que sua pele seja tão resistente quanto as muralhas de Asgard.”"
-  },
-  "MedalhaoDaSorte": {
-    "DisplayName": "Medalhão da Sorte",
-    "Tooltip": "Melhora ligeiramente a sorte, inclusive nas rolagens de saque que a consideram"
-  },
-  "PocaoDaInvisibilidade": {
-    "DisplayName": "Poção da Invisibilidade",
-    "Tooltip": "Concede invisibilidade por 30 segundos com os valores padrão"
-  },
-  "PeixeDourado": {
-    "DisplayName": "Peixe Dourado",
-    "Tooltip": "Um peixe raro e valioso. Pode ser pescado em água doce"
-  },
-  "MachadoRunico": {
-    "DisplayName": "Machado Rúnico"
-  },
-  "MarteloAncestral": {
-    "DisplayName": "Martelo Ancestral"
-  },
-  "LancaDoNorte": {
-    "DisplayName": "Lança do Norte"
-  },
-  "ArcoRunico": {
-    "DisplayName": "Arco Rúnico"
-  },
-  "PicaretaRunica": {
-    "DisplayName": "Picareta Rúnica",
-    "Tooltip": "Minera 10% mais rápido em Niflvar.\n“As pedras revelam seus segredos àqueles que conhecem suas runas.”"
-  },
-  "GrimorioAncestral": {
-    "DisplayName": "Grimório Ancestral"
-  },
-  "EscudoNordico": {
-    "DisplayName": "Escudo Nórdico"
-  },
-  "PocaoDaFuria": {
-    "DisplayName": "Poção da Fúria",
-    "Tooltip": "Aumenta o dano geral em 10% por 5 minutos. Com Ira, prevalece o maior bônus.\n“A fúria de um guerreiro pode ser mais perigosa que sua própria lâmina.”"
-  },
-  "PergaminhoDeIdentificacao": {
-    "DisplayName": "Pergaminho de Identificação",
-    "Tooltip": "Consome uma Relíquia Selada e revela os materiais guardados nela"
-  },
-  "KitDeReparoRunico": {
-    "DisplayName": "Kit de Reparo Rúnico",
-    "Tooltip": "Repara o primeiro equipamento rúnico desgastado da loja encontrado no inventário"
-  },
-  "AmuletoDoGuardiao": {
-    "DisplayName": "Amuleto do Guardião",
-    "Tooltip": "Concede +20 de vida máxima. Abaixo de 25% da vida, reduz em 10% o dano recebido.\n“Enquanto houver vida em seu coração, o guardião permanecerá ao seu lado.”"
-  },
-  "PenaAncestral": {
-    "DisplayName": "Pena Ancestral",
-    "Tooltip": "Melhora o salto e a velocidade de movimento enquanto equipada"
-  },
-  "EstandarteNordico": {
-    "DisplayName": "Estandarte Nórdico",
-    "Tooltip": "Pode ser colocado. Concede +5% de dano e +2 de defesa em até 35 blocos.\n“Enquanto nosso estandarte permanecer de pé, nossa história não terminará.”"
-  },
-  "RunaDeFenrir": {
-    "DisplayName": "Runa de Fenrir",
-    "Tooltip": "Aumenta o dano corpo a corpo enquanto equipada"
-  },
-  "ArmaduraDoGuardiao": {
-    "DisplayName": "Armadura do Guardião",
-    "Tooltip": "Abra com o botão direito para obter capacete, peitoral e calças de Âmbar Nórdico"
-  },
-  "CristalAncestral": {
-    "DisplayName": "Cristal Ancestral"
-  },
-  "ChaveDosReinos": {
-    "DisplayName": "Chave dos Reinos",
-    "Tooltip": "Abre uma passagem para a Arena Rúnica. Use de novo para retornar"
-  },
-  "EssenciaDivina": {
-    "DisplayName": "Essência Divina"
-  },
-  "PocaoDaImortalidade": {
-    "DisplayName": "Poção da Imortalidade"
-  },
-  "ColarDeYggdrasil": {
-    "DisplayName": "Colar de Yggdrasil",
-    "Tooltip": "Aumenta a vida máxima enquanto equipado"
-  },
-  "RunaDosNoveReinos": {
-    "DisplayName": "Runa dos Nove Reinos",
-    "Tooltip": "Aumenta todo o dano enquanto equipada"
-  },
-  "BauAncestral": {
-    "DisplayName": "Baú Ancestral",
-    "Tooltip": "Abra com o botão direito para receber materiais ancestrais aleatórios"
-  },
-  "CoroaDosNoveReinos": {
-    "DisplayName": "Coroa dos Nove Reinos",
-    "Tooltip": "Aumenta todo o dano enquanto equipada"
-  },
-  "LagrimaDeYggdrasil": {
-    "DisplayName": "Lágrima de Yggdrasil"
-  },
-  "MedalhaoDaEternidade": {
-    "DisplayName": "Medalhão da Eternidade",
-    "Tooltip": "Aumenta a vida máxima enquanto equipado"
-  },
-  "RunaDoDestino": {
-    "DisplayName": "Runa do Destino",
-    "Tooltip": "Aumenta a chance de acerto crítico enquanto equipada"
-  },
-  "CapaOriginalDeEirik": {
-    "DisplayName": "Capa Original de Eirik"
-  },
-  "ReliquiaDoPaiDeTodos": {
-    "DisplayName": "Relíquia do Pai de Todos"
-  },
-  "FragmentoRunico": {
-    "DisplayName": "Fragmento Rúnico"
-  },
-  "CoracaoDeFenrir": {
-    "DisplayName": "Coração de Fenrir"
-  },
-  "ChaveAncestral": {
-    "DisplayName": "Chave Ancestral"
-  },
-  "AmuletoDoViajante": {
-    "DisplayName": "Amuleto do Viajante",
-    "Tooltip": "Aumenta a vida máxima enquanto equipado"
-  },
-  "ReliquiaSelada": {
-    "DisplayName": "Relíquia Selada"
-  },
-  "ExpandedRunicBag": {
-    "DisplayName": "Bolsa Expandida",
-    "Tooltip": "Clique com o botão direito no inventário para abrir 10 compartimentos salvos com seu personagem.\n“Seu interior desafia as leis dos mundos conhecidos.”"
-  },
-  "NordicBlueprint": {
-    "DisplayName": "Projeto Nórdico",
-    "Tooltip": "Aprenda, uma vez por personagem, receitas avançadas da Forja Rúnica.\n“O conhecimento é a única arma que o tempo não consegue destruir.”"
-  },
-  "OdinsFeather": {
-    "DisplayName": "Pena de Odin",
-    "Tooltip": "Aumenta em 15% a velocidade, melhora a altura do salto, anula dano de queda e permite um salto extra.\n“Uma pena deixada por um dos corvos que observavam os Nove Reinos.”"
-  },
-  "ChifreDeNiflheim": {
-    "DisplayName": "Chifre de Niflheim",
-    "Tooltip": "Inicia a Noite do Fimbulwinter na superfície, durante a noite e após aceitar a missão de Eirik."
-  },
-  "PresasDeFenrir": {
-    "DisplayName": "Presas de Fenrir",
-    "Tooltip": "Um dos ingredientes do Chifre de Niflheim."
-  },
-  "SeloDoInverno": {
-    "DisplayName": "Selo do Inverno",
-    "Tooltip": "Moeda usada na categoria Artefatos de Niflheim de Eirik."
-  },
-  "LaminaDoInverno": {
-    "DisplayName": "Lâmina do Inverno",
-    "Tooltip": "Seus golpes causam queimadura de gelo."
-  },
-  "CajadoDeNiflheim": {
-    "DisplayName": "Cajado de Niflheim",
-    "Tooltip": "Dispara um estilhaço de gelo que atravessa inimigos."
-  },
-  "ArcoDaNevasca": {
-    "DisplayName": "Arco da Nevasca",
-    "Tooltip": "Transforma flechas de madeira em flechas congelantes."
-  },
-  "CoracaoCongelado": {
-    "DisplayName": "Coração Congelado",
-    "Tooltip": "Retarda a perda de temperatura durante a invasão."
-  },
-  "ElmoDoInverno": {
-    "DisplayName": "Elmo do Inverno",
-    "Tooltip": "Parte da Armadura do Inverno."
-  },
-  "PeitoralDoInverno": {
-    "DisplayName": "Peitoral do Inverno",
-    "Tooltip": "Parte da Armadura do Inverno."
-  },
-  "GrevasDoInverno": {
-    "DisplayName": "Grevas do Inverno",
-    "Tooltip": "Parte da Armadura do Inverno."
-  },
-  "FilhoteDeNiflheim": {
-    "DisplayName": "Filhote de Niflheim",
-    "Tooltip": "Invoca um pequeno lobo espectral de estimação."
-  }
+PaoNordico: {
+	DisplayName: Pão Nórdico
+	// Tooltip: ""
+}
+
+HidromelDoViajante: {
+	DisplayName: Hidromel do Viajante
+	Tooltip:
+		'''
+		Por 5 minutos, regenera mais 2 HP por segundo e aumenta a regeneração de mana em 10%.
+		“Uma antiga receita compartilhada pelos viajantes de Midgard.”
+		'''
+}
+
+LanternaDoNorte: {
+	DisplayName: Lanterna do Norte
+	Tooltip:
+		'''
+		Emite luz dourada enquanto segurada, inclusive debaixo d’água.
+		“Nem mesmo as noites de Niflheim conseguiram apagar sua chama.”
+		'''
+}
+
+PocaoDeCuraRunica: {
+	DisplayName: Poção de Cura Rúnica
+	// Tooltip: ""
+}
+
+PedraDeRetorno: {
+	DisplayName: Pedra de Retorno
+	Tooltip:
+		'''
+		Concentre-se por 3 segundos para voltar a um local seguro perto de Eirik.
+		“Mesmo perdido entre os reinos, sempre haverá um caminho de volta.”
+		'''
+}
+
+CarneDefumada: {
+	DisplayName: Carne Defumada
+	// Tooltip: ""
+}
+
+RunasDeViagem: {
+	DisplayName: Runas de Viagem
+	Tooltip: Retorna ao ponto de surgimento do mundo principal
+}
+
+BolsaDeErvas: {
+	DisplayName: Bolsa de Ervas
+	Tooltip: Abra com o botão direito para receber ingredientes de poções
+}
+
+EssenciaRunica: {
+	DisplayName: Essência Rúnica
+	Tooltip:
+		'''
+		Material de fabricação impregnado com energia ancestral.
+		“Fragmentos do poder que percorre as raízes de Yggdrasil.”
+		'''
+}
+
+PocaoDoVento: {
+	DisplayName: Poção do Vento
+	Tooltip:
+		'''
+		Aumenta a velocidade em 15% e a aceleração em 10% por 5 minutos.
+		“Engarrafar o vento é uma arte que poucos mortais dominam.”
+		'''
+}
+
+FogueiraNordica: {
+	DisplayName: Fogueira Nórdica
+	Tooltip:
+		'''
+		Pode ser colocada. Em até 25 blocos, regenera mais 2 HP por segundo e acelera a regeneração de mana em 10%.
+		“Ao redor dessas chamas, até os inimigos compartilhavam histórias.”
+		'''
+}
+
+MapaDoExplorador: {
+	DisplayName: Mapa do Explorador
+	Tooltip:
+		'''
+		Consumível. Revela até 100 blocos ao redor do jogador no minimapa.
+		“Nem todos os caminhos esquecidos estão verdadeiramente perdidos.”
+		'''
+}
+
+RunaDaProtecao: {
+	DisplayName: Runa da Proteção
+	Tooltip: Aumenta a defesa enquanto equipada
+}
+
+PedraDeVigia: {
+	DisplayName: Pedra de Vigia
+	Tooltip: Cria um círculo temporário de proteção no local em que for usada
+}
+
+HidromelEnvelhecido: {
+	DisplayName: Hidromel Envelhecido
+	Tooltip: Regenera vida e mana 30% mais rápido que o hidromel comum com os valores padrão
+}
+
+MachadoDoLenhador: {
+	DisplayName: Machado do Lenhador
+	Tooltip:
+		'''
+		Tem 15% de chance de render madeira extra ao cortar árvores.
+		“Forjado para cortar as árvores que sobreviveram a mil invernos.”
+		'''
+}
+
+VaraNordica: {
+	DisplayName: Vara Nórdica
+	Tooltip:
+		'''
+		Concede mais 10 pontos de poder de pesca nas águas de Niflvar.
+		“Até os antigos guerreiros precisavam alimentar suas famílias.”
+		'''
+}
+
+BotasDoViajante: {
+	DisplayName: Botas do Viajante
+	Tooltip: Aumenta a velocidade de movimento enquanto equipada
+}
+
+CapaDoNorte: {
+	DisplayName: Capa do Norte
+	// Tooltip: ""
+}
+
+BussolaDosReinos: {
+	DisplayName: Bússola dos Reinos
+	Tooltip:
+		'''
+		Segure ou equipe para acompanhar a direção do seu portal, da neve próxima ou de ruínas em Niflvar.
+		“Sua agulha não segue o norte, mas a energia de Yggdrasil.”
+		'''
+}
+
+PocaoDaResistencia: {
+	DisplayName: Poção da Resistência
+	Tooltip:
+		'''
+		Concede +4 de defesa por 5 minutos.
+		“Que sua pele seja tão resistente quanto as muralhas de Asgard.”
+		'''
+}
+
+MedalhaoDaSorte: {
+	DisplayName: Medalhão da Sorte
+	Tooltip: Melhora ligeiramente a sorte, inclusive nas rolagens de saque que a consideram
+}
+
+PocaoDaInvisibilidade: {
+	DisplayName: Poção da Invisibilidade
+	Tooltip: Concede invisibilidade por 30 segundos com os valores padrão
+}
+
+PeixeDourado: {
+	DisplayName: Peixe Dourado
+	Tooltip: Um peixe raro e valioso. Pode ser pescado em água doce
+}
+
+MachadoRunico: {
+	DisplayName: Machado Rúnico
+	// Tooltip: ""
+}
+
+MarteloAncestral: {
+	DisplayName: Martelo Ancestral
+	// Tooltip: ""
+}
+
+LancaDoNorte: {
+	DisplayName: Lança do Norte
+	// Tooltip: ""
+}
+
+ArcoRunico: {
+	DisplayName: Arco Rúnico
+	// Tooltip: ""
+}
+
+PicaretaRunica: {
+	DisplayName: Picareta Rúnica
+	Tooltip:
+		'''
+		Minera 10% mais rápido em Niflvar.
+		“As pedras revelam seus segredos àqueles que conhecem suas runas.”
+		'''
+}
+
+GrimorioAncestral: {
+	DisplayName: Grimório Ancestral
+	// Tooltip: ""
+}
+
+EscudoNordico: {
+	DisplayName: Escudo Nórdico
+	// Tooltip: ""
+}
+
+PocaoDaFuria: {
+	DisplayName: Poção da Fúria
+	Tooltip:
+		'''
+		Aumenta o dano geral em 10% por 5 minutos. Com Ira, prevalece o maior bônus.
+		“A fúria de um guerreiro pode ser mais perigosa que sua própria lâmina.”
+		'''
+}
+
+PergaminhoDeIdentificacao: {
+	DisplayName: Pergaminho de Identificação
+	Tooltip: Consome uma Relíquia Selada e revela os materiais guardados nela
+}
+
+KitDeReparoRunico: {
+	DisplayName: Kit de Reparo Rúnico
+	Tooltip: Repara o primeiro equipamento rúnico desgastado da loja encontrado no inventário
+}
+
+AmuletoDoGuardiao: {
+	DisplayName: Amuleto do Guardião
+	Tooltip:
+		'''
+		Concede +20 de vida máxima. Abaixo de 25% da vida, reduz em 10% o dano recebido.
+		“Enquanto houver vida em seu coração, o guardião permanecerá ao seu lado.”
+		'''
+}
+
+PenaAncestral: {
+	DisplayName: Pena Ancestral
+	Tooltip: Melhora o salto e a velocidade de movimento enquanto equipada
+}
+
+EstandarteNordico: {
+	DisplayName: Estandarte Nórdico
+	Tooltip:
+		'''
+		Pode ser colocado. Concede +5% de dano e +2 de defesa em até 35 blocos.
+		“Enquanto nosso estandarte permanecer de pé, nossa história não terminará.”
+		'''
+}
+
+RunaDeFenrir: {
+	DisplayName: Runa de Fenrir
+	Tooltip: Aumenta o dano corpo a corpo enquanto equipada
+}
+
+ArmaduraDoGuardiao: {
+	DisplayName: Armadura do Guardião
+	Tooltip: Abra com o botão direito para obter capacete, peitoral e calças de Âmbar Nórdico
+}
+
+CristalAncestral: {
+	DisplayName: Cristal Ancestral
+	// Tooltip: ""
+}
+
+ChaveDosReinos: {
+	DisplayName: Chave dos Reinos
+	Tooltip: Abre uma passagem para a Arena Rúnica. Use de novo para retornar
+}
+
+EssenciaDivina: {
+	DisplayName: Essência Divina
+	// Tooltip: ""
+}
+
+PocaoDaImortalidade: {
+	DisplayName: Poção da Imortalidade
+	// Tooltip: ""
+}
+
+ColarDeYggdrasil: {
+	DisplayName: Colar de Yggdrasil
+	Tooltip: Aumenta a vida máxima enquanto equipado
+}
+
+RunaDosNoveReinos: {
+	DisplayName: Runa dos Nove Reinos
+	Tooltip: Aumenta todo o dano enquanto equipada
+}
+
+BauAncestral: {
+	DisplayName: Baú Ancestral
+	Tooltip: Abra com o botão direito para receber materiais ancestrais aleatórios
+}
+
+CoroaDosNoveReinos: {
+	DisplayName: Coroa dos Nove Reinos
+	Tooltip: Aumenta todo o dano enquanto equipada
+}
+
+LagrimaDeYggdrasil: {
+	DisplayName: Lágrima de Yggdrasil
+	// Tooltip: ""
+}
+
+MedalhaoDaEternidade: {
+	DisplayName: Medalhão da Eternidade
+	Tooltip: Aumenta a vida máxima enquanto equipado
+}
+
+RunaDoDestino: {
+	DisplayName: Runa do Destino
+	Tooltip: Aumenta a chance de acerto crítico enquanto equipada
+}
+
+CapaOriginalDeEirik: {
+	DisplayName: Capa Original de Eirik
+	// Tooltip: ""
+}
+
+ReliquiaDoPaiDeTodos: {
+	DisplayName: Relíquia do Pai de Todos
+	// Tooltip: ""
+}
+
+FragmentoRunico: {
+	DisplayName: Fragmento Rúnico
+	// Tooltip: ""
+}
+
+CoracaoDeFenrir: {
+	DisplayName: Coração de Fenrir
+	// Tooltip: ""
+}
+
+ChaveAncestral: {
+	DisplayName: Chave Ancestral
+	// Tooltip: ""
+}
+
+AmuletoDoViajante: {
+	DisplayName: Amuleto do Viajante
+	Tooltip: Aumenta a vida máxima enquanto equipado
+}
+
+ReliquiaSelada: {
+	DisplayName: Relíquia Selada
+	// Tooltip: ""
+}
+
+ExpandedRunicBag: {
+	DisplayName: Bolsa Expandida
+	Tooltip:
+		'''
+		Clique com o botão direito no inventário para abrir 10 compartimentos salvos com seu personagem.
+		“Seu interior desafia as leis dos mundos conhecidos.”
+		'''
+}
+
+NordicBlueprint: {
+	DisplayName: Projeto Nórdico
+	Tooltip:
+		'''
+		Aprenda, uma vez por personagem, receitas avançadas da Forja Rúnica.
+		“O conhecimento é a única arma que o tempo não consegue destruir.”
+		'''
+}
+
+OdinsFeather: {
+	DisplayName: Pena de Odin
+	Tooltip:
+		'''
+		Aumenta em 15% a velocidade, melhora a altura do salto, anula dano de queda e permite um salto extra.
+		“Uma pena deixada por um dos corvos que observavam os Nove Reinos.”
+		'''
+}
+
+ChifreDeNiflheim: {
+	DisplayName: Chifre de Niflheim
+	Tooltip: Inicia a Noite do Fimbulwinter na superfície, à noite, após aceitar O Inverno Eterno.
+}
+
+PresasDeFenrir: {
+	DisplayName: Presas de Fenrir
+	Tooltip: Material para forjar a Corrente de Gleipnir.
+}
+
+SeloDoInverno: {
+	DisplayName: Selo do Inverno
+	Tooltip: Moeda usada na categoria Artefatos de Niflheim de Eirik.
+}
+
+LaminaDoInverno: {
+	DisplayName: Lâmina do Inverno
+	Tooltip: Seus golpes causam queimadura de gelo.
+}
+
+CajadoDeNiflheim: {
+	DisplayName: Cajado de Niflheim
+	Tooltip: Dispara um estilhaço de gelo que atravessa inimigos.
+}
+
+ArcoDaNevasca: {
+	DisplayName: Arco da Nevasca
+	Tooltip: Transforma flechas de madeira em flechas congelantes.
+}
+
+CoracaoCongelado: {
+	DisplayName: Coração Congelado
+	Tooltip: Retarda a perda de temperatura durante a invasão.
+}
+
+ElmoDoInverno: {
+	DisplayName: Elmo do Inverno
+	Tooltip: Parte da Armadura do Inverno.
+}
+
+PeitoralDoInverno: {
+	DisplayName: Peitoral do Inverno
+	Tooltip: Parte da Armadura do Inverno.
+}
+
+GrevasDoInverno: {
+	DisplayName: Grevas do Inverno
+	Tooltip: Parte da Armadura do Inverno.
+}
+
+FilhoteDeNiflheim: {
+	DisplayName: Filhote de Niflheim
+	Tooltip: Invoca um pequeno lobo espectral de estimação.
+}
+
+PresaDoRagnarok: {
+	DisplayName: Presa do Ragnarök
+	Tooltip: Cada golpe lança um corte de gelo.
+}
+
+GarrasDeGleipnir: {
+	DisplayName: Garras de Gleipnir
+	Tooltip: Alterna cortes curvos que congelam os alvos.
+}
+
+UivoDoFimbulwinter: {
+	DisplayName: Uivo do Fimbulwinter
+	Tooltip: Lança três ondas glaciais em leque.
+}
+
+ArcoDoDevorador: {
+	DisplayName: Arco do Devorador
+	Tooltip: Transforma flechas de madeira em flechas de gelo.
+}
+
+CajadoDaMatilha: {
+	DisplayName: Cajado da Matilha
+	Tooltip: Invoca um lobo espectral para atacar seus inimigos.
+}
+
+CorrenteDeGleipnir: {
+}
+
+AlmaDaFeraPrimordial: {
+	DisplayName: Alma da Fera Primordial
+	Tooltip: Material para refazer a Corrente de Gleipnir.
+}
+
+FilhoteDeFenrir: {
+	DisplayName: Filhote de Fenrir
+	Tooltip: Invoca um pequeno Fenrir de estimação.
+}
+
+TrofeuDeFenrir: {
+	DisplayName: Troféu de Fenrir
+	Tooltip: Pode ser pendurado na parede.
 }

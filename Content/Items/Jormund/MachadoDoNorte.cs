@@ -1,0 +1,2 @@
+using Terraria; using Terraria.ID; using Terraria.ModLoader;
+namespace EcosDoAbismo.Content.Items.Jormund { public class MachadoDoNorte:ModItem { public override void SetStaticDefaults()=>Item.ResearchUnlockCount=1; public override void SetDefaults(){Item.width=Item.height=40;Item.damage=42;Item.DamageType=DamageClass.Melee;Item.knockBack=7;Item.useTime=Item.useAnimation=28;Item.useStyle=ItemUseStyleID.Swing;Item.autoReuse=true;Item.axe=15;Item.rare=ItemRarityID.LightPurple;Item.value=Item.sellPrice(gold:2);} } }

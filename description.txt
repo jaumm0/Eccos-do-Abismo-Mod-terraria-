@@ -1,0 +1,5 @@
+Uma expansao para Terraria que mergulha nas profundezas do mundo. Depois de derrotar o Wall of Flesh, uma rachadura aparece no ceu e uma energia antiga desperta nas profundezas: o Abismo.
+
+Explore as Ruinas Perdidas, enfrente o Guardiao Esquecido, colete Fragmentos do Vazio, equipe novas armas e acessorios e converse com o Arqueologo para descobrir o que a civilizacao perdida deixou para tras.
+
+Milestone 1: bioma do Abismo, 3 inimigos exclusivos, chefe Guardiao Esquecido, 6 armas (melee/ranged/magic/summon), 3 acessorios, NPC Arqueologo, evento Noite do Vazio (basico) e Santuario Esquecido gerado no mundo.

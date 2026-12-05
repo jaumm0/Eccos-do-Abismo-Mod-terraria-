@@ -1,0 +1,2 @@
+using Terraria; using Terraria.ModLoader;
+namespace EcosDoAbismo.Content.Projectiles.Jormund { public abstract class JormundProjectile:ModProjectile { protected int Age=>(int)Projectile.ai[0]; protected bool Tick(){int b=(int)Projectile.ai[1];if(b<0||b>=Main.maxNPCs||!Main.npc[b].active||Main.npc[b].type!=ModContent.NPCType<NPCs.Bosses.Jormund>()){Projectile.Kill();return false;}Projectile.ai[0]++;return true;} public override bool? CanDamage()=>Age>5?null:false; } }

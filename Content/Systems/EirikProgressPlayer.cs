@@ -39,7 +39,7 @@ namespace EcosDoAbismo.Content.Systems
 			1 => Count("FragmentoRunico", FragmentCount) >= FragmentCount,
 			2 => visitedNiflvar && Count(ModContent.ItemType<MadeiraNordica>(), WoodCount) >= WoodCount,
 			3 => madeForge && craftedBars >= BarCount,
-			4 => DownedBossSystem.downedFenrir && Count("CoracaoDeFenrir", 1) > 0,
+			4 => FimbulwinterSystem.Completed && Count("CoracaoDeFenrir", 1) > 0,
 			5 => Main.hardMode && Count(ModContent.ItemType<PortalDeNiflvar>(), 1) > 0 && Count("ChaveAncestral", KeyCount) >= KeyCount,
 			6 => DownedBossSystem.downedOdin,
 			_ => false
@@ -53,7 +53,7 @@ namespace EcosDoAbismo.Content.Systems
 				2 => Text("Objective2", Text(visitedNiflvar ? "Yes" : "No"),
 					Count(ModContent.ItemType<MadeiraNordica>(), WoodCount), WoodCount),
 				3 => Text("Objective3", Text(madeForge ? "Yes" : "No"), craftedBars, BarCount),
-				4 => Text("Objective4", Text(DownedBossSystem.downedFenrir ? "Yes" : "No"), Count("CoracaoDeFenrir", 1)),
+				4 => Text("Objective4", Text(FimbulwinterSystem.Completed ? "Yes" : "No"), Count("CoracaoDeFenrir", 1)),
 				5 => Text("Objective5", Text(Main.hardMode ? "Yes" : "No"),
 					Text(Count(ModContent.ItemType<PortalDeNiflvar>(), 1) > 0 ? "Yes" : "No"), Count("ChaveAncestral", KeyCount), KeyCount),
 				_ => Text("Objective6", Text(DownedBossSystem.downedOdin ? "Yes" : "No"))
@@ -144,7 +144,7 @@ namespace EcosDoAbismo.Content.Systems
 		public override bool CanBuyItem(NPC vendor, Item[] shopInventory, Item item) =>
 			vendor.ModNPC is not Eirik ||
 				(item.shopSpecialCurrency == Items.Fimbulwinter.NiflheimCurrency.CurrencyId
-					? FimbulwinterSystem.Completed
+					? FimbulwinterSystem.ArtifactsUnlocked
 					: item.ModItem is not EirikWare ware || (ware.Stock.Tier > 0 && Tier >= ware.Stock.Tier));
 
 		public override void SaveData(TagCompound tag) {
@@ -200,8 +200,6 @@ namespace EcosDoAbismo.Content.Systems
 		public override void ModifyNPCLoot(NPC npc, NPCLoot loot) {
 			if (npc.type is NPCID.BlueSlime or NPCID.GreenSlime or NPCID.Zombie or NPCID.DemonEye or NPCID.SnowFlinx)
 				loot.Add(ItemDropRule.Common(EirikWare.TypeOf("FragmentoRunico"), 3));
-			if (npc.type == ModContent.NPCType<Fenrir>())
-				loot.Add(ItemDropRule.Common(EirikWare.TypeOf("CoracaoDeFenrir")));
 			if (npc.type is NPCID.SnowFlinx or NPCID.ArmoredViking or NPCID.IceElemental)
 				loot.Add(ItemDropRule.Common(EirikWare.TypeOf("ReliquiaSelada"), 15));
 		}
@@ -209,17 +207,6 @@ namespace EcosDoAbismo.Content.Systems
 
 	public class EirikQuestRecipes : ModSystem
 	{
-		private bool lastFenrirDefeated;
-
-		public override void OnWorldLoad() => lastFenrirDefeated = false;
-
-		public override void PostUpdateWorld() {
-			bool defeated = DownedBossSystem.downedFenrir;
-			if (defeated && !lastFenrirDefeated && Main.netMode == NetmodeID.Server)
-				NetMessage.SendData(MessageID.WorldData);
-			lastFenrirDefeated = defeated;
-		}
-
 		public override void AddRecipes() {
 			var studiedRunes = new Condition(EirikProgressPlayer.TextPrefix + "Requirement2",
 				() => Main.LocalPlayer.GetModPlayer<EirikProgressPlayer>().Tier >= 2);

@@ -1,46 +1,64 @@
-{
-  "TravelerMeadBuff": {
-    "DisplayName": "Hidromel do Viajante",
-    "Description": "Aumenta a regeneração de vida e mana"
-  },
-  "AgedMeadBuff": {
-    "DisplayName": "Hidromel Envelhecido",
-    "Description": "Aumenta a regeneração de vida e mana"
-  },
-  "EirikWindBuff": {
-    "DisplayName": "Vento do Norte",
-    "Description": "Aumenta a velocidade e a aceleração."
-  },
-  "EirikResistanceBuff": {
-    "DisplayName": "Resistência Rúnica",
-    "Description": "Aumenta sua defesa"
-  },
-  "EirikFuryBuff": {
-    "DisplayName": "Fúria Rúnica",
-    "Description": "Aumenta seu dano"
-  },
-  "EirikEnduranceBuff": {
-    "DisplayName": "Proteção da Imortalidade",
-    "Description": "Reduz o dano recebido"
-  },
-  "EirikWardBuff": {
-    "DisplayName": "Proteção da Vigia",
-    "Description": "Aumenta a defesa perto da Pedra de Vigia"
-  },
-  "EirikBannerBuff": {
-    "DisplayName": "Estandarte Nórdico",
-    "Description": "Aumenta o dano e a defesa perto do estandarte."
-  },
-  "EirikCampfireBuff": {
-    "DisplayName": "Calor Nórdico",
-    "Description": "Aumenta a regeneração de vida e mana perto da fogueira."
-  },
-  "Hipotermia": {
-    "DisplayName": "Hipotermia",
-    "Description": "O frio reduz sua velocidade de movimento."
-  },
-  "FilhoteDoInvernoBuff": {
-    "DisplayName": "Filhote de Niflheim",
-    "Description": "Um pequeno lobo espectral acompanha você."
-  }
+TravelerMeadBuff: {
+	DisplayName: Hidromel do Viajante
+	Description: Aumenta a regeneração de vida e mana
+}
+
+AgedMeadBuff: {
+	DisplayName: Hidromel Envelhecido
+	Description: Aumenta a regeneração de vida e mana
+}
+
+EirikWindBuff: {
+	DisplayName: Vento do Norte
+	Description: Aumenta a velocidade e a aceleração.
+}
+
+EirikResistanceBuff: {
+	DisplayName: Resistência Rúnica
+	Description: Aumenta sua defesa
+}
+
+EirikFuryBuff: {
+	DisplayName: Fúria Rúnica
+	Description: Aumenta seu dano
+}
+
+EirikEnduranceBuff: {
+	DisplayName: Proteção da Imortalidade
+	Description: Reduz o dano recebido
+}
+
+EirikWardBuff: {
+	DisplayName: Proteção da Vigia
+	Description: Aumenta a defesa perto da Pedra de Vigia
+}
+
+EirikBannerBuff: {
+	DisplayName: Estandarte Nórdico
+	Description: Aumenta o dano e a defesa perto do estandarte.
+}
+
+EirikCampfireBuff: {
+	DisplayName: Calor Nórdico
+	Description: Aumenta a regeneração de vida e mana perto da fogueira.
+}
+
+Hipotermia: {
+	DisplayName: Hipotermia
+	Description: O frio reduz sua velocidade de movimento.
+}
+
+FilhoteDoInvernoBuff: {
+	DisplayName: Filhote de Niflheim
+	Description: Um pequeno lobo espectral acompanha você.
+}
+
+MatilhaDeFenrirBuff: {
+	DisplayName: Matilha de Fenrir
+	Description: Lobos espectrais lutam por você.
+}
+
+FilhoteDeFenrirBuff: {
+	DisplayName: Filhote de Fenrir
+	Description: O filhote acompanha você.
 }

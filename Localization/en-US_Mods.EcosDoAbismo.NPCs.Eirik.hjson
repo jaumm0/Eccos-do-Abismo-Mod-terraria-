@@ -9,9 +9,20 @@ Dialogue: {
 	Purpose: Time took my brothers, my kings, and my realm. But it has yet to take my purpose.
 	Night: Eight centuries of watching the stars, and I still wonder how many are the souls of old companions.
 	Hardmode: You have upset the balance of this world. I can feel the roots of Yggdrasil trembling beneath our feet.
-	AfterFenrir: For centuries I heard his howls in my nightmares. Tonight, for the first time, perhaps I can sleep.
+	AfterFenrir: You defeated the one destined to devour the gods. But make no mistake... perhaps the prophecy was not destroyed. Perhaps it merely chose a new protagonist.
 	Exile: I guarded the passages between the Nine Realms until I defied Odin to save a mortal people. He stripped me of my powers and condemned me to wander. He could never part me from this cloak.
 	Journey: Yggdrasil's roots are rotting, and ancient creatures are already stirring. When you find the way to Niflvar, seek out the realm's ores. You'll need good equipment to survive the cold.
 	FirstSeal: I broke the first seal. Odin intended to sacrifice thousands of mortals to preserve the Nine Realms. I stopped the ritual. I saved those lives, but that was how the corruption began.
 	AfterOdin: I spent centuries seeking someone who could save the world I doomed by trying to protect it. You did what I could no longer do.
+}
+
+TownNPCMood: {
+	Content: Estou contente.
+	NoHome: Odeio não ter uma casa.
+	FarFromHome: Estou muito longe de casa.
+	LoveSpace: Eu adoro este lugar, tem tanto espaço.
+	DislikeCrowded: Não gosto deste lugar, está muito cheio.
+	HateCrowded: Odeio este lugar, está muito cheio.
+	LikeNPC_Princess: Eu gosto de {NPCName}.
+	Princess_LovesNPC: Eu gosto de {NPCName}.
 }

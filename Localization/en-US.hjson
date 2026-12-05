@@ -1,0 +1,1933 @@
+Mods: {
+	EcosDoAbismo: {
+		Bestiary: {
+			OdinPaiDeTodos: The All-Father. He gave an eye to Mímir's well for wisdom and hung from the world tree for nine nights to learn the runes. Huginn and Muninn fly the nine worlds for him; Gungnir never misses. On the bridge under the aurora, he waits for whoever dares to offer Mímir's eye.
+			GiganteNordico: The Guardian of Eternal Ice. He slept under the glacier since before the first kings of the north; his axe was forged in the heart of a winter that never ended. When the horn echoes over the snow, he wakes to claim the price of the cold.
+			DragaoRubro: The Jade Dragon's twin, born of the fire the other puts out. Where his brother dives, he rises; where his brother turns, he turns back. They only fall together.
+			Jormund: An ancient Nordic warrior frozen by time. When his fury awakens, winter calls for blood.
+			GuardiaoCelestial: A six-armed sentinel watching over the heavens. When its armour breaks, the light of its celestial form floods the battlefield.
+			Hrodvitnir: A spectral jailer sealed beneath Niflvar's snow. His axe holds the names of those who tried to escape the winter.
+			LichArcano: A sorcerer-king who traded his flesh for a blue flame that never dies. The crown still weighs on a skull that refuses to forget its own name.
+			DragaoDeJade: A serpent-dragon that swims through the sky like a river of jade. They say every scale holds a storm, and the pearl it chases is the only thing that brings it down.
+		}
+
+		CelestialUI: {
+			Phase1: Phase 1 · Original Form
+			Phase2: Phase 2 · Celestial Form
+		}
+
+		ArmorSetBonuses: {
+			Rubi:
+				'''
+				Ember Fury: melee hits set enemies ablaze
+				Below half life: +15% melee damage and +10% melee speed
+				'''
+			Glacial:
+				'''
+				Glacial Heart: 15% reduced mana cost
+				Magic attacks frostburn enemies
+				'''
+			Esmeralda:
+				'''
+				Forest Spirits: +1 minion and +1 sentry
+				Minions, sentries and whips poison enemies
+				'''
+			Runico:
+				'''
+				Runic Echo: +15% runic damage
+				Every runic explosion leaves a smaller echo that explodes again
+				'''
+			NevoaRubra: Taking damage grants Protective Mist for 4 seconds: +10% damage reduction and +20% movement speed. Cooldown: 20 seconds.
+			Frostbite: +2 defense and, in the snow, +10% movement speed.
+			AmbarNordico: The warmth of amber shields the wearer: +3 defense, immunity to chilled and, in the snow, +15% movement speed.
+		}
+
+		DamageClasses.DanoRunico.DisplayName: runic damage
+
+		Items: {
+			RunaDeBifrost: {
+				DisplayName: Bifröst Rune
+				Tooltip:
+					'''
+					Opens the bridge to the Runic Arena, where Odin waits
+					Use again in the arena to return
+					Not consumed
+					'''
+			}
+
+			OlhoDeMimir: {
+				DisplayName: Mímir's Eye
+				Tooltip:
+					'''
+					Offered in the Runic Arena, it calls Odin, the All-Father
+					Only after defeating Golem
+					'''
+			}
+
+			Gungnir: {
+				DisplayName: Gungnir
+				Tooltip:
+					'''
+					Odin's spear: it never misses
+					Thrown, it pierces enemies and drops ice shards on them
+					'''
+			}
+
+			CajadoDosCorvos: {
+				DisplayName: Staff of the Ravens
+				Tooltip:
+					'''
+					Summons Huginn and Muninn, Odin's ravens
+					They dive at enemies for you
+					'''
+			}
+
+			ChifreDoGigante: {
+				DisplayName: Giant's Horn
+				Tooltip:
+					'''
+					Blow it to call the Nordic Giant
+					Not consumed
+					'''
+			}
+
+			MachadoDoGeloEterno: {
+				DisplayName: Eternal Ice Axe
+				Tooltip:
+					'''
+					Every swing releases a crescent of ice that pierces enemies
+					Inflicts frostburn
+					'''
+			}
+
+			CoracaoGlacial: {
+				DisplayName: Glacial Heart
+				Tooltip:
+					'''
+					Immune to chill, freezing and frostburn
+					Getting hit releases ice shards around you
+					'''
+			}
+
+			EspadaFlamejante: {
+				DisplayName: Blazing Sword
+				Tooltip:
+					'''
+					Shoots a crescent slash of fire
+					Sets enemies ablaze
+					'''
+			}
+
+			EspadaCongelante: {
+				DisplayName: Freezing Sword
+				Tooltip:
+					'''
+					Shoots a crescent slash of ice
+					Frostburns enemies
+					'''
+			}
+
+			EspadaSilvestre: {
+				DisplayName: Sylvan Sword
+				Tooltip:
+					'''
+					Shoots a crescent slash of leaves
+					Poisons enemies
+					'''
+			}
+
+			ArcoFlamejante: {
+				DisplayName: Blazing Bow
+				Tooltip: Every arrow becomes a fire arrow
+			}
+
+			ArcoCongelante: {
+				DisplayName: Freezing Bow
+				Tooltip: Every arrow becomes an ice arrow
+			}
+
+			ArcoSilvestre: {
+				DisplayName: Sylvan Bow
+				Tooltip: Every arrow becomes a homing nature arrow
+			}
+
+			CajadoFlamejante: {
+				DisplayName: Blazing Staff
+				Tooltip: Casts a spiralling fireball that explodes
+			}
+
+			CajadoCongelante: {
+				DisplayName: Freezing Staff
+				Tooltip: Casts a piercing ice spear
+			}
+
+			CajadoSilvestre: {
+				DisplayName: Sylvan Staff
+				Tooltip: Casts a homing orb of vines
+			}
+
+			EscudoFlamejante: {
+				DisplayName: Blazing Shield
+				Tooltip:
+					'''
+					Grants immunity to burning and knockback
+					Attackers take some damage back
+					Getting hit releases a burst of flame
+					'''
+			}
+
+			EscudoCongelante: {
+				DisplayName: Freezing Shield
+				Tooltip:
+					'''
+					Grants immunity to chill, freezing and knockback
+					5% reduced damage taken
+					Getting hit raises an exploding ice crystal
+					'''
+			}
+
+			EscudoSilvestre: {
+				DisplayName: Sylvan Shield
+				Tooltip:
+					'''
+					Grants immunity to poison and knockback
+					Increased life regeneration
+					Getting hit raises an exploding leaf crystal
+					'''
+			}
+
+			AnelFlamejante: {
+				DisplayName: Blazing Ring
+				Tooltip:
+					'''
+					8% increased melee damage
+					5% increased melee speed
+					'''
+			}
+
+			AnelCongelante: {
+				DisplayName: Freezing Ring
+				Tooltip:
+					'''
+					8% increased magic damage
+					Increases maximum mana by 20
+					'''
+			}
+
+			AnelSilvestre: {
+				DisplayName: Sylvan Ring
+				Tooltip:
+					'''
+					Increases your max number of minions by 1
+					5% increased summon damage
+					'''
+			}
+
+			ColarFlamejante: {
+				DisplayName: Blazing Necklace
+				Tooltip:
+					'''
+					5% increased critical strike chance
+					6% increased ranged damage
+					'''
+			}
+
+			ColarCongelante: {
+				DisplayName: Freezing Necklace
+				Tooltip:
+					'''
+					Increased mana regeneration
+					6% reduced mana cost
+					'''
+			}
+
+			ColarSilvestre: {
+				DisplayName: Sylvan Necklace
+				Tooltip:
+					'''
+					8% increased summon damage
+					Increases your max number of sentries by 1
+					'''
+			}
+
+			BotasFlamejantes: {
+				DisplayName: Blazing Boots
+				Tooltip:
+					'''
+					Fast running
+					Walk on hot blocks and resist lava longer
+					'''
+			}
+
+			BotasCongelantes: {
+				DisplayName: Freezing Boots
+				Tooltip:
+					'''
+					Fast running
+					No slipping on ice and immunity to chill
+					'''
+			}
+
+			BotasSilvestres: {
+				DisplayName: Sylvan Boots
+				Tooltip:
+					'''
+					Fast running
+					Higher jumps and no fall damage
+					'''
+			}
+
+			PocaoFlamejante: {
+				DisplayName: Blazing Potion
+				Tooltip: 10% increased melee damage and speed
+			}
+
+			PocaoCongelante: {
+				DisplayName: Freezing Potion
+				Tooltip: 10% increased magic damage and 10% reduced mana cost
+			}
+
+			PocaoSilvestre: {
+				DisplayName: Sylvan Potion
+				Tooltip: +1 minion and life regeneration
+			}
+
+			PrataGlacial: {
+				DisplayName: Glacial Silver
+				Tooltip:
+					'''
+					Tier 5 ore · snow caverns and Niflvar
+					Only appears and can be mined after defeating the Arcane Lich
+					A cold metal that never warms
+					'''
+			}
+
+			RubiDeBrasa: {
+				DisplayName: Ember Ruby
+				Tooltip:
+					'''
+					Tier 5 ore · just above the Underworld and in Niflvar
+					Only appears and can be mined after defeating the Arcane Lich
+					Still warm, even in the ice of Niflvar
+					'''
+			}
+
+			AmetistaRunica: {
+				DisplayName: Runic Amethyst
+				Tooltip:
+					'''
+					Tier 5 ore · deep caverns and Niflvar
+					Only appears and can be mined after defeating the Arcane Lich
+					Ancient runes pulse inside the crystal
+					'''
+			}
+
+			BarraDeEstanhoNordico: {
+				DisplayName: Nordic Tin Bar
+				Tooltip: Tier 1 bar · smelted at the Nordic Forge
+			}
+
+			BarraDeMagnetita: {
+				DisplayName: Magnetite Bar
+				Tooltip: Tier 1 bar · smelted at the Nordic Forge
+			}
+
+			BarraDeAmbarNordico: {
+				DisplayName: Nordic Amber Bar
+				Tooltip: Tier 2 bar · smelted at the Nordic Forge
+			}
+
+			BarraDeFrostbite: {
+				DisplayName: Frostbite Bar
+				Tooltip: Tier 2 bar · smelted at the Nordic Forge
+			}
+
+			BarraDeMangnitaAzul: {
+				DisplayName: Blue Mangnite Bar
+				Tooltip: Tier 3 bar · smelted at the Runic Forge
+			}
+
+			BarraAzulBrilhante: {
+				DisplayName: Bright Blue Bar
+				Tooltip: Tier 4 bar · smelted at the Runic Forge
+			}
+
+			BarraRosaFluorescente: {
+				DisplayName: Fluorescent Pink Bar
+				Tooltip: Tier 6 bar · smelted at Odin's Forge
+			}
+
+			ForjaNordica: {
+				DisplayName: Nordic Forge
+				Tooltip:
+					'''
+					Smelts tier 1 and 2 Nordic ores
+					A regular furnace cannot smelt them
+					'''
+			}
+
+			ForjaRunica: {
+				DisplayName: Runic Forge
+				Tooltip:
+					'''
+					Smelts Nordic ores up to tier 4
+					Also works as a Nordic Forge
+					'''
+			}
+
+			ForjaGlacial: {
+				DisplayName: Glacial Forge
+				Tooltip:
+					'''
+					Smelts Nordic ores up to tier 5
+					Also works as the previous forges
+					'''
+			}
+
+			ForjaDeOdin: {
+				DisplayName: Odin's Forge
+				Tooltip:
+					'''
+					The Allfather's forge: smelts every Nordic ore
+					Also works as the previous forges
+					'''
+			}
+
+			BarraDePrataGlacial: {
+				DisplayName: Glacial Silver Bar
+				Tooltip: Tier 5 bar · smelted at the Glacial Forge
+			}
+
+			BarraDeRubiDeBrasa: {
+				DisplayName: Ember Ruby Bar
+				Tooltip: Tier 5 bar · smelted at the Glacial Forge
+			}
+
+			BarraDeAmetistaRunica: {
+				DisplayName: Runic Amethyst Bar
+				Tooltip: Tier 5 bar · smelted at the Glacial Forge
+			}
+
+			BarraDeEsmeraldaNordica: {
+				DisplayName: Nordic Emerald Bar
+				Tooltip: Tier 5 bar · smelted at the Glacial Forge
+			}
+
+			ElmoDeRubi: {
+				DisplayName: Ruby Helm
+				Tooltip: 8% increased melee damage
+			}
+
+			PeitoralDeRubi: {
+				DisplayName: Ruby Breastplate
+				Tooltip:
+					'''
+					8% increased melee speed
+					4% reduced damage taken
+					'''
+			}
+
+			GrevasDeRubi: {
+				DisplayName: Ruby Greaves
+				Tooltip:
+					'''
+					6% increased melee critical strike chance
+					6% increased movement speed
+					'''
+			}
+
+			DiademaGlacial: {
+				DisplayName: Glacial Diadem
+				Tooltip:
+					'''
+					10% increased magic damage
+					Increases maximum mana by 60
+					'''
+			}
+
+			VesteGlacial: {
+				DisplayName: Glacial Vestment
+				Tooltip:
+					'''
+					8% increased magic critical strike chance
+					Increased mana regeneration
+					'''
+			}
+
+			BotasGlaciais: {
+				DisplayName: Glacial Boots
+				Tooltip:
+					'''
+					8% increased magic damage
+					8% increased movement speed
+					'''
+			}
+
+			ElmoDeEsmeralda: {
+				DisplayName: Emerald Helm
+				Tooltip:
+					'''
+					Increases your max number of minions by 1
+					8% increased summon damage
+					'''
+			}
+
+			CouracaDeEsmeralda: {
+				DisplayName: Emerald Cuirass
+				Tooltip:
+					'''
+					Increases your max number of minions by 1
+					8% increased summon damage
+					'''
+			}
+
+			PerneirasDeEsmeralda: {
+				DisplayName: Emerald Leggings
+				Tooltip:
+					'''
+					12% increased whip speed
+					8% increased movement speed
+					'''
+			}
+
+			ElmoRunico: {
+				DisplayName: Runic Helm
+				Tooltip: 10% increased runic damage
+			}
+
+			PeitoralRunico: {
+				DisplayName: Runic Breastplate
+				Tooltip:
+					'''
+					8% increased runic critical strike chance
+					6% increased runic speed
+					'''
+			}
+
+			GrevasRunicas: {
+				DisplayName: Runic Greaves
+				Tooltip:
+					'''
+					8% increased runic damage
+					6% increased movement speed
+					'''
+			}
+
+			RunaRiscada: {
+				DisplayName: Scratched Rune
+				Tooltip: Throws a rune stone that explodes
+			}
+
+			TomoDeAmetista: {
+				DisplayName: Amethyst Tome
+				Tooltip:
+					'''
+					Carves a rune circle at the cursor
+					The circle explodes after a moment
+					'''
+			}
+
+			CapuzDoLich: {
+				DisplayName: Lich's Hood
+				Tooltip:
+					'''
+					8% increased magic damage
+					Increases maximum mana by 40
+					'''
+				SetBonus:
+					'''
+					Phylactery: once every 2 minutes, a lethal hit does not kill you
+					You come back with 30% life and full mana
+					'''
+			}
+
+			MantoDoLich: {
+				DisplayName: Lich's Robe
+				Tooltip:
+					'''
+					8% increased magic critical strike chance
+					10% reduced mana cost
+					'''
+			}
+
+			CalcasDoLich: {
+				DisplayName: Lich's Trousers
+				Tooltip:
+					'''
+					6% increased magic damage
+					8% increased movement speed
+					'''
+			}
+
+			CapaceteFrostbite: {
+				DisplayName: Frostbite Helmet
+				Tooltip: Forged from the eternal ice of the Nordic Biome
+			}
+
+			PeitoralFrostbite: {
+				DisplayName: Frostbite Breastplate
+				Tooltip: Frozen protection that endures the winter of Niflvar
+			}
+
+			CalcaFrostbite: {
+				DisplayName: Frostbite Greaves
+				Tooltip: Light as fresh snow
+			}
+
+			CapaceteAmbarNordico: {
+				DisplayName: Nordic Amber Helmet
+				Tooltip: Crown-helm forged with the resin of the guarded sun
+			}
+
+			PeitoralAmbarNordico: {
+				DisplayName: Nordic Amber Breastplate
+				Tooltip: Gilded cuirass holding the Nordic sun's warmth
+			}
+
+			CalcaAmbarNordico: {
+				DisplayName: Nordic Amber Greaves
+				Tooltip: Greaves cinched by the golden V
+			}
+
+			BotasAmbarNordico: {
+				DisplayName: Nordic Amber Boots
+				Tooltip:
+					'''
+					Your steps stay firm even in winter
+					+1 defense and +5% movement speed
+					'''
+			}
+
+			PicaretaFrostbite: {
+				DisplayName: Frostbite Pickaxe
+				Tooltip: Mines through eternal ice
+			}
+
+			SeloDoJormund: {
+				DisplayName: Jörmund's Seal
+				Tooltip:
+					'''
+					Summons Jörmund, the Giant of the North
+					Not consumed
+					'''
+			}
+
+			MachadoDoNorte: {
+				DisplayName: Axe of the North
+				Tooltip: The cold still lives in this blade
+			}
+
+			SacoDoJormund: {
+				DisplayName: Treasure Bag (Jörmund)
+				Tooltip: Right click to open
+			}
+
+			SeloDoGuardiaoCelestial: {
+				DisplayName: Celestial Guardian's Seal
+				Tooltip:
+					'''
+					Summons the Celestial Guardian
+					Can be used in any biome at any time
+					Not consumed
+					'''
+			}
+
+			NucleoCelestial: {
+				DisplayName: Celestial Core
+				Tooltip: Increases defense by 4, damage by 8%, and movement speed by 8%
+			}
+
+			TesouroCelestial: {
+				DisplayName: Treasure Bag (Celestial Guardian)
+				Tooltip: Right click to open
+			}
+
+			SeloDoCarcereiro: {
+				DisplayName: Jailer Seal
+				Tooltip:
+					'''
+					Summons Hróðvitnir, the Frost Jailer
+					Use in the snow biome or Niflvar; can be fought before Hardmode
+					Not consumed on use
+					'''
+			}
+
+			QuebraGeada: {
+				DisplayName: Frostbreaker
+				Tooltip: Fires a runic shard that pierces two enemies and inflicts Frostburn
+			}
+
+			CoracaoDaGeada: {
+				DisplayName: Frost Heart
+				Tooltip: Grants immunity to Chilled, Frozen and Frostburn
+			}
+
+			SacoDoCarcereiro: {
+				DisplayName: Treasure Bag (Hróðvitnir)
+				Tooltip: Right click to open
+			}
+
+			FilacterioArcano: {
+				DisplayName: Arcane Phylactery
+				Tooltip:
+					'''
+					Summons the Arcane Lich
+					Not consumable
+					'''
+			}
+
+			PerolaDoDragao: {
+				DisplayName: Dragon Pearl
+				Tooltip:
+					'''
+					Summons the Jade Dragon
+					Not consumable
+					'''
+			}
+
+			ElmoDaNevoaRubra: {
+				DisplayName: Crimson Mist Helm
+				Tooltip:
+					'''
+					Increases maximum mana by 40
+					Increases magic critical strike chance by 6%
+					'''
+			}
+
+			PeitoralDaNevoaRubra: {
+				DisplayName: Crimson Mist Breastplate
+				Tooltip:
+					'''
+					Increases magic damage by 12%
+					Reduces mana cost by 8%
+					'''
+			}
+
+			GrevasDaNevoaRubra: {
+				DisplayName: Crimson Mist Greaves
+				Tooltip: Increases movement speed by 10%
+			}
+
+			LampiaoDaSaude: {
+				DisplayName: Lantern of Health
+				Tooltip:
+					'''
+					Raise it to release an aura of healing light around you
+					Allies inside the aura recover 5 life per second for 10 seconds
+					'''
+			}
+
+			LanternaDoTormento: {
+				DisplayName: Torment Lantern
+				Tooltip:
+					'''
+					Hold to open a portal and release a spectral wave with increasing frequency
+					The wave sets enemies ablaze with blue torment flames
+					Continuously consumes mana while channeling
+					'''
+			}
+
+			FragmentoDoVazio: {
+				DisplayName: Void Fragment
+				Tooltip: It pulses with an energy that should not exist.
+			}
+
+			FragmentoDaOrigem: {
+				DisplayName: Fragment of the Origin
+				Tooltip: It is still alive.
+			}
+
+			PedraAbissal: {
+				DisplayName: Abyssal Stone
+				Tooltip: ""
+			}
+
+			VidroVivo: {
+				DisplayName: Living Glass
+				Tooltip: ""
+			}
+
+			PunhalDeVidro: {
+				DisplayName: Glass Dagger
+				Tooltip: Releases a shard of living glass with every swing
+			}
+
+			EspadaDoVazio: {
+				DisplayName: Void Blade
+				Tooltip: Releases a wave of void energy with every swing
+			}
+
+			MachadoAbissal: {
+				DisplayName: Abyssal Axe
+				Tooltip: "{{KEYINFO}} : throws the axe as a boomerang"
+			}
+
+			RifleDoVazio: {
+				DisplayName: Void Rifle
+				Tooltip: Condenses ordinary bullets into pure void
+			}
+
+			GrimorioDoVazio: {
+				DisplayName: Void Grimoire
+				Tooltip: Fires unstable void orbs that pierce enemies
+			}
+
+			CajadoDoGuardiao: {
+				DisplayName: Guardian Staff
+				Tooltip:
+					'''
+					Summons a miniature Forgotten Guardian to fight for you
+					{{KEYINFO}} : toggles between Guard and Aggressive modes
+					'''
+			}
+
+			CajadoDosEsquecidos: {
+				DisplayName: Forgotten Staff
+				Tooltip:
+					'''
+					Raises the dead the abyss forgot
+					Costs 10 life per summon · at most 2 standing
+					Right-click cycles: Dead ▸ Specter ▸ Champion
+					'''
+				SemVida: Not enough life to pay the price
+				Limite: The two already walking are enough
+			}
+
+			ArcoDoEclipse: {
+				DisplayName: Eclipse Bow
+				Tooltip: Arrows split into shards on impact
+			}
+
+			CajadoDoColapso: {
+				DisplayName: Collapse Staff
+				Tooltip:
+					'''
+					Fires a rune that collapses into a burst of void
+					The burst is telegraphed by a shrinking ring
+					'''
+			}
+
+			SacoDoGuardiao: {
+				DisplayName: Guardian Bag
+				Tooltip: "{{EXPERT}} • Always drops items"
+			}
+
+			SacoDoCorrompido: {
+				DisplayName: Corrupted Bag
+				Tooltip: "{{EXPERT}} • Always drops items"
+			}
+
+			SacoDaBencao: {
+				DisplayName: Blessing Bag
+				Tooltip: "{{EXPERT}} • Always drops items"
+			}
+
+			CoracaoDoVazio: {
+				DisplayName: Void Heart
+				Tooltip:
+					'''
+					10% increased movement speed
+					Slightly increased life regeneration
+					'''
+			}
+
+			OlhoAbissal: {
+				DisplayName: Abyssal Eye
+				Tooltip:
+					'''
+					Grants vision through walls
+					Reveals enemies and treasures
+					'''
+			}
+
+			NucleoInstavel: {
+				DisplayName: Unstable Core
+				Tooltip:
+					'''
+					15% increased damage
+					10 reduced defense
+					'''
+			}
+
+			SeloDoGuardiao: {
+				DisplayName: Guardian's Seal
+				Tooltip:
+					'''
+					Summons the Forgotten Guardian
+					The sentinels still answer the old call
+					'''
+			}
+
+			SininhoDoSilencio: {
+				DisplayName: Silence Chime
+				Tooltip:
+					'''
+					Tears the night — summons a Night of the Void
+					Night only • Single use
+					'''
+			}
+
+			SedaDoVazio: {
+				DisplayName: Void Silk
+				Tooltip: Woven by a body that never touched the ground.
+			}
+
+			ChamadoDaRainha: {
+				DisplayName: Queen's Call
+				Tooltip:
+					'''
+					Summons the Queen of the Void
+					The brood calls for their mother
+					'''
+			}
+
+			NucleoFundido: {
+				DisplayName: Molten Core
+				Tooltip:
+					'''
+					Awakens the Abyssal Colossus
+					Something colossal hears your pulse
+					'''
+			}
+
+			SacoDaRainha: {
+				DisplayName: Queen's Bag
+				Tooltip: "{{EXPERT}} • Always drops items"
+			}
+
+			SacoDoColosso: {
+				DisplayName: Colossus Bag
+				Tooltip: "{{EXPERT}} • Always drops items"
+			}
+
+			PoDaChegada: {
+				DisplayName: Arrival Dust
+				Tooltip: It lives. It listens. It will wrap the world — given time.
+			}
+
+			PedraDaChegada: {
+				DisplayName: Arrival Stone
+				Tooltip: The rock breathes, very slowly.
+			}
+
+			FuzilDaChegada: {
+				DisplayName: Arrival Rifle
+				Tooltip: The bullet only lights the dust — the dust does the killing
+			}
+
+			FoiceDaChegada: {
+				DisplayName: Arrival Scythe
+				Tooltip: Every swing releases a wave of living dust
+			}
+
+			SeloDaOrigem: {
+				DisplayName: Seal of the Origin
+				Tooltip:
+					'''
+					Summons the Origin — the end of every voice
+					All three sentinels must fall first
+					'''
+			}
+
+			FragmentoPsiquico: {
+				DisplayName: Psychic Fragment
+				Tooltip:
+					'''
+					Summons Zhyros, the Psychic Dragon
+					The Void listens — and answers with a name
+					'''
+			}
+
+			OferendaCelestial: {
+				DisplayName: Celestial Offering
+				Tooltip:
+					'''
+					Summons the Celestial Buddha
+					Serenity judges the merit of your faith
+					'''
+			}
+
+			FragmentoDaIluminacao: {
+				DisplayName: Fragment of Enlightenment
+				Tooltip: A sliver of the light that judges with serenity.
+			}
+
+			AlmaDoBudaCelestial: {
+				DisplayName: Soul of the Celestial Buddha
+				Tooltip: The flame of serenity did not go out with the fall.
+			}
+
+			AmuletoDaCompaixao: {
+				DisplayName: Amulet of Compassion
+				Tooltip:
+					'''
+					+2 life regeneration
+					8% damage reduction • +5% damage
+					'''
+			}
+
+			SacoDoBuda: {
+				DisplayName: Buddha's Bag
+				Tooltip: "{{EXPERT}} • Always drops items"
+			}
+
+			PedraCelestial: {
+				DisplayName: Celestial Stone
+				Tooltip: A fragment of the sanctuary floating above the world.
+			}
+
+			MinerioCelestial: {
+				DisplayName: Celestial Ore
+				Tooltip: Gold crystallized by the Buddha's serenity.
+			}
+
+			BlocoDaIluminacao: {
+				DisplayName: Block of Enlightenment
+				Tooltip: The mandala of awakening, carved in living gold.
+			}
+
+			PortalCelestial: {
+				DisplayName: Celestial Portal
+				Tooltip:
+					'''
+					Use to travel to the Celestial Garden
+					After the first use, a fixed portal grows near the spawn
+					'''
+			}
+
+			FendaDeRessonancia: {
+				DisplayName: Resonant Rift
+				Tooltip:
+					'''
+					Places a Rift on solid ground
+					{{RIGHTCLICK}} the Rift to cross into the Interlunio
+					'''
+			}
+
+			SacoDaOrigem: {
+				DisplayName: Origin Bag
+				Tooltip: "{{EXPERT}} • Always drops items"
+			}
+
+			EcoCapuz: {
+				DisplayName: Echo Hood
+				Tooltip: Silence, shaped like a head.
+			}
+
+			EcoPeitoral: {
+				DisplayName: Echo Chestplate
+				Tooltip: Inside, your strikes echo.
+			}
+
+			EcoPernas: {
+				DisplayName: Echo Greaves
+				Tooltip: Footsteps hang in the air a beat longer.
+			}
+
+			CoracaoDaOrigem: {
+				DisplayName: Heart of the Origin
+				Tooltip:
+					'''
+					+12% increased all damage
+					+40 maximum life • +2 life regeneration
+					'''
+			}
+
+			EssenciaDeLuz: {
+				DisplayName: Essence of Light
+				Tooltip: Light distilled until it fits in a hand.
+			}
+
+			LotoEterno: {
+				DisplayName: Eternal Lotus
+				Tooltip: It bloomed in the Buddha's light — and never wilted again.
+			}
+
+			CristalCelestial: {
+				DisplayName: Celestial Crystal
+				Tooltip: Celestial gold cut and polished into the bone of a weapon.
+			}
+
+			EstilhacoSolar: {
+				DisplayName: Solar Splinter
+				Tooltip: A splinter of the sun the Buddha once carried.
+			}
+
+			ChamaDaIluminacao: {
+				DisplayName: Flame of Enlightenment
+				Tooltip: A fire that burns without consuming.
+			}
+
+			SeloDoLoto: {
+				DisplayName: Lotus Seal
+				Tooltip: The spiritual mark the Buddha leaves on whoever he touches.
+			}
+
+			LaminaDaIluminacao: {
+				DisplayName: Blade of Enlightenment
+				Tooltip: Releases a piercing solar crescent with every swing
+			}
+
+			ArcoDosMilSois: {
+				DisplayName: Bow of a Thousand Suns
+				Tooltip: Solar-trail arrows that ignite what they strike
+			}
+
+			TridenteDoEquilibrio: {
+				DisplayName: Trident of Balance
+				Tooltip: Thrown as a boomerang — goes, pierces, and returns
+			}
+
+			CajadoDoLotoCelestial: {
+				DisplayName: Celestial Lotus Staff
+				Tooltip: Fires homing lotus orbs that bloom into petals
+			}
+
+			OrbeDaCompaxao: {
+				DisplayName: Orb of Compassion
+				Tooltip: Summons a Guardian of Compassion to fight for you
+			}
+
+			CoroaCelestial: {
+				DisplayName: Celestial Crown
+				Tooltip: The crown the Buddha left behind when he awoke.
+			}
+
+			MantoDaCompaxao: {
+				DisplayName: Mantle of Compassion
+				Tooltip: His compassion was never weakness.
+			}
+
+			GrevasCelestiais: {
+				DisplayName: Celestial Greaves
+				Tooltip: Footsteps that never quite touch the ground.
+			}
+
+			NucleoDaIluminacao: {
+				DisplayName: Core of Enlightenment
+				Tooltip:
+					'''
+					+8% damage • +8% critical chance
+					Illuminates the area around you
+					'''
+			}
+
+			SementeDoLoto: {
+				DisplayName: Lotus Seed
+				Tooltip:
+					'''
+					+4 life regeneration
+					+10 maximum life
+					'''
+			}
+
+			OlhoCelestial: {
+				DisplayName: Celestial Eye
+				Tooltip:
+					'''
+					+10% critical chance
+					-10% mana cost
+					'''
+			}
+
+			CoracaoDoBuda: {
+				DisplayName: Heart of the Buddha
+				Tooltip:
+					'''
+					+10% damage • +10% damage reduction
+					+3 life regeneration • faster mana regeneration
+					'''
+			}
+
+			CorrenteDeGleipnir: {
+				DisplayName: Chain of Gleipnir
+				Tooltip:
+					'''
+					Summons Fenrir, the Wolf of Ragnarok
+					The chain that bound the wolf snapped — remake it, and its breaker will come
+					'''
+			}
+
+			AlmaDoFenrir: {
+				DisplayName: Soul of Fenrir
+				Tooltip: The wolf's fury condensed into ice that never melts.
+			}
+
+			SacoDoFenrir: {
+				DisplayName: Fenrir's Bag
+				Tooltip: "{{EXPERT}} • Always drops items"
+			}
+
+			PresaDeFenrir: {
+				DisplayName: Fenrir's Fang
+				Tooltip: The fang's touch burns cold
+			}
+
+			PedraNordica: {
+				DisplayName: Nordic Stone
+				Tooltip: ""
+			}
+
+			GeloNordico: {
+				DisplayName: Nordic Ice
+				Tooltip: ""
+			}
+
+			NeveNordica: {
+				DisplayName: Nordic Snow
+				Tooltip: ""
+			}
+
+			MadeiraNordica: {
+				DisplayName: Nordic Wood
+				Tooltip: ""
+			}
+
+			BlocoMadeiraNordica: {
+				DisplayName: Nordic Wood Block
+				Tooltip: ""
+			}
+
+			TabuaMadeiraNordica: {
+				DisplayName: Nordic Wood Plank
+				Tooltip: ""
+			}
+
+			PlacaMadeiraNordica: {
+				DisplayName: Nordic Wood Plaque
+				Tooltip: ""
+			}
+
+			MadeiraYggdrasil: {
+				DisplayName: Yggdrasil Wood
+				Tooltip: ""
+			}
+
+			TroncoYggdrasil: {
+				DisplayName: Yggdrasil Log Block
+				Tooltip: ""
+			}
+
+			PedraNordicaComNeve: {
+				DisplayName: Snow-Capped Nordic Stone
+				Tooltip: ""
+			}
+
+			PedraNordicaEscura: {
+				DisplayName: Dark Nordic Stone
+				Tooltip: ""
+			}
+
+			PedraRunicaGeloLuminescente: {
+				DisplayName: Luminescent Runic Ice Stone
+				Tooltip: ""
+			}
+
+			RunaPedraAzulLuminosa: {
+				DisplayName: Luminous Blue Rune Stone
+				Tooltip: ""
+			}
+
+			RunaAncestralPedra: {
+				DisplayName: Ancestral Stone Rune
+				Tooltip: ""
+			}
+
+			BlocoRunicoAncestral: {
+				DisplayName: Ancestral Runic Stone Block
+				Tooltip: ""
+			}
+
+			TijolosNordicos: {
+				DisplayName: Nordic Bricks
+				Tooltip: ""
+			}
+
+			MadeiraViking: {
+				DisplayName: Viking Wood
+				Tooltip: ""
+			}
+
+			TabuasMadeira: {
+				DisplayName: Wooden Planks
+				Tooltip: ""
+			}
+
+			PilarNordicoPedraGelida: {
+				DisplayName: Nordic Frozen Stone Pillar
+				Tooltip: ""
+			}
+
+			PilarNordicoGelo: {
+				DisplayName: Nordic Ice Pillar
+				Tooltip: ""
+			}
+
+			PilarNordicoGeloAlto: {
+				DisplayName: Tall Nordic Ice Pillar
+				Tooltip: ""
+			}
+
+			PilarNordicoGeloGrande: {
+				DisplayName: Grand Nordic Ice Pillar
+				Tooltip: ""
+			}
+
+			PilarNordicoGeloRobusto: {
+				DisplayName: Sturdy Nordic Ice Pillar
+				Tooltip: ""
+			}
+
+			ParedePedraGelida: {
+				DisplayName: Frozen Stone Wall
+				Tooltip: ""
+			}
+
+			MinerioAzulBrilhante: {
+				DisplayName: Bright Blue Ore Block
+				Tooltip:
+					'''
+					Tier 4 ore · deep caverns
+					Only appears and can be mined after defeating Hrodvitnir
+					'''
+			}
+
+			MinerioRosaFluorescente: {
+				DisplayName: Fluorescent Pink Ore Block
+				Tooltip:
+					'''
+					Tier 6 ore · the depths
+					Only appears and can be mined after defeating Odin, the All-Father
+					'''
+			}
+
+			MinerioCriptonita: {
+				DisplayName: Nordic Emerald Ore
+				Tooltip:
+					'''
+					Tier 5 ore · jungle cavern mud and Niflvar
+					Only appears and can be mined after defeating the Arcane Lich
+					'''
+			}
+
+			EstanhoNordico: {
+				DisplayName: Nordic Tin Ore
+				Tooltip: Tier 1 ore · snow, near the surface
+			}
+
+			AmbarNordico: {
+				DisplayName: Nordic Amber Ore
+				Tooltip: Tier 2 ore · snow caverns
+			}
+
+			Frostbite: {
+				DisplayName: Frostbite Ore
+				Tooltip: Tier 2 ore · cavern ice
+			}
+
+			MangnitaAzul: {
+				DisplayName: Blue Magnita Ore
+				Tooltip:
+					'''
+					Tier 3 ore · caverns everywhere
+					A crystal that sings in blue when light touches it.
+					'''
+			}
+
+			Magnetita: {
+				DisplayName: Magnetite
+				Tooltip:
+					'''
+					Tier 1 ore · shallow underground, everywhere
+					A dark ferromagnetic stone that pulls on metal.
+					'''
+			}
+
+			PortalDeNiflvar: {
+				DisplayName: Niflvar Portal
+				Tooltip:
+					'''
+					{{ITEMUSE}} : opens a red portal on the ground beneath the cursor
+					{{ALTUSE}} : crosses the active portal to Niflvar
+					'''
+			}
+
+			CapaceteTesteStrip: {
+				DisplayName: Test Helmet (OFFICIAL)
+				Tooltip: Test item: Head texture as a 40x1120 vertical strip — 20 frames of 40x56 (official 1.4.4 format).
+			}
+
+			PeitoralTeste: {
+				DisplayName: Test Chestplate
+				Tooltip: Test item: Body composite 360x224, 36 frames of 40x56 (official 1.4.4 format).
+			}
+
+			PeitoralAzul: {
+				DisplayName: Peitoral Azul
+				Tooltip: ""
+			}
+
+			PeitoralCrepuscular: {
+				DisplayName: Peitoral Crepuscular
+				Tooltip: ""
+			}
+		}
+
+		NPCs: {
+			OdinPaiDeTodos.DisplayName: Odin, the All-Father
+			GiganteNordico.DisplayName: Nordic Giant
+			DragaoRubro.DisplayName: Crimson Dragon
+			DragaoRubroCorpo.DisplayName: Crimson Dragon
+			DragaoRubroPatas.DisplayName: Crimson Dragon
+			DragaoRubroCauda.DisplayName: Crimson Dragon
+			Jormund.DisplayName: Jörmund, the Giant of the North
+			EspiritoNordico.DisplayName: Nordic Spirit
+			GuardiaoCelestial.DisplayName: Celestial Guardian
+			ServoCelestial.DisplayName: Guardian of Light
+			Hrodvitnir.DisplayName: Hróðvitnir, the Frost Jailer
+			LichArcano.DisplayName: Arcane Lich
+			CaveiraArcana.DisplayName: Arcane Skull
+			DragaoDeJade.DisplayName: Jade Dragon
+			DragaoDeJadeCorpo.DisplayName: Jade Dragon
+			DragaoDeJadePatas.DisplayName: Jade Dragon
+			DragaoDeJadeCauda.DisplayName: Jade Dragon
+			SoldadoEsquecido.DisplayName: Forgotten Soldier
+			AranhaAbissal.DisplayName: Abyssal Spider
+			ParasitaNegro.DisplayName: Black Parasite
+			GuardiaoEsquecido.DisplayName: The Forgotten Guardian
+			GuardiaoEsquecidoMao.DisplayName: Guardian's Fist
+			GuardiaoEsquecidoPilar.DisplayName: Guardian Pillar
+			SeloVazio.DisplayName: Void Seal
+			BrotoOco.DisplayName: Hollow Sprout
+			MariposaDeVidro.DisplayName: Glass Moth
+			RainhaDoVazio.DisplayName: Queen of the Void
+			ColossoAbissal.DisplayName: Abyssal Colossus
+			PoVivo.DisplayName: Living Dust
+			SentinelaDoCerco.DisplayName: Siege Sentinel
+			AOrigem.DisplayName: The Origin
+			ArautoFendido.DisplayName: Split Herald
+			GuardiaoCorrompido.DisplayName: The Corrupted Guardian
+			BencaoQueCaiu.DisplayName: The Fallen Blessing
+
+			Recordadora: {
+				DisplayName: The Recordadora
+				NoRace: Your body has not yet answered the Rite... come when the Voice knows you.
+				OfferQuest: I still remember the steps of that civilization. Care to listen?
+				Idle: Memories gather dust like everything alive.
+				QuestActive: Memories await you out there. Do your part.
+				TurnInReady: You carry the end of a memory. Let me seal it in glass.
+				AllDone: You have heard all I hold. Perhaps it is your turn to whisper echoes to others.
+				ButtonAccept: Receive memory
+				ButtonTurnIn: Seal memory
+				ButtonStatus: Memory underway
+				ButtonNone: Nothing remains
+				QuestAccepted: Memory accepted:
+				QuestDone: Memory sealed:
+
+				TownNPCMood: {
+					Content: Estou contente.
+					NoHome: Odeio não ter uma casa.
+					FarFromHome: Estou muito longe de casa.
+					LoveSpace: Eu adoro este lugar, tem tanto espaço.
+					DislikeCrowded: Não gosto deste lugar, está muito cheio.
+					HateCrowded: Odeio este lugar, está muito cheio.
+					LikeNPC_Princess: Eu gosto de {NPCName}.
+					Princess_LovesNPC: Eu gosto de {NPCName}.
+				}
+			}
+
+			Arqueologo: {
+				DisplayName: Archaeologist
+				ShopButton: Shop
+
+				Dialogue: {
+					PreHardmode: The old orders speak of something sleeping beneath the world... but it is not time yet. Come back when the veil is torn.
+					Hardmode1: Did you see it? That crack in the sky! I knew this day would come.
+					Hardmode2: For years I studied ruins nobody else took seriously. Ancient texts mention three energies: Light, Corruption... and the Void.
+					Hardmode3: Something is stirring in the deepest caverns. The stones down there hum, like a heartbeat.
+					PostGuardiao1: You defeated the Forgotten Guardian?! In thousands of years, no one even scratched it. You should be proud.
+					PostGuardiao2: The texts say the Guardian was a sentinel of the civilization that tried to control the Void. Its fragments retain that power.
+					PostGuardiao3: If the Guardian was the first sentinel... then something far greater is still waiting below.
+					Generic1: The Void is not evil, kid. It is just... patient.
+					Generic2: Handle those fragments carefully. They listen.
+				}
+
+				TownNPCMood: {
+					Content: I am content.
+					NoHome: I hate not having a home.
+					FarFromHome: I am very far from home.
+					LoveSpace: I love this place, so much room.
+					DislikeCrowded: I do not like this place, it is too crowded.
+					HateCrowded: I hate this place, it is far too crowded.
+					LikeNPC_Princess: I like {NPCName}.
+					Princess_LovesNPC: I like {NPCName}.
+				}
+			}
+
+			Zhyros.DisplayName: Zhyros
+			BudaCelestial.DisplayName: Celestial Buddha
+			Fenrir.DisplayName: Fenrir
+			FenrirLoboEspiritual.DisplayName: Spirit Wolf
+		}
+
+		Quests: {
+			JardimSonha: {
+				Name: The Garden Dreams
+				Goal: Slay 8 Hollow Sprouts in the Sleeping Garden
+			}
+
+			EcosNoVidro: {
+				Name: Echoes in Glass
+				Goal: Collect 20 pieces of Living Glass
+			}
+
+			SombraFunduras: {
+				Name: Shadow of the Depths
+				Goal: Slay 5 Forgotten Soldiers in the Abyss
+			}
+
+			VozAcordada: {
+				Name: The Woken Voice
+				Goal: Cross a Rift into the Interlunio
+			}
+
+			SentinelaSilenciosa: {
+				Name: Silent Sentinel
+				Goal: Defeat the Forgotten Guardian
+			}
+		}
+
+		Journal: {
+			Title: Traveler's Journal
+			Ready: ready to turn in
+			Hint: Accept and turn in quests by talking to the Recordadora (arrives after the Rite).
+		}
+
+		Biomes: {
+			AbyssBiome: {
+				DisplayName: The Abyss
+				TownNPCDialogueName: the Abyss Biome
+			}
+
+			GardenBiome: {
+				DisplayName: The Sleeping Garden
+				TownNPCDialogueName: the Sleeping Garden
+			}
+
+			InterlunioBiome: {
+				DisplayName: The Interlunium
+				TownNPCDialogueName: the Intra-Moon
+			}
+
+			ChegadaBiome: {
+				DisplayName: The Arrival
+				TownNPCDialogueName: the Arrival
+			}
+
+			BudaBiome: {
+				DisplayName: Celestial Garden
+				TownNPCDialogueName: the Celestial Garden
+			}
+		}
+
+		Subworlds.InterlunioSubworld.DisplayName: The Interlunio
+
+		Tiles: {
+			ForjaNordicaTile.MapEntry: Nordic Forge
+			ForjaRunicaTile.MapEntry: Runic Forge
+			ForjaGlacialTile.MapEntry: Glacial Forge
+			ForjaDeOdinTile.MapEntry: Odin's Forge
+			PrataGlacialTile.MapEntry: Glacial Silver
+			RubiDeBrasaTile.MapEntry: Ember Ruby
+			AmetistaRunicaTile.MapEntry: Runic Amethyst
+			FendaDeRessonancia: Resonant Rift
+			PedraNordica: Nordic Stone
+			GeloNordico: Nordic Ice
+			NeveNordica: Nordic Snow
+			MadeiraNordica: Nordic Wood
+			BlocoMadeiraNordica: Nordic Wood Block
+			TabuaMadeiraNordica: Nordic Wood Plank
+			PlacaMadeiraNordica: Nordic Wood Plaque
+			MadeiraYggdrasil: Yggdrasil Wood
+			TroncoYggdrasil: Yggdrasil Log Block
+			PedraNordicaComNeve: Snow-Capped Nordic Stone
+			PedraNordicaEscura: Dark Nordic Stone
+			PedraRunicaGeloLuminescente: Luminescent Runic Ice Stone
+			RunaPedraAzulLuminosa: Luminous Blue Rune Stone
+			RunaAncestralPedra: Ancestral Stone Rune
+			BlocoRunicoAncestral: Ancestral Runic Stone Block
+			TijolosNordicos: Nordic Bricks
+			MadeiraViking: Viking Wood
+			TabuasMadeira: Wooden Planks
+			PilarNordicoPedraGelida: Nordic Frozen Stone Pillar
+			PilarNordicoGelo: Nordic Ice Pillar
+			PilarNordicoGeloAlto: Tall Nordic Ice Pillar
+			PilarNordicoGeloGrande: Grand Nordic Ice Pillar
+			PilarNordicoGeloRobusto: Sturdy Nordic Ice Pillar
+			ParedePedraGelida: Frozen Stone Wall
+			MinerioAzulBrilhante: Bright Blue Ore Block
+			MinerioRosaFluorescente: Fluorescent Pink Ore Block
+			MinerioCriptonita: Nordic Emerald Ore
+			EstanhoNordico: Nordic Tin Ore
+			AmbarNordico: Nordic Amber Ore
+			Frostbite: Frostbite Ore
+			PortalDeNiflvar: Niflvar Portal
+			MangnitaAzul: Blue Magnita Ore
+			Magnetita: Magnetite
+			PedraCelestial: Celestial Stone
+			MinerioCelestial: Celestial Ore
+			BlocoDaIluminacao: Block of Enlightenment
+			CristalCelestial: Celestial Crystal
+			FlorDeLotos: Lotus Flower
+			PortalCelestial: Celestial Portal
+		}
+
+		Buffs: {
+			CorvosDeOdinBuff: {
+				DisplayName: Odin's Ravens
+				Description: Huginn and Muninn fight for you
+			}
+
+			BencaoDoLampiao: {
+				DisplayName: Lantern's Blessing
+				Description: Recovering 5 life per second
+			}
+
+			FuriaDeBrasa: {
+				DisplayName: Ember Fury
+				Description: 10% increased melee damage and speed
+			}
+
+			MenteGlacial: {
+				DisplayName: Glacial Mind
+				Description: 10% increased magic damage and 10% reduced mana cost
+			}
+
+			SeivaViva: {
+				DisplayName: Living Sap
+				Description: +1 minion and life regeneration
+			}
+
+			NevoaProtetora: {
+				DisplayName: Protective Mist
+				Description: +10% damage reduction and +20% movement speed with the complete armor set
+			}
+
+			GuardiaoMinionBuff: {
+				DisplayName: Guardian
+				Description: A miniature Forgotten Guardian fights for you
+			}
+
+			GuardiaoCompaxaoBuff: {
+				DisplayName: Guardian of Compassion
+				Description: A guardian lotus fights for you
+			}
+
+			ChamasAzuisDoTormento: {
+				DisplayName: Blue Torment Flames
+				Description: Slowly burning with spectral fire
+			}
+		}
+
+		Conditions: {
+			DownedGuardiao: Defeat the Forgotten Guardian
+			LichDerrotado: After defeating the Arcane Lich
+		}
+
+		Races: {
+			None.Name: (no race)
+
+			Resonante: {
+				Name: Resonant
+				Desc: One who hears the Echo among the living.\n+20 maximum mana • +2 mana regeneration
+			}
+
+			Aurora: {
+				Name: Aurora
+				Desc: Light that learned to walk.\n+10% movement speed • +1 life regeneration
+			}
+
+			Profunda: {
+				Name: Deepborn
+				Desc: A body shaped by the foundering depths.\n+100 breath • +4 life regeneration when wet
+			}
+
+			Cindida: {
+				Name: Sundered
+				Desc: A vessel the rift cracked — and that now sings louder.\n+10% damage • -10% maximum life
+			}
+
+			Engrenada: {
+				Name: Geared
+				Desc: Cold flesh of a patient machine.\n+3 defense • +15% mining speed
+			}
+		}
+
+		Ritual: {
+			Title: Rite of the First Voice
+			Close: Close
+			AlreadyBound: The Voice already knows your body. The rite happens only once.
+			Bound: The Voice traverses you. Your race:
+		}
+
+		EvolucaoUI: {
+			PontoDisponivel: Evolution point available!
+			ExperienciaTooltip: Experience: {0}/{1} — defeat enemies to gain more
+			Titulo: Evolution
+			ExperienciaLinha: Experience: {0}/{1}
+			PontosLinha: Available points: {0}
+			BotaoEvoluir: Evolve
+			BotaoAbrir: Evolve x{0}
+			LabelVida: Life
+			LabelMana: Mana
+			LabelDefesa: Defense
+			VidaCompara: From {0} to {1}  (+{2})
+			ManaCompara: From {0} to {1}  (+{2})
+			DefesaCompara: From {0} to {1}  (+{2})
+		}
+
+		Misc: {
+			ArenaRunicaVai: The Bifröst shines... you cross to the bridge under the aurora.
+			ArenaRunicaVolta: The rainbow bridge carries you back.
+			OdinSoNaArena: Mímir's Eye only wakes Odin in the Runic Arena.
+			OdinAindaNao: The All-Father does not deem you worthy yet... (defeat Golem)
+			Minerios4: Veins of Bright Blue Ore glimmer in the deep caverns!
+			Minerios5: The Lich's cold awakens the Nordic ores: Glacial Silver, Ember Ruby, Runic Amethyst and Nordic Emerald!
+			Minerios6: With the All-Father fallen, pink crystals break through the depths... Fluorescent Pink Ore has appeared!
+			GiganteFase2: The Nordic Giant roars! Ice grows on his shoulders.
+			GiganteFase3: The Nordic Giant burns with eternal cold!
+			GiganteCataclismo: The runes awaken... Glacial Cataclysm!
+			FilacterioUsado: The phylactery shatters!
+			FilacterioPronto: Phylactery ready
+			DragaoRubroChega: The Crimson Dragon answers his brother's call!
+			UltimoGemeo: When both twin dragons have fallen
+			VoidNightStart: The sky splits open... The Night of the Void has begun!
+			KatanaRasgo.Tooltip:
+				'''
+				Every slash fires the Terra Blade's strike in black: the swing arc and the crescent that pierces everything
+				The blade smolders dark while held
+				Right-click: cutting lunge, 200 px toward the cursor
+				'''
+			VoidNightEnd: The void retreats back into the depths.
+			GuardiaoDowned: The Forgotten Guardian has fallen. Its fragments still hum with power...
+			GuardiaoSealsStart: Void seals plant into the ground - the Guardian is protected!
+			GuardiaoSealsLeft: Seals remaining: {0}
+			GuardiaoShieldBreak: The seal shield shatters! The Guardian is vulnerable!
+			StatueWhisper: You have opened a door that should have remained closed.
+			StatueIcon: Examine
+			FendaTravel: The Rift answers your touch... the Interlunio opens.
+			FendaReturn: The Rift returns you to where the world still makes sense.
+			NiflvarTravel: The mist closes over you... Niflvar acknowledges your presence.
+			NiflvarReturn: The mist parts — the world of the living welcomes you back.
+			NiflvarPortalNeedsGround: The portal needs solid ground and clear space above it.
+			NiflvarNoPortal: There is no active Niflvar portal.
+			VoidNightMilestone15: The Void creaks... many echoes have already fallen.
+			VoidNightMilestone30: Silence nearly returns — hold through the night!
+			RainhaDowned: The Queen of the Void has fallen. The brood stands silent... for now.
+			ColossoDowned: The Abyssal Colossus collapsed, dragging entire chasms with it. Something deeper still watches...
+			ChegadaStart: The chasms bloom — the Arrival has taken the underground.
+			OrigemDowned: The Origin came apart into silence. The Void, for the first time, breathes — expecting nothing.
+			ZhyrosDowned: Zhyros, the Psychic Dragon, has fallen. The last mind of the Abyss... falls silent.
+			BudaDowned: The Celestial Buddha dissolved into petals of light. Serenity now lives in you.
+			FenrirDowned: Fenrir, the Wolf of Ragnarok, has fallen. The eternal winter he carried... now runs through you.
+			OferendaHardmode: The offering does not light — the veil must be torn first (enter Hardmode).
+			OferendaJaAtivo: Serenity is already present. There is nothing left to awaken.
+			BudaTravel: The Celestial Portal carries you... the Celestial Garden opens high in the sky.
+			BudaReturn: The Portal returns you to the world that still makes sense.
+			GuardiaoCorrompidoDowned: The Corrupted Guardian crumbled into cold stone. Something in the Core finally goes quiet.
+			BencaoCaindo: The sky of the Arrival tears open — something is falling.
+			BencaoDowned: The Fallen Blessing burned itself out. The light it carried was not extinguished: it only changed owners.
+		}
+
+		Armor: {
+			EcoSet.SetBonus: 20% chance: strikes echo as phantoms dealing 45% of the damage
+			IluminacaoSet.SetBonus: +15% damage • strong life regeneration • no knockback — the Buddha's light surrounds you
+		}
+
+		Projectiles: {
+			OdinLancaArremessada.DisplayName: Gungnir
+			OdinErupcaoGelo.DisplayName: Ice Spikes
+			OdinCorvoHostil.DisplayName: Odin's Raven
+			OdinEstilhacoQueda.DisplayName: Ice Shard
+			OdinMeiaLuaOnda.DisplayName: Ice Crescent
+			OdinRelampagoQueda.DisplayName: Lightning
+			OdinSeloRunico.DisplayName: Runic Seal
+			OdinOrbeRunico.DisplayName: Runic Orb
+			OdinFeixeGungnir.DisplayName: Gungnir Awakened
+			OdinImpactoVisual.DisplayName: Ice Burst
+			GungnirAmiga.DisplayName: Gungnir
+			EstilhacoDeGungnir.DisplayName: Gungnir Shard
+			CorvoDeOdinMinion.DisplayName: Odin's Raven
+			AuraDaSaude.DisplayName: Lantern Aura
+			LancaDoDragao.DisplayName: Dragon Lance
+			OrbeDoDragao.DisplayName: Spiral Orb
+			TufaoDoDragao.DisplayName: Dragon Twister
+			AlmaNecrotica.DisplayName: Necrotic Soul
+			Corte.DisplayName: Horizontal Strike
+			Espinho.DisplayName: Ice Spike
+			EspinhoGrande.DisplayName: Glacial Spike
+			Estilhaco.DisplayName: Ice Shard
+			EstilhacoOrbital.DisplayName: Storm Shard
+			Onda.DisplayName: Freezing Wave
+			Aviso.DisplayName: Ice Rune
+			Cristais.DisplayName: Ice Summoning
+			Impacto.DisplayName: Devastating Leap
+			Grito.DisplayName: Giant's Roar
+			FlocoDoGigante.DisplayName: Blizzard Snowflake
+			GeloNoMachado.DisplayName: Ice on the Axe
+			Tempestade.DisplayName: Glacial Storm
+			Runa.DisplayName: Rune Circle
+			CorteDoMachado.DisplayName: Eternal Ice Slash
+			EstilhacoAmigo.DisplayName: Glacial Shard
+			CorteElemental.DisplayName: Elemental Slash
+			FlechaElemental.DisplayName: Elemental Arrow
+			OrbeElemental.DisplayName: Elemental Orb
+			EscudoExplosao.DisplayName: Shield Burst
+			AnelAura.DisplayName: Ring Aura
+			PocaoAura.DisplayName: Potion Aura
+			PedraRunicaLancada.DisplayName: Rune Stone
+			CirculoRunico.DisplayName: Rune Circle
+			ExplosaoRunicaVioleta.DisplayName: Runic Explosion
+			Bolha.DisplayName: Bubble
+			Respingo.DisplayName: Splash
+			LaminaDeVento.DisplayName: Wind Blade
+			GotaPesada.DisplayName: Heavy Drop
+			OndaGigante.DisplayName: Tidal Wave
+			ExplosaoDagua.DisplayName: Water Burst
+			GeiserDoDragao.DisplayName: Dragon's Geyser
+			BolaDeFogo.DisplayName: Fireball
+			ExplosaoDeFogo.DisplayName: Fire Burst
+			LaminaDeBrasa.DisplayName: Ember Blade
+			PilarDeFogo.DisplayName: Fire Pillar
+			JatoDagua.DisplayName: Water Jet
+			JatoDeFogo.DisplayName: Fire Jet
+			MachadoJormund.DisplayName: Jörmund's Axe
+			LancaDeGelo.DisplayName: Ice Spear
+			PilarDeGeloJormund.DisplayName: Ice Pillar
+			TempestadeDeNeve.DisplayName: Snowstorm
+			OrbeCelestial.DisplayName: Celestial Orb
+			CorteCelestial.DisplayName: Energy Slash
+			RaioCelestial.DisplayName: Celestial Ray
+			CirculoCelestial.DisplayName: Impact Area
+			MachadoDoCarcereiro.DisplayName: Jailer Axe
+			SeloDeGeada.DisplayName: Frost Pillar
+			MisselArcano.DisplayName: Arcane Missile
+			EstrelaArcana.DisplayName: Arcane Star
+			ImpactoArcano.DisplayName: Arcane Impact
+			MaosSombrias.DisplayName: Shadow Hands
+			RaioArcano.DisplayName: Arcane Lightning
+			PortalArcano.DisplayName: Arcane Portal
+			ExplosaoRunica.DisplayName: Runic Burst
+			MorteDoLich.DisplayName: Lich's Death
+			LascaRunica.DisplayName: Runic Shard
+			EcoGolpe.DisplayName: Echo Strike
+			LagrimaDaOrigem.DisplayName: Tear of the Origin
+			RasgoDaOrigem.DisplayName: Tear of the Origin Split
+			PoFagulha.DisplayName: Dust Spark
+			OndaDePo.DisplayName: Dust Wave
+			EsporoDoVazio.DisplayName: Void Spore
+			PedraLancada.DisplayName: Hurled Rock
+			FeixeDoColosso.DisplayName: Colossus Beam
+			LaminaSolar.DisplayName: Solar Crescent
+			FlechaSolar.DisplayName: Solar Arrow
+			TridenteCelestial.DisplayName: Trident of Balance
+			OrbeLoto.DisplayName: Lotus Orb
+			EstilhacoDeGelo.DisplayName: Ice Shard
+			OndaDeGelo.DisplayName: Ice Wave
+			NovaDeGelo.DisplayName: Ice Nova
+			FeixeDeRuna.DisplayName: Rune Beam
+			OrbeRagnarok.DisplayName: Ragnarok Orb
+			GuardiaoDaCompaxao.DisplayName: Guardian of Compassion
+			GotaDeGel.DisplayName: Gel Droplet
+			BolhaDeGel.DisplayName: Gel Bubble
+			OndaDeGel.DisplayName: Gel Wave
+			BalaDoVazio.DisplayName: Bala Do Vazio
+			BolaDeVazio.DisplayName: Bola De Vazio
+			FagulhaGuardiao.DisplayName: Fagulha Guardiao
+			GuardiaoMinion.DisplayName: Guardiao Minion
+			LaminaDoVazio.DisplayName: Lamina Do Vazio
+			OndaDeChoque.DisplayName: Onda De Choque
+			OrbeDoGrimorio.DisplayName: Orbe Do Grimorio
+			ColapsoRune.DisplayName: Colapso Rune
+			EstilhacoDeVidro.DisplayName: Estilhaco De Vidro
+			EstilhaEclipse.DisplayName: Estilha Eclipse
+			FlechaEclipse.DisplayName: Flecha Eclipse
+			PedraOrbital.DisplayName: Pedra Orbital
+			MachadoVoador.DisplayName: Machado Voador
+			MicroFenda.DisplayName: Micro Fenda
+			MeteoroDoVazio.DisplayName: Meteoro Do Vazio
+			OrbePerseguidor.DisplayName: Orbe Perseguidor
+			RasgoDimensional.DisplayName: Rasgo Dimensional
+			ImpactoDoVazio.DisplayName: Impacto Do Vazio
+			PilarDeVazio.DisplayName: Pilar De Vazio
+			EspinhoDoVazio.DisplayName: Espinho Do Vazio
+			CampoDistorsao.DisplayName: Campo Distorsao
+			CometaVazio.DisplayName: Cometa Vazio
+			ExplosaoTelepatica.DisplayName: Explosao Telepatica
+			OlhoAbismo.DisplayName: Olho Abismo
+			OrbeMente.DisplayName: Orbe Mente
+			PortalVazio.DisplayName: Portal Vazio
+			RaioPsionico.DisplayName: Raio Psionico
+			CopiaEspiritual.DisplayName: Copia Espiritual
+			EsferaDaIluminacao.DisplayName: Esfera Da Iluminacao
+			ExplosaoDivina.DisplayName: Explosao Divina
+			FeixeDeLuz.DisplayName: Feixe De Luz
+			MandalaGiratoria.DisplayName: Mandala Giratoria
+			MaoDaIluminacao.DisplayName: Mao Da Iluminacao
+			RaioDaSabedoria.DisplayName: Raio Da Sabedoria
+			PortalDoTormento.DisplayName: Portal Do Tormento
+			ArcoDeNiflvar.DisplayName: Arco De Niflvar
+			PortalDeNiflvarAtivo.DisplayName: Portal De Niflvar Ativo
+			LancaDeGeloJormund.DisplayName: Ice Lance
+			CopiaOcular.DisplayName: Ocular Copy
+			RaioOcular.DisplayName: Ocular Beam
+			CorrenteFlamejante.DisplayName: Flaming Chain
+			MortoEsquecido.DisplayName: Forgotten Dead
+			EspectroEsquecido.DisplayName: Forgotten Specter
+			CampeaoEsquecido.DisplayName: Forgotten Champion
+			DardoEspectral.DisplayName: Spectral Dart
+			RasgoNegro.DisplayName: Black Gash
+			ArcoDoRasgo.DisplayName: Arco Do Rasgo
+			EstilhacoRessonante.DisplayName: Estilhaco Ressonante
+			EirikAura.DisplayName: Eirik Aura
+			CristalDaNevasca.DisplayName: Cristal Da Nevasca
+			EstilhacoDeNiflheim.DisplayName: Estilhaco De Niflheim
+			FendaDeNiflheim.DisplayName: Fenda De Niflheim
+			FilhoteDoInverno.DisplayName: Filhote Do Inverno
+			FlechaDaNevasca.DisplayName: Flecha Da Nevasca
+			PilarDaNevasca.DisplayName: Pilar Da Nevasca
+			CorteDaPresa.DisplayName: Corte Da Presa
+			FenrirFilhote.DisplayName: Fenrir Filhote
+			FlechaDoDevorador.DisplayName: Flecha Do Devorador
+			GarraEncadeada.DisplayName: Garra Encadeada
+			GarraGlacial.DisplayName: Garra Glacial
+			LoboDaMatilha.DisplayName: Lobo Da Matilha
+			OndaDoSol.DisplayName: Onda Do Sol
+			SoproDeFenrir.DisplayName: Sopro De Fenrir
+			UivoPrimordial.DisplayName: Uivo Primordial
+		}
+
+		Keybinds.Journal.DisplayName: Journal
+
+		Configs: {
+			EirikBalance: {
+				DisplayName: Eirik Balance
+
+				PricesInCopper: {
+					Label: Prices In Copper
+					Tooltip: ""
+				}
+
+				Powers: {
+					Label: Powers
+					Tooltip: ""
+				}
+
+				DurationsInSeconds: {
+					Label: Durations In Seconds
+					Tooltip: ""
+				}
+			}
+		}
+	}
+}

@@ -45,12 +45,13 @@ namespace EcosDoAbismo.Content.Items.Fimbulwinter
 		public override void AddRecipes() {
 			CreateRecipe()
 				.AddIngredient(EirikWare.TypeOf("EssenciaRunica"), 10)
-				.AddIngredient<PresasDeFenrir>(5)
+				.AddIngredient(ItemID.FallenStar, 5)
 				.AddIngredient(ItemID.IceBlock, 20)
 				.AddIngredient<BarraDeMangnitaAzul>(3)
 				.AddTile(TileID.Anvils)
 				.AddCondition(new Condition(FimbulwinterSystem.TextPrefix + "RecipeCondition",
-					() => DownedBossSystem.downedFenrir && Main.LocalPlayer.GetModPlayer<FimbulwinterPlayer>().EventQuestAccepted))
+					() => FimbulwinterPlayer.HasCompletedRuneQuest(Main.LocalPlayer) &&
+						Main.LocalPlayer.GetModPlayer<FimbulwinterPlayer>().EventQuestAccepted))
 				.Register();
 		}
 	}

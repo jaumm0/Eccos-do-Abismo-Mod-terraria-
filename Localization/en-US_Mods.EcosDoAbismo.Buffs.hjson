@@ -1,46 +1,64 @@
-{
-  "TravelerMeadBuff": {
-    "DisplayName": "Traveler’s Mead",
-    "Description": "Increases life and mana regeneration"
-  },
-  "AgedMeadBuff": {
-    "DisplayName": "Aged Mead",
-    "Description": "Increases life and mana regeneration"
-  },
-  "EirikWindBuff": {
-    "DisplayName": "Northern Wind",
-    "Description": "Increases movement speed and acceleration."
-  },
-  "EirikResistanceBuff": {
-    "DisplayName": "Runic Resistance",
-    "Description": "Increases defense"
-  },
-  "EirikFuryBuff": {
-    "DisplayName": "Runic Fury",
-    "Description": "Increases damage"
-  },
-  "EirikEnduranceBuff": {
-    "DisplayName": "Protection of Immortality",
-    "Description": "Reduces damage taken"
-  },
-  "EirikWardBuff": {
-    "DisplayName": "Ward Protection",
-    "Description": "Increases defense near the Ward Stone"
-  },
-  "EirikBannerBuff": {
-    "DisplayName": "Nordic War Banner",
-    "Description": "Increases damage and defense near the banner."
-  },
-  "EirikCampfireBuff": {
-    "DisplayName": "Nordic Warmth",
-    "Description": "Increases life and mana regeneration near the campfire."
-  },
-  "Hipotermia": {
-    "DisplayName": "Hypothermia",
-    "Description": "The cold slows your movement."
-  },
-  "FilhoteDoInvernoBuff": {
-    "DisplayName": "Niflheim Pup",
-    "Description": "A small spectral wolf follows you."
-  }
+TravelerMeadBuff: {
+	DisplayName: Traveler’s Mead
+	Description: Increases life and mana regeneration
+}
+
+AgedMeadBuff: {
+	DisplayName: Aged Mead
+	Description: Increases life and mana regeneration
+}
+
+EirikWindBuff: {
+	DisplayName: Northern Wind
+	Description: Increases movement speed and acceleration.
+}
+
+EirikResistanceBuff: {
+	DisplayName: Runic Resistance
+	Description: Increases defense
+}
+
+EirikFuryBuff: {
+	DisplayName: Runic Fury
+	Description: Increases damage
+}
+
+EirikEnduranceBuff: {
+	DisplayName: Protection of Immortality
+	Description: Reduces damage taken
+}
+
+EirikWardBuff: {
+	DisplayName: Ward Protection
+	Description: Increases defense near the Ward Stone
+}
+
+EirikBannerBuff: {
+	DisplayName: Nordic War Banner
+	Description: Increases damage and defense near the banner.
+}
+
+EirikCampfireBuff: {
+	DisplayName: Nordic Warmth
+	Description: Increases life and mana regeneration near the campfire.
+}
+
+Hipotermia: {
+	DisplayName: Hypothermia
+	Description: The cold slows your movement.
+}
+
+FilhoteDoInvernoBuff: {
+	DisplayName: Niflheim Pup
+	Description: A small spectral wolf follows you.
+}
+
+MatilhaDeFenrirBuff: {
+	DisplayName: Fenrir’s Pack
+	Description: Spectral wolves fight for you.
+}
+
+FilhoteDeFenrirBuff: {
+	DisplayName: Fenrir Pup
+	Description: The pup follows you.
 }

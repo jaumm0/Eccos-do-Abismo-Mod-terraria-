@@ -9,9 +9,20 @@ Dialogue: {
 	Purpose: O tempo levou meus irmãos, meus reis e meu reino. Mas ainda não levou meu propósito.
 	Night: Oito séculos observando as estrelas, e ainda me pergunto quantas delas são almas de antigos companheiros.
 	Hardmode: Você rompeu o equilíbrio deste mundo. Consigo sentir as raízes de Yggdrasil estremecendo sob nossos pés.
-	AfterFenrir: Durante séculos ouvi seus uivos em meus pesadelos. Hoje, pela primeira vez, talvez eu consiga dormir.
+	AfterFenrir: Você derrotou aquele que estava destinado a devorar os deuses. Mas não se engane... talvez a profecia não tenha sido destruída. Talvez tenha apenas escolhido um novo protagonista.
 	Exile: Guardei as passagens entre os Nove Reinos até o dia em que desobedeci a Odin para salvar um povo mortal. Ele tomou meus poderes e me condenou a vagar. Desta capa, jamais conseguiu me separar.
 	Journey: As raízes de Yggdrasil estão apodrecendo, e antigas criaturas já despertam. Quando encontrar o caminho para Niflvar, procure os minérios do reino. Vai precisar de bons equipamentos para sobreviver ao frio.
 	FirstSeal: Fui eu quem rompeu o primeiro selo. Odin ia sacrificar milhares de mortais para preservar os Nove Reinos. Impedi o ritual. Salvei aquelas vidas, mas foi assim que a corrupção começou.
 	AfterOdin: Passei séculos procurando alguém capaz de salvar o mundo que condenei ao tentar protegê-lo. Você fez o que eu já não podia fazer.
+}
+
+TownNPCMood: {
+	// Content: Estou contente.
+	// NoHome: Odeio não ter uma casa.
+	// FarFromHome: Estou muito longe de casa.
+	// LoveSpace: Eu adoro este lugar, tem tanto espaço.
+	// DislikeCrowded: Não gosto deste lugar, está muito cheio.
+	// HateCrowded: Odeio este lugar, está muito cheio.
+	// LikeNPC_Princess: Eu gosto de {NPCName}.
+	// Princess_LovesNPC: Eu gosto de {NPCName}.
 }

@@ -98,10 +98,12 @@ namespace EcosDoAbismo.Content.NPCs.TownNPCs
 				return Text("Dialogue.FirstMeeting");
 			}
 
+			if (FimbulwinterSystem.Completed)
+				return Text("Dialogue.AfterFenrir");
+			if (FimbulwinterPlayer.HasCompletedRuneQuest(Main.LocalPlayer))
+				return FimbulwinterSystem.Text("QuestOffer");
 			if (!Main.dayTime)
 				return Text("Dialogue.Night");
-			if (DownedBossSystem.downedFenrir)
-				return Text("Dialogue.AfterFenrir");
 			return Text(Main.hardMode ? "Dialogue.Hardmode" : "Dialogue.Purpose");
 		}
 
@@ -173,7 +175,7 @@ namespace EcosDoAbismo.Content.NPCs.TownNPCs
 						ShowCatalog(progress);
 					}
 					else {
-						page = DownedBossSystem.downedFenrir ? ChatPage.Winter : ChatPage.Journal;
+						page = FimbulwinterPlayer.HasCompletedRuneQuest(Main.LocalPlayer) ? ChatPage.Winter : ChatPage.Journal;
 						Main.npcChatText = page == ChatPage.Winter ? WinterText() : progress.QuestText(true);
 					}
 					break;
@@ -195,7 +197,7 @@ namespace EcosDoAbismo.Content.NPCs.TownNPCs
 
 			NiflheimCurrency.Register();
 			var artifacts = new NPCShop(Type, ArtifactShop);
-			var completed = new Condition(FimbulwinterSystem.TextPrefix + "ArtifactCondition", () => FimbulwinterSystem.Completed);
+			var completed = new Condition(FimbulwinterSystem.TextPrefix + "ArtifactCondition", () => FimbulwinterSystem.ArtifactsUnlocked);
 			AddArtifact<LaminaDoInverno>(artifacts, completed, 6);
 			AddArtifact<CajadoDeNiflheim>(artifacts, completed, 6);
 			AddArtifact<ArcoDaNevasca>(artifacts, completed, 6);
@@ -224,7 +226,7 @@ namespace EcosDoAbismo.Content.NPCs.TownNPCs
 
 		private static string ShopName(int tier) => $"Stock{tier}";
 
-		private static int CatalogPages(EirikProgressPlayer progress) => progress.Tier + (FimbulwinterSystem.Completed ? 1 : 0);
+		private static int CatalogPages(EirikProgressPlayer progress) => progress.Tier + (FimbulwinterSystem.ArtifactsUnlocked ? 1 : 0);
 
 		private void ShowCatalog(EirikProgressPlayer progress) {
 			string dialogue = catalogTier > progress.Tier ? FimbulwinterSystem.Text("ArtifactDialogue")
@@ -234,7 +236,7 @@ namespace EcosDoAbismo.Content.NPCs.TownNPCs
 
 		private static string WinterText() {
 			var player = Main.LocalPlayer.GetModPlayer<FimbulwinterPlayer>();
-			string key = FimbulwinterSystem.Completed ? "QuestWon" : player.EventQuestAccepted ? "QuestAccepted" : "QuestOffer";
+			string key = !player.EventQuestAccepted ? "QuestOffer" : FimbulwinterSystem.Completed ? "QuestWon" : "QuestAccepted";
 			return FimbulwinterSystem.Text("QuestTitle") + "\n" + FimbulwinterSystem.Text(key);
 		}
 
